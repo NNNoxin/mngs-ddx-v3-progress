@@ -221,7 +221,7 @@ def build_code(updated):
                 except Exception:
                     pass
                 n = sum(1 for _ in open(p, encoding="utf-8", errors="replace"))
-                rows.append(f"<tr><td><code>{esc(p)}</code></td><td>{n}</td><td>{mt(p)}</td><td><code>{sha(p)}</code></td><td class='small'>{esc(first[:90])}</td></tr>")
+                rows.append(f"<tr><td><code>{esc(p)}</code><br><a class='small' href='https://github.com/NNNoxin/mngs-ddx-v3-progress/blob/main/{sub}/{p.name}'>GitHub</a></td><td>{n}</td><td>{mt(p)}</td><td><code>{sha(p)}</code></td><td class='small'>{esc(first[:90])}</td></tr>")
     body = f"""
 <h2>存放位置</h2>
 <table><tr><th>内容</th><th>位置</th></tr>
@@ -232,7 +232,9 @@ def build_code(updated):
 <tr><td>交接文档</td><td><code>{esc(TAKE / 'v3优化_交接' / '交接文档_v3优化.md')}</code></td></tr>
 <tr><td>数据（标签、候选、划分）</td><td><code>{esc(TAKE / 'mac_inputs2' / 'mngs1200')}</code></td></tr>
 <tr><td>你 Mac 上的原始仓库</td><td><code>{esc(MAC_ROOT)}</code>（仓库副本来源：git remote 记录的路径）</td></tr>
-<tr><td>GitHub</td><td id="gh">见页面顶部说明</td></tr>
+<tr><td>GitHub 仓库（代码快照 + 站点）</td><td><a href="https://github.com/NNNoxin/mngs-ddx-v3-progress">github.com/NNNoxin/mngs-ddx-v3-progress</a></td></tr>
+<tr><td>GitHub 提交历史（每一版代码改动）</td><td><a href="https://github.com/NNNoxin/mngs-ddx-v3-progress/commits/main">commits/main</a></td></tr>
+<tr><td>在线站点</td><td><a href="https://nnnoxin.github.io/mngs-ddx-v3-progress/">nnnoxin.github.io/mngs-ddx-v3-progress</a></td></tr>
 </table>
 <p class="small muted">代码目前没有单独的 git 提交历史，版本靠文件名后缀（v1 / v2 / final3）区分；文件表里的修改时间和 sha256 可用来确认版本。</p>
 <h2>v3 优化代码文件</h2>
