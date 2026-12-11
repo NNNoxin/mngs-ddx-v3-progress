@@ -1,0 +1,42 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>进度看板 · mNGS DDx v3 优化</title><style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1d2333;--muted:#667085;--line:#e4e7ef;--accent:#3451b2;--ok:#137a4b;--warn:#b54708;--bad:#b42318;--todo:#667085}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{background:#1f2a5a;color:#fff;padding:18px 28px}header h1{margin:0;font-size:20px}header .sub{opacity:.8;font-size:13px;margin-top:4px}
+nav{display:flex;flex-wrap:wrap;gap:6px;background:#fff;border-bottom:1px solid var(--line);padding:8px 20px;position:sticky;top:0;z-index:5}
+nav a{padding:6px 12px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}nav a.on{background:var(--accent);color:#fff}
+main{max-width:1180px;margin:0 auto;padding:22px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+h2{font-size:18px;margin:22px 0 8px}h3{font-size:15px;margin:12px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}th{background:#f1f3f9}
+code{background:#f1f3f9;padding:1px 5px;border-radius:4px;font-size:12.5px;word-break:break-all}
+.pill{display:inline-block;padding:1px 9px;border-radius:999px;font-size:12px;font-weight:600}
+.s-done{background:#e7f6ee;color:var(--ok)}.s-fix{background:#fff4e5;color:var(--warn)}.s-todo{background:#eef0f4;color:var(--todo)}.s-base{background:#e8edfb;color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}.kpi .v{font-size:24px;font-weight:700}.kpi .l{color:var(--muted);font-size:13px}
+.tl{border-left:3px solid #c9d2ee;margin-left:10px;padding-left:18px}.ev{position:relative;margin:0 0 18px}.ev:before{content:"";position:absolute;left:-27px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.ev .t{color:var(--muted);font-size:13px}.muted{color:var(--muted)}.small{font-size:12.5px}
+iframe{width:100%;height:720px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.bar{height:10px;background:#eef0f4;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}
+</style></head><body>
+<header><h1>mNGS 病原归因 DDx v3 优化 · 项目进度站</h1><div class="sub">孙米子 · 金标准=一声 P1/P2 · 开发只用训练集折外 · 测试集只在方案冻结后评一次 · 站点生成时间 2026-12-11 16:26（北京时间）</div></header>
+<nav><a href="index.html" class="on">进度看板</a><a href="timeline.html" class="">版本时间线</a><a href="results.html" class="">运行结果</a><a href="code.html" class="">代码与路径</a><a href="reflection.html" class="">反思与 bad case</a><a href="boards.html" class="">历史看板汇总</a></nav><main>
+<div class="grid">
+ <div class="kpi"><div class="v">4 / 11</div><div class="l">已动工的优化条目（监督员尚未判任何一条通过）</div></div>
+ <div class="kpi"><div class="v">2</div><div class="l">v3 优化代码版本（第 1 版 v1，第 2 版 v2 修正）</div></div>
+ <div class="kpi"><div class="v">无</div><div class="l">v3 预测结果（门禁和骨架还没接进推理）</div></div>
+ <div class="kpi"><div class="v">2515 / 3600</div><div class="l">大模型 API 累计调用（剩余 1085）</div></div>
+</div>
+<div class="card"><b>一句话进度：</b>11 条里，第 3、4 条写成了代码并跑过，但监督员指出缺口、还没通过；第 10 条的折外评测底座已完成；其余 7 条未开始。目前没有任何 v3 的预测性能提升，下面的性能数字都是 E1 基线。</div>
+<h2>11 条优化状态</h2>
+<table><tr><th>#</th><th>优化</th><th>状态</th><th>说明</th></tr>
+<tr><td>1</td><td>修复 17 例解析失败</td><td><span class="pill s-todo">未开始</span></td><td>已确认线索：这 17 例是按设计跳过、大模型没被调用，却被标成 PARSE_FAIL。落地时按调用记录分成「按设计跳过」和「调用了但解析失败」两个标签。</td></tr><tr><td>2</td><td>「不许比 E1 更差」保护</td><td><span class="pill s-todo">未开始</span></td><td></td></tr><tr><td>3</td><td>采纳前事实核查门禁</td><td><span class="pill s-fix">第 2 版已跑，未提交监督</span></td><td>池 80 条拒绝 22 条；原采纳 11 条中 6 通过、5 拒绝。</td></tr><tr><td>4</td><td>统计骨架与文字分离</td><td><span class="pill s-fix">第 2 版已跑，有缺口待修</span></td><td>骨架已由程序从训练集计算；但删阈值后留 199 处残缺标记，结核反向样本级规则未改写。</td></tr><tr><td>5</td><td>笔记采纳改为对照实验</td><td><span class="pill s-todo">未开始</span></td><td>需要大模型调用，方案待孙米子决定（剩余额度 1085 次）。</td></tr><tr><td>6</td><td>阴性轴改为分级逐条判断</td><td><span class="pill s-todo">未开始</span></td><td></td></tr><tr><td>7</td><td>积累「真 P2 vs 背景菌」经验</td><td><span class="pill s-todo">未开始</span></td><td></td></tr><tr><td>8</td><td>按菌类型分层阈值</td><td><span class="pill s-todo">未开始</span></td><td></td></tr><tr><td>9</td><td>外部知识小规模验证</td><td><span class="pill s-todo">未开始</span></td><td></td></tr><tr><td>10</td><td>三种口径同时报告</td><td><span class="pill s-base">评测底座已完成</span></td><td>E1 训练集折外：4 类 612/1000，整份一致 436/1000，P1 F1 0.745，P2 F1 0.481。</td></tr><tr><td>11</td><td>先折外、测试集最后只评一次</td><td><span class="pill s-base">流程约束执行中</span></td><td>目前所有 v3 脚本都没有读测试集做新指标。</td></tr>
+</table>
+<h2>性能（训练集折外，E1 基线）</h2>
+<table><tr><th>系统</th><th>口径</th><th>病例级 4 类准确率</th><th>整份菌名一致</th><th>P1 F1</th><th>P2 F1</th></tr>
+<tr><td>E1（无大模型证据模型）</td><td>训练集折外 n=1000，严格=别名</td><td>612/1000</td><td>436/1000</td><td>0.7447</td><td>0.4811</td></tr>
+<tr><td>v3 优化</td><td colspan="5" class="muted">尚未产生预测，暂无对比</td></tr></table>
+<p class="small muted">v2 在测试集 200 例上的历史结果（交接时已评过，本项目没有重新评）：病例级 4 类 BASE 115、E1 126、旧 E3 117、v2 119。测试集只在全部方案冻结后再评一次。</p>
+<h2>最近记录</h2>
+<ul><li><span class="muted">2026-12-10 22:40</span> · 监督员对第 3、4 条的核查意见</li><li><span class="muted">2026-12-10 22:39</span> · 重跑第 3、4 条三个脚本</li><li><span class="muted">2026-12-10 19:44</span> · 第 3、4 条修正版：骨架改由程序从训练集计算，门禁扩展</li><li><span class="muted">2026-12-10 19:20</span> · 第 10 条评测底座、第 3 条事实门禁 v1、第 4 条统计骨架 v1</li></ul>
+<p><a href="timeline.html">查看完整时间线 →</a></p>
+</main></body></html>

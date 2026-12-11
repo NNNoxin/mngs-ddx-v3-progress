@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<title>v2 错例归因与笔记质量核查</title>
+<style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans SC",sans-serif;margin:24px;color:#1a1a1a;line-height:1.55;max-width:1100px}
+h1{font-size:22px;margin:0 0 8px} h2{font-size:18px;margin-top:28px;border-bottom:2px solid #333;padding-bottom:4px}
+h3{font-size:16px;margin-top:18px} h4{font-size:14px;margin-top:14px;color:#333}
+.meta{color:#555;font-size:13px;margin-bottom:16px}
+.box{background:#f7f9fc;border:1px solid #d0d7de;border-radius:8px;padding:12px 14px;margin:12px 0}
+.crit{background:#fff5f5;border-color:#f3b4b4}
+.warnbox{background:#fffbeb;border-color:#f5d78e}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:8px 0 16px}
+th,td{border:1px solid #d0d7de;padding:6px 8px;vertical-align:top}
+th{background:#eef2f7;text-align:left}
+td.ok,tr.ok td:nth-child(2){background:#e6f6ea}
+td.bad,tr.bad{background:#fdeceb}
+tr.warn{background:#fff8e6}
+.small{font-size:12px;color:#444}
+.tag{display:inline-block;background:#e8eef8;border-radius:4px;padding:1px 6px;margin:2px;font-size:12px}
+ul{margin:6px 0 6px 20px}
+code{background:#f0f0f0;padding:1px 4px;border-radius:3px;font-size:12px}
+.kpi{display:flex;flex-wrap:wrap;gap:10px}
+.kpi .card{flex:1;min-width:160px;background:#fff;border:1px solid #d0d7de;border-radius:8px;padding:10px}
+.kpi .n{font-size:22px;font-weight:700}
+.kpi .l{font-size:12px;color:#555}
+</style>
+</head>
+<body>
+<h1>DDx v2 测试集错例归因 + 经验笔记质量核查</h1>
+<div class="meta">离线分析 · 无新的 LLM 调用 · 金标准=一声标注 · 时区 Asia/Shanghai · 生成 2026-12-10 18:25（上海）<br>
+数据：测试集 200 例 · 系统 E3v2 vs E1 · 产物目录 <code>DDx_v2_实验/badcase_v2/</code></div>
+
+<div class="kpi">
+  <div class="card"><div class="n">126/200（63.0%）</div><div class="l">E1 病例级4类准确率</div></div>
+  <div class="card"><div class="n">119/200（59.5%）</div><div class="l">v2 病例级4类准确率</div></div>
+  <div class="card"><div class="n">81</div><div class="l">v2 病例级错例</div></div>
+  <div class="card"><div class="n">+12 / −5</div><div class="l">相对E1 新引入 / 修好</div></div>
+</div>
+
+<div class="box crit">
+<b>根因（2–3条）</b>
+<ol>
+<li><b>轴E/R 把弱P2整例打成阴性</b>：金标P2_only共80例，v2判阴36例(45%)；其中9例E1原本判对P2_only被v2打掉；36/36使用了笔记N-E-case_neg_vs_pos。条目级P2漏报中「轴E阴性抑制」43条。</li><li><b>经验笔记无事实质检，LLM润色引入系统性术语/定义错误</b>：PhaseII只按 net_flips&gt;0 &amp; support≥3 筛选；11条采纳中 错=4 部分错=7 对=0；Phase1池80条里16条把NC写成中性粒细胞。</li><li><b>E1底座错误大量原样保留 + 解析失败回退</b>：81例病例级错中66例与E1同模式未修好；另3例改写仍错；17例PARSE_FAIL回退E1(其中5例仍错)。v2只修好5例(多为阴性误报P2被轴E压掉)。</li>
+</ol>
+</div>
+
+<h2>1. 病例级 4 类混淆与对E1增量</h2>
+<h3>v2 混淆矩阵（报告模式）</h3>
+<table><tr><th>金\预测</th><th>P1_only</th><th>P2_only</th><th>P1+P2</th><th>negative</th><th>合计</th><th>对角</th></tr><tr><th>P1_only</th><td class="ok">31</td><td class="">1</td><td class="">3</td><td class="">3</td><td>38</td><td>31</td></tr><tr><th>P2_only</th><td class="">11</td><td class="ok">22</td><td class="">11</td><td class="bad">36</td><td>80</td><td>22</td></tr><tr><th>P1+P2</th><td class="">5</td><td class="">2</td><td class="ok">15</td><td class="">0</td><td>22</td><td>15</td></tr><tr><th>negative</th><td class="">3</td><td class="">6</td><td class="">0</td><td class="ok">51</td><td>60</td><td>51</td></tr></table>
+<p class="small">说明：这里的「对」只要求报告模式（仅P1 / 仅P2 / P1+P2 / 阴性）一致，<b>不要求菌名一致</b>。因此会出现 E1「模式碰巧对、菌名不对」——在「v2新引入」的12例里至少有若干例属于这种情况（见下）。</p>
+<h3>E1 对照混淆（对角）</h3>
+<table><tr><th>金\预测</th><th>P1_only</th><th>P2_only</th><th>P1+P2</th><th>negative</th><th>对角</th></tr><tr><th>P1_only</th><td>32</td><td>1</td><td>3</td><td>2</td><td>32</td></tr><tr><th>P2_only</th><td>8</td><td>33</td><td>10</td><td>29</td><td>33</td></tr><tr><th>P1+P2</th><td>6</td><td>2</td><td>14</td><td>0</td><td>14</td></tr><tr><th>negative</th><td>4</td><td>9</td><td>0</td><td>47</td><td>47</td></tr></table>
+<div class="box">
+<b>相对 E1 的三种增量</b>
+<ul>
+<li>v2 新引入错误（E1模式对、v2错）：<b>12</b></li>
+<li>E1本来就错、v2没修好：<b>69</b>（同模式 66，改写仍错 3）</li>
+<li>v2 修好：<b>5</b>（多为金标阴性、E1误报P2，被轴E压回阴性）</li>
+</ul>
+P2_only→阴性：E1 29/80 → v2 <b>36/80</b>（变差 +7）。
+其中 v2 的36例里，E1本就阴性27，E1原本P2_only被打掉 <b>9</b>，PARSE_FAIL 0。
+</div>
+<h4>典型：v2 新引入错误（前10）</h4><table><tr><th>ID</th><th>金模式</th><th>金P1/P2</th><th>E1</th><th>v2</th><th>PARSE_FAIL</th><th>用过笔记</th></tr><tr><td>[病例编号已隐去]</td><td>P1_only</td><td>['无乳链球菌']/[]</td><td>P1_only</td><td>negative</td><td>False</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-R-17a358de0b&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>P2_only</td><td>[]/['痤疮丙酸杆菌']</td><td>P2_only</td><td>P1_only</td><td>False</td><td class='small'>[&#x27;N-L-inflam_support&#x27;, &#x27;N-R-9d410cb0cc&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>P2_only</td><td>[]/['奥斯陆莫拉菌', '藤黄微球菌', '轻型链球菌']</td><td>P2_only</td><td>negative</td><td>False</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-L-inflam_support&#x27;, &#x27;N-R-9d410cb0cc&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>P2_only</td><td>[]/['痤疮丙酸杆菌', '结核分枝杆菌复合群']</td><td>P2_only</td><td>negative</td><td>False</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-L-inflam_support&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>P2_only</td><td>[]/['藤黄微球菌', '表皮葡萄球菌']</td><td>P2_only</td><td>P1+P2</td><td>False</td><td class='small'>[&#x27;N-L-inflam_support&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>P2_only</td><td>[]/['限制性马拉色菌']</td><td>P2_only</td><td>negative</td><td>False</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-R-17a358de0b&#x27;, &#x27;N-L-inflam_support&#x27;, &#x27;N-R-a72db1c79c&#x27;, &#x27;N-R-9d410cb0cc&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>P2_only</td><td>[]/['痤疮丙酸杆菌']</td><td>P2_only</td><td>negative</td><td>False</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-R-17a358de0b&#x27;, &#x27;N-L-inflam_support&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>P2_only</td><td>[]/['藤黄微球菌']</td><td>P2_only</td><td>negative</td><td>False</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-R-17a358de0b&#x27;, &#x27;N-R-a72db1c79c&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>P2_only</td><td>[]/['轻型链球菌']</td><td>P2_only</td><td>negative</td><td>False</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-R-17a358de0b&#x27;, &#x27;N-R-a72db1c79c&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>P2_only</td><td>[]/['球形马拉色菌', '痤疮丙酸杆菌']</td><td>P2_only</td><td>negative</td><td>False</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-R-17a358de0b&#x27;, &#x27;N-R-a72db1c79c&#x27;]</td></tr></table>
+<h4>典型：v2 修好（全部5）</h4><table><tr><th>ID</th><th>金模式</th><th>金P1/P2</th><th>E1</th><th>v2</th><th>PARSE_FAIL</th><th>用过笔记</th></tr><tr><td>[病例编号已隐去]</td><td>negative</td><td>[]/[]</td><td>P2_only</td><td>negative</td><td>False</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-R-17a358de0b&#x27;, &#x27;N-L-inflam_support&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>negative</td><td>[]/[]</td><td>P2_only</td><td>negative</td><td>False</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-R-17a358de0b&#x27;, &#x27;N-L-inflam_support&#x27;, &#x27;N-R-a72db1c79c&#x27;, &#x27;N-R-9d410cb0cc&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>P1+P2</td><td>['人类疱疹病毒5型(CMV)', '结核分枝杆菌复合群']/['嗜麦芽窄食单胞菌']</td><td>P1_only</td><td>P1+P2</td><td>False</td><td class='small'>[&#x27;N-R-17a358de0b&#x27;, &#x27;N-R-9d410cb0cc&#x27;, &#x27;N-R-3db6dedd4b&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>negative</td><td>[]/[]</td><td>P2_only</td><td>negative</td><td>False</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-R-17a358de0b&#x27;, &#x27;N-L-inflam_support&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>negative</td><td>[]/[]</td><td>P2_only</td><td>negative</td><td>False</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-R-17a358de0b&#x27;, &#x27;N-R-a72db1c79c&#x27;, &#x27;N-R-9d410cb0cc&#x27;, &#x27;N-R-3db6dedd4b&#x27;]</td></tr></table>
+<div class="box warnbox"><b>注意「模式碰巧对」</b>：下列病例 E1 报告模式与金标相同，但病原并不相同，被算进「E1对→v2错」的模式口径：
+<ul><li>[病例编号已隐去]: 金P1=[&#x27;无乳链球菌&#x27;]；E1报P1=[&#x27;人类疱疹病毒1型(HSV1)&#x27;] P2=[]；v2→negative</li><li>[病例编号已隐去]: 金P1=[]；E1报P1=[] P2=[&#x27;粪肠球菌&#x27;]；v2→P1_only</li><li>[病例编号已隐去]: 金P1=[]；E1报P1=[] P2=[&#x27;奥斯陆莫拉菌&#x27;]；v2→negative</li><li>[病例编号已隐去]: 金P1=[]；E1报P1=[] P2=[&#x27;结核分枝杆菌复合群&#x27;]；v2→negative</li><li>[病例编号已隐去]: 金P1=[]；E1报P1=[] P2=[&#x27;头葡萄球菌&#x27;, &#x27;限制性马拉色菌&#x27;]；v2→negative</li><li>[病例编号已隐去]: 金P1=[]；E1报P1=[] P2=[&#x27;轻型链球菌&#x27;]；v2→negative</li><li>[病例编号已隐去]: 金P1=[]；E1报P1=[] P2=[&#x27;限制性马拉色菌&#x27;]；v2→negative</li><li>[病例编号已隐去]: 金P1=[]；E1报P1=[] P2=[&#x27;球形马拉色菌&#x27;]；v2→negative</li></ul>
+</div>
+
+<h2>2. 错例归因（哪个环节）</h2>
+<p>以下为<b>多标签</b>（一例可属多桶；分母=81）。互斥主因表在后。</p>
+<table><tr><th>环节/标签</th><th>例数</th><th>占错例</th><th>说明</th></tr><tr><td>轴E/R阴性抑制P2</td><td>36</td><td>44.4%</td><td>可重叠，分母=病例级错 81</td></tr><tr><td>使用轴E笔记且结果抑P2</td><td>36</td><td>44.4%</td><td>可重叠，分母=病例级错 81</td></tr><tr><td>E1原本错、v2未修好</td><td>66</td><td>81.5%</td><td>可重叠，分母=病例级错 81</td></tr><tr><td>v2比E1新引入错误</td><td>12</td><td>14.8%</td><td>可重叠，分母=病例级错 81</td></tr><tr><td>决策时使用了笔记</td><td>61</td><td>75.3%</td><td>可重叠，分母=病例级错 81</td></tr><tr><td>LLM解析失败回退E1</td><td>5</td><td>6.2%</td><td>可重叠，分母=病例级错 81</td></tr><tr><td>E1错且v2改写但仍错</td><td>3</td><td>3.7%</td><td>可重叠，分母=病例级错 81</td></tr><tr><td>候选缺失/本体不对齐</td><td>1</td><td>1.2%</td><td>可重叠，分母=病例级错 81</td></tr></table>
+
+<h3>互斥主因（优先级：候选缺失 → 解析失败 → 轴E阴抑P2 → 新引入 → 改写仍错 → E1同错）</h3>
+<table><tr><th>主因</th><th>例数</th><th>占比</th><th>典型病例</th></tr><tr><td>轴E/R阴性抑制P2</td><td>36</td><td>44.4%</td><td class="small">[病例编号已隐去] 金P2_only→预negative（E1:negative） feats=奥斯陆莫拉菌:SMRN=4/NC=4,限制性马拉色菌:SMRN=5/NC=5；[病例编号已隐去] 金P2_only→预negative（E1:negative） feats=痤疮丙酸杆菌:SMRN=2/NC=0；[病例编号已隐去] 金P2_only→预negative（E1:negative） feats=沃氏葡萄球菌:SMRN=3/NC=0,痤疮丙酸杆菌:SMRN=3/NC=7</td></tr><tr><td>E1原本错且v2未改</td><td>34</td><td>42.0%</td><td class="small">[病例编号已隐去] 金P1+P2→预P1_only（E1:P1_only） feats=人类疱疹病毒5型(CMV):SMRN=107/NC=0,头葡萄球菌:SMRN=4/NC=13；[病例编号已隐去] 金P2_only→预P1+P2（E1:P1+P2） feats=结核分枝杆菌复合群:SMRN=5/NC=0,限制性马拉色菌:SMRN=5/NC=2；[病例编号已隐去] 金P2_only→预P1_only（E1:P1_only） feats=乳明串珠菌:SMRN=38/NC=0,痤疮丙酸杆菌:SMRN=1/NC=1</td></tr><tr><td>LLM解析失败回退E1</td><td>5</td><td>6.2%</td><td class="small">[病例编号已隐去] 金negative→预P2_only（E1:P2_only） feats=盐单胞菌*:SMRN=7/NC=0；[病例编号已隐去] 金P1+P2→预P2_only（E1:P2_only） feats=中间型链球菌:SMRN=3/NC=0,藤黄微球菌:SMRN=3/NC=0；[病例编号已隐去] 金negative→预P2_only（E1:P2_only） feats=近平滑念珠菌:SMRN=4/NC=1</td></tr><tr><td>LLM决策改写但仍错</td><td>3</td><td>3.7%</td><td class="small">[病例编号已隐去] 金P2_only→预P1_only（E1:negative） feats=摩氏摩根菌:SMRN=40/NC=0,溶血葡萄球菌:SMRN=1/NC=0；[病例编号已隐去] 金P2_only→预P1_only（E1:negative） feats=头葡萄球菌:SMRN=1/NC=1,异栖克雷伯菌:SMRN=4/NC=0；[病例编号已隐去] 金negative→预P2_only（E1:P1_only） feats=烟曲霉:SMRN=12/NC=0</td></tr><tr><td>v2相对E1新引入错误</td><td>2</td><td>2.5%</td><td class="small">[病例编号已隐去] 金P2_only→预P1_only（E1:P2_only） feats=痤疮丙酸杆菌:SMRN=3/NC=15,粪肠球菌:SMRN=6/NC=0；[病例编号已隐去] 金P2_only→预P1+P2（E1:P2_only） feats=大肠埃希菌:SMRN=4/NC=0,藤黄微球菌:SMRN=3/NC=0</td></tr><tr><td>候选缺失/本体不对齐</td><td>1</td><td>1.2%</td><td class="small">[病例编号已隐去] 金P1_only→预negative（E1:P1_only） feats=无乳链球菌:NOT_IN_CAND</td></tr></table>
+
+<h3>P2_only → 阴性 深挖（n=36）</h3>
+<table><tr><th>ID</th><th>E1模式</th><th>PARSE_FAIL</th><th>金标菌特征</th><th>用过笔记</th></tr><tr><td>[病例编号已隐去]</td><td>negative</td><td>False</td><td class='small'>奥斯陆莫拉菌 SMRN=4.0 NC=4.0 E1有=False, 限制性马拉色菌 SMRN=5.0 NC=5.0 E1有=False</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-R-17a358de0b&#x27;, &#x27;N-L-inflam_support&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>negative</td><td>False</td><td class='small'>痤疮丙酸杆菌 SMRN=2.0 NC=0.0 E1有=False</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-R-17a358de0b&#x27;, &#x27;N-L-inflam_support&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>negative</td><td>False</td><td class='small'>沃氏葡萄球菌 SMRN=3.0 NC=0.0 E1有=False, 痤疮丙酸杆菌 SMRN=3.0 NC=7.0 E1有=False</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-R-17a358de0b&#x27;, &#x27;N-L-inflam_support&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>negative</td><td>False</td><td class='small'>痤疮丙酸杆菌 SMRN=14.0 NC=12.0 E1有=False</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-R-17a358de0b&#x27;, &#x27;N-L-inflam_support&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>P2_only</td><td>False</td><td class='small'>奥斯陆莫拉菌 SMRN=10.0 NC=4.0 E1有=True, 藤黄微球菌 SMRN=4.0 NC=4.0 E1有=False, 轻型链球菌 SMRN=3.0 NC=1.0 E1有=False</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-L-inflam_support&#x27;, &#x27;N-R-9d410cb0cc&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>P2_only</td><td>False</td><td class='small'>痤疮丙酸杆菌 SMRN=3.0 NC=26.0 E1有=False, 结核分枝杆菌复合群 SMRN=3.0 NC=0.0 E1有=True</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-L-inflam_support&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>P2_only</td><td>False</td><td class='small'>限制性马拉色菌 SMRN=3.0 NC=1.0 E1有=True</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-R-17a358de0b&#x27;, &#x27;N-L-inflam_support&#x27;, &#x27;N-R-a72db1c79c&#x27;, &#x27;N-R-9d410cb0cc&#x27;, &#x27;N-R-3db6dedd4b&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>negative</td><td>False</td><td class='small'>藤黄微球菌 SMRN=3.0 NC=0.0 E1有=False, 颗粒丙酸杆菌 SMRN=16.0 NC=0.0 E1有=False</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-L-inflam_support&#x27;, &#x27;N-R-9d410cb0cc&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>negative</td><td>False</td><td class='small'>痤疮丙酸杆菌 SMRN=4.0 NC=41.0 E1有=False</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-R-17a358de0b&#x27;, &#x27;N-R-a72db1c79c&#x27;, &#x27;N-R-9d410cb0cc&#x27;, &#x27;N-R-3db6dedd4b&#x27;, &#x27;N-R-e34c464dd8&#x27;]</td></tr><tr><td>[病例编号已隐去]</td><td>P2_only</td><td>False</td><td class='small'>痤疮丙酸杆菌 SMRN=3.0 NC=6.0 E1有=True</td><td class='small'>[&#x27;N-E-case_neg_vs_pos&#x27;, &#x27;N-R-17a358de0b&#x27;, &#x27;N-L-inflam_support&#x27;]</td></tr></table>
+<p class="small">代码证据：<code>cda_infer_v2.py</code> 在 axis_E=negative 时条件删除弱 P2（不清空 P1）；测试时 36/36 此类错例都用了 <code>N-E-case_neg_vs_pos</code>。</p>
+
+<h3>条目级漏报环节</h3>
+<p>P1 漏/错级共 10；P2 漏报共 83（金标P2条目149，v2召回55，漏94量级；此处按「未进入P1且未进P2」统计为 83）。</p>
+<div style="display:flex;gap:16px;flex-wrap:wrap">
+<div style="flex:1;min-width:280px"><h4>P1</h4><table><tr><th>环节</th><th>条数</th></tr><tr><td>E1证据模型漏选</td><td>5</td></tr><tr><td>E1证据漏选(解析失败同错)</td><td>3</td></tr><tr><td>候选生成/本体对齐</td><td>1</td></tr><tr><td>E1/LLM级别错(P1→P2)</td><td>1</td></tr></table></div>
+<div style="flex:1;min-width:280px"><h4>P2</h4><table><tr><th>环节</th><th>条数</th></tr><tr><td>轴E阴性抑制P2</td><td>43</td></tr><tr><td>E1证据模型漏选</td><td>37</td></tr><tr><td>LLM解析失败回退(E1也漏)</td><td>3</td></tr></table></div>
+</div>
+<p>PARSE_FAIL：共 17 例（错例中 5，碰巧仍对 12）。候选缺失：1 例（[{&#x27;sid&#x27;: &#x27;[病例编号已隐去]&#x27;, &#x27;missing&#x27;: [&#x27;无乳链球菌&#x27;], &#x27;gold_mode&#x27;: &#x27;P1_only&#x27;}]）。</p>
+
+<h2>3. 经验总结有没有质量检测？</h2>
+<div class="box crit">
+<b>结论：没有文字/事实正确性质检。</b>流水线只有「统计骨架 → LLM润色 → 翻转净收益筛选」。
+<ul>
+<li><b>Phase I 生成</b>（<code>notes_v2.py</code> <code>aggregate_to_notes</code>）：按 E1 OOF 错例聚合，写入 SMRN 中位数等；<u>不检查</u>语义。</li>
+<li><b>Phase I 润色</b>（<code>llm_enrich_notes</code> L409–460）：提示「不要编造具体数值」，但<u>无自动核对</u>；成功后 <code>flags.hypothesis_text=True</code>。</li>
+<li><b>Phase II 翻转筛选</b>（<code>apply_flip_stats</code> L512–531）：仅 <code>net_flips=b-h&gt;0</code> 且 <code>support_n≥3</code> → <code>accepted</code>。</li>
+<li><b>额外捷径</b>（<code>run_ddx_v2.py</code> phase2_flips L172–186）：强制接受 <code>N-E-case_neg_vs_pos</code> / <code>N-L-inflam_support</code>；若 accepted&lt;5 再按 support 拔高 candidate 到约12条。</li>
+</ul>
+代码位置：<code>notes_v2.py:409-460 llm_enrich_notes</code> <code>notes_v2.py:512-531 apply_flip_stats</code> <code>run_ddx_v2.py:119-186 phase2_flips (+ 强制 accept E/L, top-up to 12)</code> 
+</div>
+<p>Phase1 共 80 条骨架/润色笔记 → Phase2 仍 80 条，其中 accepted=11 进入 <code>notes_for_test.json</code>。池内把 NC 写成「中性粒细胞」的有 <b>16</b> 条；正确写「阴性对照」且未写中性粒的 29 条——说明润色阶段错误是系统性的，筛选未拦截。</p>
+
+<h2>4. 11 条采纳笔记逐条核查</h2>
+<p>判定汇总：{&#x27;部分错&#x27;: 7, &#x27;错&#x27;: 4}（对=0）。</p>
+<table>
+<tr><th>笔记</th><th>判定</th><th>pair</th><th>decision_text 摘要</th><th>问题证据</th></tr>
+<tr class="warn"><td>N-E-case_neg_vs_pos<br><span class="small">轴E support=204 net=47</span></td>
+    <td><b>部分错</b></td>
+    <td class="small">CASE_NEGATIVE vs CASE_WEAKPOS</td>
+    <td class="small">在轴E修补策略下，整例阴/阳错共204例，核心规则为：当判读为阴性但存在可疑信号时，不清空P1（即保留潜在病原体列表），以避免漏检。对于弱阳性结果，需重点评估其可信度，若P1中序列数极低或仅单端匹配，应视为疑似污染或背景，而非确证病原体。判阴不清空P1意味着即使最终报告为阴性，也需在备注中提示可能的低载量病原体，供临床参考。…</td>
+    <td class="small">含「假设」措辞：LLM 润色时自行设定阈值，未经数据验证<br>部分正确: 「判阴不清空P1」与代码一致；但交互规则里自造序列数阈值(≥3/&lt;5)无训练统计支撑</td></tr><tr class="warn"><td>N-L-inflam_support<br><span class="small">轴L support=100 net=31</span></td>
+    <td><b>部分错</b></td>
+    <td class="small">INFLAM_SUPPORT vs INFLAM_WEAK</td>
+    <td class="small">在炎症轴L中，INFLAM_SUPPORT与INFLAM_WEAK的鉴别核心在于宿主炎症反应强度与mNGS病原体证据的匹配程度。INFLAM_SUPPORT指CRP/IL-6显著升高（假设高于正常上限2倍以上）且mNGS检出与临床表现一致的病原体（如高序列数、高基因组覆盖度），提示感染可能性大，应优先考虑抗感染治疗。INFLAM_WEAK则表现为CRP/IL-6轻度升高（假设在正常上限1-2倍之间）或mNGS检出低序列数、低丰度病原体，…</td>
+    <td class="small">含「假设」措辞：LLM 润色时自行设定阈值，未经数据验证<br>support_n=100 为代码硬编码占位(notes_v2.py)，非真实错例计数；support_cases 为空</td></tr><tr class="warn"><td>N-R-17a358de0b<br><span class="small">轴R support=53 net=40</span></td>
+    <td><b>部分错</b></td>
+    <td class="small">PATTERN:P2_only vs PATTERN:P1+P2</td>
+    <td class="small">当mNGS报告呈现P2_only（仅检出次要病原体）与P1+P2（同时检出主要和次要病原体）两种模式时，鉴别核心在于P1的存在与否及其临床意义。P2_only通常提示单一机会性病原体或背景菌群，可能为定植或污染；而P1+P2则提示主要病原体（P1）与次要病原体（P2）共存，需优先考虑P1的致病性。决策时需结合患者免疫状态、感染部位、临床表现及P1/P2的致病力等级：若P1为明确致病菌（如结核分枝杆菌、肺炎链球菌），则P1+P2模式更支持…</td>
+    <td class="small">轴R笔记无定量鉴别特征(mngs/lab favor 为空)，主要靠 LLM 套话</td></tr><tr class="warn"><td>N-R-a72db1c79c<br><span class="small">轴R support=40 net=30</span></td>
+    <td><b>部分错</b></td>
+    <td class="small">PATTERN:P2_only vs PATTERN:P1_only</td>
+    <td class="small">当mNGS报告仅检出单一病原体（P2_only）时，需重点评估该病原体与临床感染灶的吻合度，并考虑是否为真正致病菌或污染菌；当仅检出另一种病原体（P1_only）时，需结合流行病学史和临床表现判断其致病可能性。若报告结构显示仅检出P2而漏报P1，可能因序列数阈值设定过高或生物信息学分析遗漏导致；反之，仅检出P1而漏报P2，则可能因样本中P2载量过低或提取效率差异所致。在鉴别时，应优先关注病原体的致病性、丰度及与临床的关联性，而非单纯依赖…</td>
+    <td class="small">轴R笔记无定量鉴别特征(mngs/lab favor 为空)，主要靠 LLM 套话</td></tr><tr class="bad"><td>N-C-a332f78db8<br><span class="small">轴C support=21 net=1</span></td>
+    <td><b>错</b></td>
+    <td class="small">结核分枝杆菌复合群#P1 vs 结核分枝杆菌复合群#P2</td>
+    <td class="small">本对鉴别难点在于结核分枝杆菌复合群内部亚种（如结核分枝杆菌与牛分枝杆菌）或不同菌株间的错级分类。基于统计骨架，P1侧中位SMRN=3.0（低值），P2侧=19.0（高值），且错误类型包括P1_to_P2和P2_to_P1，失败模式为grade_threshold。提示系统在设定分级阈值时，可能将低丰度样本（P1）误判为高丰度（P2），或反之。鉴别要点：1）结合SMRN绝对值：若样本SMRN&lt;5，倾向P1侧（低载量或非复制态）；若SMRN…</td>
+    <td class="small">方向与全训练集相反: 笔记称 P1中位SMRN=3.0、P2中位=19.0（来自E1错级子集），并写「SMRN&lt;5倾向P1、&lt;...&gt;倾向P2」<br>全训练集复算: P1 n=15 中位SMRN=82.0；P2 n=36 中位SMRN=5.0（P1应高于P2）<br>discriminators 字段 favor_A.op=higher 但 threshold=3 &lt; favor_B.threshold=19，规则自相矛盾<br>把复合群内部亚种错级说成主因，混淆了 P1/P2 临床分级与亚种鉴定</td></tr><tr class="warn"><td>N-R-9d410cb0cc<br><span class="small">轴R support=21 net=19</span></td>
+    <td><b>部分错</b></td>
+    <td class="small">PATTERN:P1_only vs PATTERN:P1+P2</td>
+    <td class="small">当mNGS报告仅检出单一病原体（P1_only）时，通常提示该病原体为当前感染的主要病因，但需排除污染或定植可能。当同时检出两种病原体（P1+P2）时，可能代表混合感染、继发感染或其中一种为背景菌。鉴别要点包括：1）病原体的致病性等级：若P2为常见定植菌（如凝固酶阴性葡萄球菌）或环境菌（如痤疮丙酸杆菌），则P1+P2模式可能仍以P1为主要致病菌；2）序列数及相对丰度：若P1序列数显著高于P2，且P2序列数极低，则P2可能为背景噪音；3）…</td>
+    <td class="small">轴R笔记无定量鉴别特征(mngs/lab favor 为空)，主要靠 LLM 套话</td></tr><tr class="bad"><td>N-A-1b29981ed4<br><span class="small">轴A support=20 net=2</span></td>
+    <td><b>错</b></td>
+    <td class="small">鲍曼不动杆菌 vs BACKGROUND</td>
+    <td class="small">鉴别鲍曼不动杆菌与背景菌群时，应综合评估SMRN/NC比值和近窗炎症指标，避免仅依赖NC绝对值。鲍曼不动杆菌感染通常伴随SMRN/NC比值升高（即病原序列数相对中性粒细胞计数较高），且近窗炎症指标（如CRP、PCT或局部炎症标志物）显著上升；而背景菌群污染时，SMRN/NC比值往往较低，近窗炎症指标可能正常或仅轻度升高。若mNGS检出鲍曼不动杆菌但SMRN/NC比值低且炎症指标不显著，需警惕背景菌污染或定植可能。…</td>
+    <td class="small">术语错误: 把 NC 写成「中性粒细胞/计数」，正确应为阴性对照(negative control)序列数<br>概念错误: SMRN/NC 比值被解释为相对中性粒细胞，应为样本特异序列/阴性对照序列<br>含「假设」措辞：LLM 润色时自行设定阈值，未经数据验证<br>support_cases 20例中多数金标并非鲍曼不动杆菌(多为背景误报子集)；中位NC=1 确为阴性对照痕量，不是中性粒细胞</td></tr><tr class="warn"><td>N-R-3db6dedd4b<br><span class="small">轴R support=20 net=15</span></td>
+    <td><b>部分错</b></td>
+    <td class="small">PATTERN:P1+P2 vs PATTERN:P1_only</td>
+    <td class="small">当mNGS报告同时检出多种病原体（P1+P2）时，需警惕混合感染或污染可能；而仅检出单一病原体（P1_only）时，需排除假阳性或背景菌干扰。鉴别要点包括：1）P1+P2模式中，若两种病原体均具有临床相关性（如典型症状和影像学支持），则支持混合感染；若仅一种与临床吻合，则另一种可能为定植或污染。2）P1_only模式中，若序列数高且与临床高度一致，则支持单一病原体感染；若序列数低且无临床支持，则需考虑环境污染或试剂背景。3）应结合宿主反…</td>
+    <td class="small">轴R笔记无定量鉴别特征(mngs/lab favor 为空)，主要靠 LLM 套话</td></tr><tr class="warn"><td>N-R-e34c464dd8<br><span class="small">轴R support=19 net=11</span></td>
+    <td><b>部分错</b></td>
+    <td class="small">PATTERN:P1_only vs PATTERN:multi_P1</td>
+    <td class="small">当报告结构为PATTERN:P1_only（仅检出单一主要病原体）与PATTERN:multi_P1（检出多种主要病原体）时，鉴别要点在于：P1_only提示感染可能由单一病原体主导，而multi_P1则提示存在混合感染或污染/背景菌群干扰。需结合病原体种类、序列数、相对丰度及临床相关性进行分层：若multi_P1中多种病原体均具有高序列数和临床相符性，则支持混合感染；若仅一种病原体序列数显著高于其他，则可能为优势病原体合并低水平背景菌…</td>
+    <td class="small">轴R笔记无定量鉴别特征(mngs/lab favor 为空)，主要靠 LLM 套话</td></tr><tr class="bad"><td>N-A-7dbe45c46b<br><span class="small">轴A support=17 net=1</span></td>
+    <td><b>错</b></td>
+    <td class="small">粪肠球菌 vs BACKGROUND</td>
+    <td class="small">当mNGS检出粪肠球菌时，需结合SMRN/NC比值（即特异性微生物读数与非特异性背景读数之比）和近窗炎症指标（如感染部位邻近组织的炎症反应）进行综合判断，避免仅依赖中性粒细胞计数（NC）。若SMRN/NC比值偏低且近窗炎症不明显，则粪肠球菌可能为背景菌群；若比值升高或近窗炎症显著，则提示真实感染。漏报（1例）可能因低SMRN导致信号被掩盖，误报（16例）多因背景菌群被误判为病原。…</td>
+    <td class="small">术语错误: 把 NC 写成「中性粒细胞/计数」，正确应为阴性对照(negative control)序列数<br>概念错误: SMRN/NC 比值被解释为相对中性粒细胞，应为样本特异序列/阴性对照序列<br>support_cases 17例中位SMRN=6、中位NC=0；正文前半把 NC 说成「非特异性背景读数」尚可，后半又写「中性粒细胞计数（NC）」自相矛盾</td></tr><tr class="bad"><td>N-R-d6731dcfaf<br><span class="small">轴R support=14 net=11</span></td>
+    <td><b>错</b></td>
+    <td class="small">PATTERN:P1+P2 vs PATTERN:multi_P1</td>
+    <td class="small">当报告结构呈现为PATTERN:P1+P2（即同一份标本中同时检出两种病原体）与PATTERN:multi_P1（即同一患者多次送检均检出同一种病原体）时，鉴别核心在于区分&#x27;共感染&#x27;与&#x27;持续感染&#x27;。若为P1+P2模式，通常提示混合感染，需评估两种病原体的致病性权重及协同作用，治疗上需覆盖所有致病菌；若为multi_P1模式，则提示单一病原体的持续存在或复发，需关注耐药性演变或治疗不彻底。在14例错误案例中，主要失败模式为&#x27;聚合错误&#x27;，即…</td>
+    <td class="small">定义错误: multi_P1 在代码中=同一病例检出多个P1主因病原，不是「同一患者多次送检」<br>轴R笔记无定量鉴别特征(mngs/lab favor 为空)，主要靠 LLM 套话</td></tr>
+</table>
+<div class="box warnbox">
+<b>最严重的两类事实错误</b>
+<ol>
+<li><b>NC≠中性粒细胞</b>：在 mNGS 管线里 NC=阴性对照序列数。采纳笔记 <code>N-A-1b29981ed4</code>（鲍曼）、<code>N-A-7dbe45c46b</code>（粪肠球菌）把 SMRN/NC 解释成「相对中性粒细胞」。Phase1 池 16/80 条同类错误。</li>
+<li><b>multi_P1≠多次送检</b>：代码 <code>pattern_of</code> 定义 multi_P1=同一病例多个 P1；<code>N-R-d6731dcfaf</code> 写成「同一患者多次送检/持续感染」。</li>
+<li><b>结核 P1/P2 SMRN 方向写反</b>：<code>N-C-a332f78db8</code> 在错级子集上得到 P1中位3、P2中位19，并教模型「低SMRN→P1」；全训练集复算 P1中位82（n=15）vs P2中位5（n=36），方向相反，且 favor_A/favor_B 阈值自相矛盾。</li>
+</ol>
+</div>
+
+<h2>5. 与早期《错误归因.md》对照</h2>
+<div class="box">
+<ul>
+<li>旧文对象是 BASE/LLM 双轮系统，不是 E1/v2；当时 P1 错误里约 9/24 来自工程/本体（结核复合群名、候选截断），约15/24 模型判断；P2 低召回主因是污染规则与标注口径冲突，P2-only 整例判阴两轮合计61/160。</li>
+<li><b>变化</b>：v2/E1 已把 P1 条目召回拉到 62/72，旧「工程漏P1」占比明显下降；结核本体仍可能个案存在，但本轮测试集候选缺失仅1例（无乳链球菌）。</li>
+<li><b>新主导</b>：轴E/R 阴性抑制弱 P2（P2_only→阴 36/80，差于E1的29/80）+ 无质检的错误笔记被翻转统计放行 + 解析失败回退。</li>
+<li>旧文提到的「NC痕量当污染」仍在，但现在还多了一步：笔记把 NC <i>误译</i> 成中性粒细胞，可能强化错误推理。</li>
+</ul>
+</div>
+
+<h2>6. 建议修复方向（不执行）</h2>
+<ol>
+<li>轴E：禁止在金标/灰区存在中等P2证据时整例清P2；阴性抑制仅针对极低SMRN且NC相对高的背景菌，并单独评P2召回</li><li>笔记质检门禁：上线前跑术语词典(NC=阴性对照)、schema定义(multi_P1)、统计方向与全训练集一致性校验；失败则拒绝accepted</li><li>解析失败：修复JSON schema/重试，避免静默回退掩盖v2与E1差异</li><li>N-C结核笔记：用全训练集P1/P2 SMRN分布重写，删除「低SMRN→P1」反向规则</li><li>评测：病例级4类准确率之外，必须并行报 exact pathogen 与条目级，避免E1「模式碰巧对」</li>
+</ol>
+
+<h2>附录：数字来源</h2>
+<p class="small">全部由 <code>badcase_v2/analyze_badcase_v2.py</code> 与后续 refinement 从 <code>results/E1|E3v2/preds.json</code>、<code>notes_for_test.json</code>、<code>phase1/notes_enriched.json</code>、<code>phase2/notes_final.json</code>、<code>sample_results_de_20250720.tsv</code>、候选 units 离线算出；原始汇总见 <code>analysis.json</code>。</p>
+</body></html>

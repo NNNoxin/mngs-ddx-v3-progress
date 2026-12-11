@@ -1,0 +1,42 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>运行结果 · mNGS DDx v3 优化</title><style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1d2333;--muted:#667085;--line:#e4e7ef;--accent:#3451b2;--ok:#137a4b;--warn:#b54708;--bad:#b42318;--todo:#667085}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{background:#1f2a5a;color:#fff;padding:18px 28px}header h1{margin:0;font-size:20px}header .sub{opacity:.8;font-size:13px;margin-top:4px}
+nav{display:flex;flex-wrap:wrap;gap:6px;background:#fff;border-bottom:1px solid var(--line);padding:8px 20px;position:sticky;top:0;z-index:5}
+nav a{padding:6px 12px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}nav a.on{background:var(--accent);color:#fff}
+main{max-width:1180px;margin:0 auto;padding:22px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+h2{font-size:18px;margin:22px 0 8px}h3{font-size:15px;margin:12px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}th{background:#f1f3f9}
+code{background:#f1f3f9;padding:1px 5px;border-radius:4px;font-size:12.5px;word-break:break-all}
+.pill{display:inline-block;padding:1px 9px;border-radius:999px;font-size:12px;font-weight:600}
+.s-done{background:#e7f6ee;color:var(--ok)}.s-fix{background:#fff4e5;color:var(--warn)}.s-todo{background:#eef0f4;color:var(--todo)}.s-base{background:#e8edfb;color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}.kpi .v{font-size:24px;font-weight:700}.kpi .l{color:var(--muted);font-size:13px}
+.tl{border-left:3px solid #c9d2ee;margin-left:10px;padding-left:18px}.ev{position:relative;margin:0 0 18px}.ev:before{content:"";position:absolute;left:-27px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.ev .t{color:var(--muted);font-size:13px}.muted{color:var(--muted)}.small{font-size:12.5px}
+iframe{width:100%;height:720px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.bar{height:10px;background:#eef0f4;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}
+</style></head><body>
+<header><h1>mNGS 病原归因 DDx v3 优化 · 项目进度站</h1><div class="sub">孙米子 · 金标准=一声 P1/P2 · 开发只用训练集折外 · 测试集只在方案冻结后评一次 · 站点生成时间 2026-12-11 16:26（北京时间）</div></header>
+<nav><a href="index.html" class="">进度看板</a><a href="timeline.html" class="">版本时间线</a><a href="results.html" class="on">运行结果</a><a href="code.html" class="">代码与路径</a><a href="reflection.html" class="">反思与 bad case</a><a href="boards.html" class="">历史看板汇总</a></nav><main>
+<h2>v3 优化各版本运行结果</h2>
+<table><tr><th>版本</th><th>条目</th><th>层面</th><th>结果</th><th>产物</th></tr>
+<tr><td>第 1 版</td><td>第 10 条底座</td><td>训练集折外预测（E1 基线）</td><td>4 类 612/1000；整份一致 436/1000；P1 F1 0.7447；P2 F1 0.4811；各类召回 P1_only 134/189、P2_only 177/398、P1+P2 62/110、negative 239/303</td><td><code>results/eval_oof/e1_baseline_2fold.json</code></td></tr>
+<tr><td>第 1 版</td><td>第 3 条 v1</td><td>笔记</td><td>池 80 拒绝 19（术语 16、支持数 1、方向 1、定义 1）；有术语误报</td><td><code>results/fact_gate/</code></td></tr>
+<tr><td>第 1 版</td><td>第 4 条 v1</td><td>笔记</td><td>骨架数字抄自笔记自身字段，结核方向反；误伤列表编号与名称</td><td><code>results/skeleton/</code></td></tr>
+<tr><td>第 2 版</td><td>第 3 条 v2</td><td>笔记</td><td>池 80 拒绝 22（术语 15、方向 6、支持数 1、定义 1）；原采纳 11 条 6 通过 / 5 拒绝；支持数从 errors.json 复算 79 条一致、1 条无法复算</td><td><code>results/fact_gate_v2_final3/</code></td></tr>
+<tr><td>第 2 版</td><td>第 4 条 v2</td><td>笔记</td><td>79/80 条可计算骨架；结核渲染 P1 82.0（n=15）&gt; P2 5.0（n=36）；误伤 13+25 → 0；删掉无依据数字 199 处（池）</td><td><code>results/skeleton_v2_final3/</code></td></tr>
+<tr><td>—</td><td>第 3、4 条</td><td>预测</td><td class="muted">尚无。门禁与骨架未接入推理流程，预测层面对比计划在第 5 条对照实验中做</td><td><code>results/replay_approx/replay_report.json</code>（can_replay_reliably=false）</td></tr>
+</table>
+<h2>v2 历史测试集结果（200 例，严格口径，交接时已评）</h2>
+<table><tr><th>系统</th><th>病例级 4 类</th><th>P1 召回</th><th>P2 召回</th><th>整份一致</th><th>阴性判对</th></tr>
+<tr><td>BASE</td><td>115/200</td><td>48/72</td><td>39/149</td><td>73/200</td><td>49/60</td></tr>
+<tr><td>E1</td><td>126/200</td><td>62/72</td><td>61/149</td><td>92/200</td><td>47/60</td></tr>
+<tr><td>旧 E3</td><td>117/200</td><td>61/72</td><td>47/149</td><td>94/200</td><td>55/60</td></tr>
+<tr><td>v2（E3′）</td><td>119/200</td><td>62/72</td><td>55/149</td><td>93/200</td><td>51/60</td></tr>
+</table>
+<p class="small muted">病例级 4 类数字来自交接文档与 badcase_v2/analysis.json；其余列来自 DDx_v2_实验/结果对比报告_v2.html。</p>
+<h2>早期算法版本（B0–B6，2026-09-04）</h2>
+<table><tr><th>版本</th><th>方法</th><th>结论摘要</th></tr>
+<tr><td>B0</td><td>确定性证据规则基线(无LLM)</td><td class='small'>test200: P1binF1 .709 (sens .75 spec .843 AUROC .890), Gate acc .635, tagP1 .562, Hit@1 .717, MRR .761, cov .68。</td></tr><tr><td>B1</td><td>DeepSeek flash 零样本(无隐藏思考)</td><td class='small'>test200 2rep均值: P1binF1 .732(sens .775 spec .854 AUROC .923), Gate acc .520, tagP1 .580, tagP2 .061, Hit@1 .683, MRR .722, cov .335。零样本偏保守(欠报P2/阴性)。</td></tr><tr><td>B2</td><td>+检索式静态 few-shot (episodic, k=6)</td><td class='small'>教模型&#x27;敢报&#x27;: sens .925(↑), spec .732(↓), tagP2 .125(↑↑), Hit@1 .775/MRR .793(↑), cov .477(↑), 但tagP1 F1 .547(略降)。权衡明显。</td></tr><tr><td>B4</td><td>+PlugMem式三层记忆(episodic+semantic+procedural)</td><td class='small'>更&#x27;报得准&#x27;: P1binF1 .762↑(spec .889↑ AUROC .931), tagP1 F1 .686↑↑(P .49→?.69量级), 但保守: sens .775、cov .310↓、Hit@1 .683↓、tagP2 .055↓。B4牺牲召回换精度→B5进化目标=保持精度恢复召回/P2。</td></tr><tr><td>B3</td><td>+harness自问/自评算子(两阶段)</td><td class='small'>test200均值见metrics: 与B2相近(略偏gate acc/tagP1微升)。两阶段自评对无记忆底座增益有限 → 更强的判别力来自记忆与自进化(后续B4/B5)。</td></tr><tr><td>B5</td><td>+自进化记忆(校准语义U1+按金标准模式平衡episodic U2)</td><td class='small'>test200均值: gate .532(+.005 vs B4), P1binF1 .761, sens .808(+.033) spec .864, tagP1 .685, tagP2 .060, Hit@1 .717(+.034), MRR .745(+.026), cov .338(+.028)。test转移增益温和(排序/覆盖/灵敏度↑)，val大增益未完全转移(val含自匹配膨胀)。诚实结论：进化方向正确但需更强机制。</td></tr><tr><td>B5p</td><td>+自进化记忆+剪枝(去静态procedural规则块)</td><td class='small'>test200均值见metrics: gate acc .55?; 见汇总: P1binF1/spec略降、cov .39↑、hit1 .73↑。剪枝提升覆盖与排序但牺牲部分精度——两条记忆路径仍需融合优化。</td></tr><tr><td>B5f</td><td>自进化融合版: 平衡episodic(U2)+队列校准(U1)+仅P1支持规则(剪枝cur_contam/no_infection)</td><td class='small'>test200: acc=0.538 | f1=0.763 | sens=0.833 | spec=0.850 | micro_f1=0.687 | micro_f1=0.085 | hit1=0.733 | mrr=0.753 | coverage=0.360。相对B4: 病例级P1 F1 +1.6pp(95%CI不含0, 显著, 双rep一致), gate+~1pp, hit1+1.5pp(CI触0), cov+.05; 相对B2:</td></tr><tr><td>B6-U2</td><td>消融: 仅平衡episodic(U2)</td><td class='small'>test200: acc=0.532 | f1=0.784 | sens=0.800 | spec=0.896 | micro_f1=0.688 | micro_f1=0.049 | hit1=0.700 | mrr=0.730 | coverage=0.312 → P1binF1 .784(全榜最高), spec .896, tagP1 .688；U2是主要驱动。</td></tr><tr><td>B6-U1</td><td>消融: 仅队列校准(U1)</td><td class='small'>test200: acc=0.542 | f1=0.766 | sens=0.792 | spec=0.882 | micro_f1=0.681 | micro_f1=0.058 | hit1=0.700 | mrr=0.734 | coverage=0.333 → 增益温和(gate .542, P1binF1 .766)；U1次要。</td></tr></table><p class='small muted'>早期版本用的是简表三分类等指标，和 DDx 的一声 P1/P2 口径不同，不能直接横向比较。</p></main></body></html>

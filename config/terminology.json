@@ -1,0 +1,29 @@
+{
+  "version": "v3-fact-gate-1",
+  "description": "可扩展术语表：笔记文字若把术语写成冲突含义则拒纳",
+  "terms": [
+    {
+      "id": "NC",
+      "canonical": "阴性对照",
+      "canonical_en": "negative control",
+      "aliases": ["阴性对照", "negative control", "NC对照", "阴性对照序列", "NC_SMRN", "NC序列"],
+      "forbidden_senses": [
+        {
+          "id": "neutrophil",
+          "label": "中性粒细胞",
+          "patterns": [
+            "NC.{0,12}中性粒",
+            "中性粒.{0,12}NC",
+            "NC.{0,8}计数",
+            "中性粒细胞计数（NC）",
+            "中性粒细胞\\(NC\\)",
+            "中性粒细胞（NC）",
+            "非特异性背景读数",
+            "相对中性粒细胞"
+          ],
+          "note": "NC 在本项目中指阴性对照序列数(NC_SMRN)，不是中性粒细胞计数"
+        }
+      ]
+    }
+  ]
+}

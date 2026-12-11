@@ -1,0 +1,52 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>代码与路径 · mNGS DDx v3 优化</title><style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1d2333;--muted:#667085;--line:#e4e7ef;--accent:#3451b2;--ok:#137a4b;--warn:#b54708;--bad:#b42318;--todo:#667085}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header{background:#1f2a5a;color:#fff;padding:18px 28px}header h1{margin:0;font-size:20px}header .sub{opacity:.8;font-size:13px;margin-top:4px}
+nav{display:flex;flex-wrap:wrap;gap:6px;background:#fff;border-bottom:1px solid var(--line);padding:8px 20px;position:sticky;top:0;z-index:5}
+nav a{padding:6px 12px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}nav a.on{background:var(--accent);color:#fff}
+main{max-width:1180px;margin:0 auto;padding:22px 20px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:14px 0}
+h2{font-size:18px;margin:22px 0 8px}h3{font-size:15px;margin:12px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}th{background:#f1f3f9}
+code{background:#f1f3f9;padding:1px 5px;border-radius:4px;font-size:12.5px;word-break:break-all}
+.pill{display:inline-block;padding:1px 9px;border-radius:999px;font-size:12px;font-weight:600}
+.s-done{background:#e7f6ee;color:var(--ok)}.s-fix{background:#fff4e5;color:var(--warn)}.s-todo{background:#eef0f4;color:var(--todo)}.s-base{background:#e8edfb;color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}.kpi .v{font-size:24px;font-weight:700}.kpi .l{color:var(--muted);font-size:13px}
+.tl{border-left:3px solid #c9d2ee;margin-left:10px;padding-left:18px}.ev{position:relative;margin:0 0 18px}.ev:before{content:"";position:absolute;left:-27px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.ev .t{color:var(--muted);font-size:13px}.muted{color:var(--muted)}.small{font-size:12.5px}
+iframe{width:100%;height:720px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.bar{height:10px;background:#eef0f4;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}
+</style></head><body>
+<header><h1>mNGS 病原归因 DDx v3 优化 · 项目进度站</h1><div class="sub">孙米子 · 金标准=一声 P1/P2 · 开发只用训练集折外 · 测试集只在方案冻结后评一次 · 站点生成时间 2026-12-11 16:26（北京时间）</div></header>
+<nav><a href="index.html" class="">进度看板</a><a href="timeline.html" class="">版本时间线</a><a href="results.html" class="">运行结果</a><a href="code.html" class="on">代码与路径</a><a href="reflection.html" class="">反思与 bad case</a><a href="boards.html" class="">历史看板汇总</a></nav><main>
+<h2>存放位置</h2>
+<table><tr><th>内容</th><th>位置</th></tr>
+<tr><td>我这边（云端工作机）v3 优化目录</td><td><code>/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化</code></td></tr>
+<tr><td>v3 优化代码</td><td><code>/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code</code></td></tr>
+<tr><td>v3 优化产物</td><td><code>/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results</code></td></tr>
+<tr><td>v2 实验（代码与结果）</td><td><code>/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v2_实验</code></td></tr>
+<tr><td>交接文档</td><td><code>/workspace/mngs-takeover/v3优化_交接/交接文档_v3优化.md</code></td></tr>
+<tr><td>数据（标签、候选、划分）</td><td><code>/workspace/mngs-takeover/mac_inputs2/mngs1200</code></td></tr>
+<tr><td>你 Mac 上的原始仓库</td><td><code>/Users/mizi/Desktop/13_RAG与科研项目/宏基因组病例诊断自进化harness</code>（仓库副本来源：git remote 记录的路径）</td></tr>
+<tr><td>GitHub</td><td id="gh">见页面顶部说明</td></tr>
+</table>
+<p class="small muted">代码目前没有单独的 git 提交历史，版本靠文件名后缀（v1 / v2 / final3）区分；文件表里的修改时间和 sha256 可用来确认版本。</p>
+<h2>v3 优化代码文件</h2>
+<table><tr><th>完整路径</th><th>行数</th><th>修改时间</th><th>sha256 前 12 位</th><th>开头说明</th></tr><tr><td><code>/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/compare_notes_v2.py</code></td><td>97</td><td>12-10 19:42</td><td><code>2726fb067198</code></td><td class='small'>第 3、4 条修正版：笔记层面前后对比（不调用大模型、不读测试集）。</td></tr><tr><td><code>/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/eval_oof.py</code></td><td>334</td><td>12-10 19:17</td><td><code>f5f786c0dfbf</code></td><td class='small'>训练集折外评测底座：三种口径 × 严格/别名；绝不评测测试集。</td></tr><tr><td><code>/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/fact_gate.py</code></td><td>582</td><td>12-10 19:18</td><td><code>763641b4015d</code></td><td class='small'>采纳前事实核查门禁（优化第 3 条）。</td></tr><tr><td><code>/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/fact_gate_v2.py</code></td><td>330</td><td>12-10 19:41</td><td><code>ecb47c3d7b92</code></td><td class='small'>采纳前事实核查门禁 v2（优化第 3 条修正版）。</td></tr><tr><td><code>/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/paths_v3.py</code></td><td>48</td><td>12-10 19:16</td><td><code>c25c5388aaa9</code></td><td class='small'>DDx v3 路径：不覆盖 v2；新产物只写入 DDx_v3_优化/。</td></tr><tr><td><code>/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/replay_approx.py</code></td><td>112</td><td>12-10 19:19</td><td><code>89a2a6b8c5c0</code></td><td class='small'>D：预测层面近似重放评估。</td></tr><tr><td><code>/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/run_batch_a34.py</code></td><td>26</td><td>12-10 19:19</td><td><code>e51761634d36</code></td><td class='small'>一键跑 A 评测底座 + B 门禁 + C 骨架 + D 近似重放。不调用大模型。</td></tr><tr><td><code>/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/stats_skeleton.py</code></td><td>360</td><td>12-10 19:19</td><td><code>556473ed8e08</code></td><td class='small'>统计骨架与文字分离（优化第 4 条）。</td></tr><tr><td><code>/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/stats_skeleton_v2.py</code></td><td>640</td><td>12-10 19:38</td><td><code>e6f3d780a33d</code></td><td class='small'>统计骨架与文字分离 v2（优化第 4 条修正版）。</td></tr><tr><td><code>/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/train_stats_skeleton.py</code></td><td>363</td><td>12-10 19:31</td><td><code>c18feff2584d</code></td><td class='small'>训练集统计骨架计算模块（优化第 4 条 v2 的基础，第 3 条方向/支持数检查共用）。</td></tr><tr><td><code>/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/config/definitions.json</code></td><td>50</td><td>12-10 19:16</td><td><code>508513d89ae8</code></td><td class='small'>{</td></tr><tr><td><code>/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/config/terminology.json</code></td><td>29</td><td>12-10 19:16</td><td><code>61c61b163581</code></td><td class='small'>{</td></tr><tr><td><code>/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/config/terminology_v2.json</code></td><td>39</td><td>12-10 19:40</td><td><code>be8213e539fc</code></td><td class='small'>{</td></tr></table>
+<h2>代码框架</h2>
+<ul>
+<li><code>paths_v3.py</code>：路径常量。</li>
+<li><code>eval_oof.py</code>：第 10 条评测底座，复用 v2 Phase I 的 E1 两折折外预测，输出病例级 4 类、整份一致、条目级 P1/P2 三种口径。</li>
+<li><code>fact_gate.py</code> → <code>fact_gate_v2.py</code>：第 3 条采纳前事实核查门禁（术语、定义、统计方向、支持数）。</li>
+<li><code>stats_skeleton.py</code> → <code>train_stats_skeleton.py</code> + <code>stats_skeleton_v2.py</code>：第 4 条统计骨架与文字分离，骨架由程序从训练集计算。</li>
+<li><code>compare_notes_v2.py</code>：第 3、4 条笔记层面前后对比。</li>
+<li><code>replay_approx.py</code>：检查能否离线重放换笔记后的输出（结论：不能可靠重放）。</li>
+</ul>
+<h2>运行命令</h2>
+<pre><code>cd /workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化
+/workspace/mngs-takeover/.venv/bin/python -B code/train_stats_skeleton.py --outdir &lt;新目录&gt;
+/workspace/mngs-takeover/.venv/bin/python -B code/stats_skeleton_v2.py --outdir &lt;新目录&gt;
+/workspace/mngs-takeover/.venv/bin/python -B code/fact_gate_v2.py --outdir &lt;新目录&gt;</code></pre>
+<p class="small muted">脚本遇到已存在的输出文件会拒绝覆盖，所以重跑要指定新目录。</p>
+</main></body></html>

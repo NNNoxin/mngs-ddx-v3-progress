@@ -1,0 +1,50 @@
+{
+  "version": "v3-fact-gate-1",
+  "description": "报告模式 / 结构标签的正确定义；笔记若写成冲突定义则拒纳",
+  "definitions": [
+    {
+      "id": "multi_P1",
+      "canonical": "同一病例检出多个 P1 主因病原",
+      "code_ref": "notes_v2.py:pattern_of — if g1 and not g2: return 'P1_only' if len(g1)==1 else 'multi_P1'",
+      "forbidden_senses": [
+        {
+          "id": "repeat_sampling",
+          "label": "同患者多次送检",
+          "patterns": [
+            "同一患者多次送检",
+            "同患者多次送检",
+            "多次送检均检出",
+            "多次送检的同一病原",
+            "纵向监测",
+            "间隔.?48.?小时.?多次送检",
+            "持续感染.*multi_P1",
+            "multi_P1.*持续感染",
+            "multi_P1.*多次送检",
+            "多次送检.*multi_P1"
+          ],
+          "note": "multi_P1 ≠ 同患者多次送检；多次送检属于时间/病程维度，不是本标签"
+        }
+      ]
+    },
+    {
+      "id": "P1_only",
+      "canonical": "同一病例恰有 1 个 P1，且无 P2",
+      "forbidden_senses": []
+    },
+    {
+      "id": "P1+P2",
+      "canonical": "同一病例同时有非空 P1 集合与非空 P2 集合",
+      "forbidden_senses": []
+    },
+    {
+      "id": "P2_only",
+      "canonical": "同一病例有 P2、无 P1",
+      "forbidden_senses": []
+    },
+    {
+      "id": "negative",
+      "canonical": "同一病例 P1 与 P2 皆空",
+      "forbidden_senses": []
+    }
+  ]
+}

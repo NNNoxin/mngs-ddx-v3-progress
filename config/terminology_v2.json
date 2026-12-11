@@ -1,0 +1,39 @@
+{
+ "version": "v3-fact-gate-2",
+ "description": "术语门禁 v2：NC=阴性对照。判断单位是「小句」：邻近匹配不得跨越 ）。 。 ； 换行 （ ( ， , 、。另加括号释义检查：NC（X）/ X（NC）中的 X 若为中性粒细胞/白细胞等血细胞计数，判为错误释义。 「非特异背景读数」不再作为拒绝依据：它是把 NC 解释为背景读数，未写成中性粒细胞，只在 gloss 中记为非标准释义。",
+ "clause_break_chars": "）。。；;\\n（(，,、",
+ "terms": [
+  {
+   "id": "NC",
+   "canonical": "阴性对照",
+   "canonical_en": "negative control",
+   "proximity_patterns": [
+    {
+     "id": "NC_then_neutrophil",
+     "pattern": "(?<![A-Za-z_/])NC(?![A-Za-z_])[^）。；;\\n（(，,、]{0,12}中性粒"
+    },
+    {
+     "id": "neutrophil_then_NC",
+     "pattern": "中性粒[^）。；;\\n（(，,、]{0,12}(?<![A-Za-z_/])NC(?![A-Za-z_])"
+    },
+    {
+     "id": "relative_neutrophil",
+     "pattern": "相对中性粒"
+    }
+   ],
+   "gloss_patterns": [
+    {
+     "id": "NC_gloss_after",
+     "pattern": "(?<![A-Za-z_/])NC(?![A-Za-z_])\\s*[（(](?P<gloss>[^（）()]{1,30})[）)]"
+    },
+    {
+     "id": "gloss_before_NC",
+     "pattern": "(?P<gloss>[^，。；;：:\\n（）()]{1,20})[（(]NC[）)]"
+    }
+   ],
+   "gloss_wrong_regex": "中性粒|白细胞|粒细胞",
+   "gloss_correct_regex": "阴性对照|negative control",
+   "gloss_noncanonical_regex": "归一化计数|序列数|背景读数"
+  }
+ ]
+}

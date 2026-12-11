@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<title>mNGS DDx v2 结果对比报告</title>
+<style>
+:root { --bg:#0f1419; --card:#1a2332; --text:#e7ecf3; --muted:#9aa7b8; --up:#3dd68c; --down:#ff6b6b; --same:#f0c14b; --line:#2a3648; --accent:#5b9fd4; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:"Segoe UI","PingFang SC","Noto Sans SC",sans-serif; background:var(--bg); color:var(--text); }
+.wrap { max-width:1400px; margin:0 auto; padding:24px 28px 60px; }
+h1 { font-size:28px; margin:0 0 6px; }
+h2 { font-size:20px; margin:36px 0 12px; border-left:4px solid var(--accent); padding-left:10px; }
+h3 { font-size:16px; color:var(--accent); }
+.sub { color:var(--muted); margin-bottom:20px; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+table { width:100%; border-collapse:collapse; font-size:13px; }
+th,td { border-bottom:1px solid var(--line); padding:8px 8px; text-align:left; vertical-align:top; }
+th { color:var(--muted); font-weight:600; position:sticky; top:0; background:var(--card); }
+td.up { color:var(--up); font-weight:600; }
+td.down { color:var(--down); font-weight:600; }
+td.same { color:var(--same); }
+td.na { color:var(--muted); }
+.ci { color:var(--muted); font-size:11px; }
+.tag { display:inline-block; background:#243044; border-radius:999px; padding:2px 8px; font-size:12px; margin-right:6px; }
+.kpi { font-size:22px; font-weight:700; }
+.kpi small { font-size:12px; color:var(--muted); font-weight:500; }
+ul { margin:8px 0; padding-left:18px; color:var(--text); }
+li { margin:4px 0; }
+code { background:#243044; padding:1px 5px; border-radius:4px; font-size:12px; }
+.note { color:var(--muted); font-size:13px; }
+@media (max-width:1000px) { .grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>mNGS 对比式鉴别诊断 DDx v2 — 最终结果对比</h1>
+<p class="sub">Asia/Shanghai · 2026-12-10 · 金标准=一声 P1/P2 · 测试集 200 例只评一次 · API 累计 2515/3600（本任务新增约 718）</p>
+
+<div class="grid">
+  <div class="card">
+    <h3>一句话结论</h3>
+    <p>相对 <b>E1</b>：E3′ 的 <b>P1 召回持平 62/72</b>，整份一致 <b>92→93</b>，阴性判对 <b>47→51</b>；但 <b>P2 召回 61→55（↓4.0pp）</b>。相对 <b>旧 E3</b>：P2 召回 <b>47→55（↑5.4pp）</b>（轴 E 修补生效），阴性略降（55→51）。</p>
+    <p class="note">消融显示：去掉笔记后 P1 召回反而 63/72、整份一致 95/200，说明 <b>本轮 LLM 文字笔记尚未带来可验证净增益</b>；主要增益来自 E1 基座 + 轴 E「不清空 P1 / 条件抑制 P2」逻辑。</p>
+  </div>
+  <div class="card">
+    <h3>关键 KPI（严格口径）</h3>
+    <p class="kpi">E3′ P1召回 86.1%<br/><small>62/72 · vs E1 →0.0pp · vs 旧E3 ↑1.4pp</small></p>
+    <p class="kpi">E3′ P2召回 36.9%<br/><small>55/149 · vs E1 ↓4.0pp · vs 旧E3 ↑5.4pp</small></p>
+    <p class="kpi">阴性判对 51/60<br/><small>vs E1 ↑4 · vs 旧E3 ↓4</small></p>
+  </div>
+</div>
+
+<h2>1. 训练集 / 测试集划分审计</h2>
+<div class="card">
+<p><span class="tag">分层抽样</span><span class="tag">random_state=42</span><span class="tag">1200 全用</span></p>
+<ul>
+<li><b>规模</b>：train 1000 + test 200 = 1200，重叠 0，<b>全部 1200 例都用上了</b>。</li>
+<li><b>是否分层</b>：是。按报告结构 <code>pattern</code>（P1_only / P2_only / P1+P2 / negative）分层；与 DATA_CARD「官方分层」数字完全一致。</li>
+<li><b>来源证据</b>：PROJECT_SUMMARY.md 写明「分层抽样，random_state=42」；DATA_CARD.md 给出 train/test 各模式计数；cases.parquet.split 与 split_*.tsv 一致。仓库内 <b>未找到生成 split 的脚本</b>（materialize.py 只读取既有文件）。</li>
+<li><b>近窗检验</b>：采样±24h 有检验 train 942/1000，test 190/200。</li>
+<li><b>泄漏防护</b>：E1 / 笔记生成 / Phase II 翻转只在 train；test 仅最终评一次。gold.parquet 仅 837 例（有 P1/P2），阴性在 sample_results；评测用 sample_results，无排除病例。</li>
+</ul>
+<table>
+<tr><th>模式</th><th>train</th><th>test</th></tr>
+<tr><td>P2_only</td><td>398</td><td>80</td></tr>
+<tr><td>negative</td><td>303</td><td>60</td></tr>
+<tr><td>P1_only</td><td>189</td><td>38</td></tr>
+<tr><td>P1+P2</td><td>110</td><td>22</td></tr>
+</table>
+<p class="note">本实验 Phase I 在 train 上再做 <b>2 折分层</b>（同 pattern）做 E1 折外错例 → 笔记。</p>
+</div>
+
+<h2>2. Schema v2 策略摘要</h2>
+<div class="card">
+<ul>
+<li><b>S1</b> 整例有无感染 → 轴 E</li>
+<li><b>S2</b> 条目真病原 vs 背景 → 轴 A</li>
+<li><b>S3</b> 真凶 vs 竞争菌 → 轴 B</li>
+<li><b>S4</b> 同单位 P1 vs P2 → 轴 C</li>
+<li><b>S5</b> 报告结构 → 轴 R（新增）</li>
+<li><b>S6</b> 菌类型分层挂在所有鉴别笔记上</li>
+<li><b>S7</b> 数据问题单独 data_issue（不进鉴别库）</li>
+<li>通道：临床 / 检验（近窗24h）/ mNGS / 时间（无同指标趋势）</li>
+<li>每条笔记：相同点 · 双向不同点 · 区分规则（含交互）· error_analysis · flips</li>
+</ul>
+<p>Phase I 统计笔记 80 条（A53/C13/R11/B1/E1/L1），LLM 润色 50 条；Phase II 采纳 <b>11</b> 条进入测试。S7 data_issue 9 条。</p>
+</div>
+
+<h2>3. 主结果表（严格口径）· 相对 E1 / 旧E3 的升降</h2>
+<div class="card" style="overflow:auto">
+<table>
+<tr>
+<th>系统</th><th>P1召回</th><th>ΔE1</th><th>Δ旧E3</th>
+<th>P1精确</th><th>P1→P2</th>
+<th>P2召回</th><th>ΔE1</th><th>Δ旧E3</th>
+<th>整份一致</th><th>ΔE1</th>
+<th>阴性判对</th><th>阴性误报</th>
+</tr>
+<tr><td><b>原系统 BASE</b><br/><span class='ci'>BASE</span></td><td>48/72<br/><div class="ci">[56.7, 76.6]%</div></td><td class="down">↓19.4pp</td><td class="down">↓18.1pp</td><td>48/70</td><td>10/72</td><td>39/149<br/><div class="ci">[18.4, 34.6]%</div></td><td class="down">↓14.8pp</td><td class="down">↓5.4pp</td><td>73/200<br/><div class="ci">[30.0, 43.0]%</div></td><td class="down">↓9.5pp</td><td>49/60</td><td>11/60</td></tr>
+<tr><td><b>证据模型 E1（无LLM）</b><br/><span class='ci'>E1</span></td><td>62/72<br/><div class="ci">[77.0, 93.9]%</div></td><td class="same">→0.0pp</td><td class="up">↑1.4pp</td><td>62/101</td><td>1/72</td><td>61/149<br/><div class="ci">[32.6, 48.9]%</div></td><td class="same">→0.0pp</td><td class="up">↑9.4pp</td><td>92/200<br/><div class="ci">[39.0, 53.0]%</div></td><td class="same">→0.0pp</td><td>47/60</td><td>13/60</td></tr>
+<tr><td><b>旧版 CDA E3</b><br/><span class='ci'>E3_old</span></td><td>61/72<br/><div class="ci">[75.0, 92.8]%</div></td><td class="down">↓1.4pp</td><td class="same">→0.0pp</td><td>61/104</td><td>1/72</td><td>47/149<br/><div class="ci">[23.8, 39.4]%</div></td><td class="down">↓9.4pp</td><td class="same">→0.0pp</td><td>94/200<br/><div class="ci">[40.0, 54.0]%</div></td><td class="up">↑1.0pp</td><td>55/60</td><td>5/60</td></tr>
+<tr><td><b>新版 DDx v2（E3′）</b><br/><span class='ci'>E3v2</span></td><td>62/72<br/><div class="ci">[77.0, 93.9]%</div></td><td class="same">→0.0pp</td><td class="up">↑1.4pp</td><td>62/101</td><td>1/72</td><td>55/149<br/><div class="ci">[28.4, 45.6]%</div></td><td class="down">↓4.0pp</td><td class="up">↑5.4pp</td><td>93/200<br/><div class="ci">[39.5, 53.5]%</div></td><td class="up">↑0.5pp</td><td>51/60</td><td>9/60</td></tr>
+<tr><td><b>消融：无笔记</b><br/><span class='ci'>A_no_notes</span></td><td>63/72<br/><div class="ci">[78.8, 95.1]%</div></td><td class="up">↑1.4pp</td><td class="up">↑2.8pp</td><td>63/105</td><td>1/72</td><td>51/149<br/><div class="ci">[25.9, 42.7]%</div></td><td class="down">↓6.7pp</td><td class="up">↑2.7pp</td><td>95/200<br/><div class="ci">[40.5, 54.5]%</div></td><td class="up">↑1.5pp</td><td>54/60</td><td>6/60</td></tr>
+<tr><td><b>消融：无检验/时间</b><br/><span class='ci'>A_no_lab</span></td><td>62/72<br/><div class="ci">[77.0, 93.9]%</div></td><td class="same">→0.0pp</td><td class="up">↑1.4pp</td><td>62/101</td><td>1/72</td><td>54/149<br/><div class="ci">[27.6, 44.9]%</div></td><td class="down">↓4.7pp</td><td class="up">↑4.7pp</td><td>95/200<br/><div class="ci">[40.5, 54.5]%</div></td><td class="up">↑1.5pp</td><td>53/60</td><td>7/60</td></tr>
+<tr><td><b>消融：仅统计笔记</b><br/><span class='ci'>A_stats_only</span></td><td>62/72<br/><div class="ci">[77.0, 93.9]%</div></td><td class="same">→0.0pp</td><td class="up">↑1.4pp</td><td>62/104</td><td>1/72</td><td>50/149<br/><div class="ci">[25.3, 42.1]%</div></td><td class="down">↓7.4pp</td><td class="up">↑2.0pp</td><td>94/200<br/><div class="ci">[40.0, 54.0]%</div></td><td class="up">↑1.0pp</td><td>54/60</td><td>6/60</td></tr>
+</table></div><h2>4. 别名口径（alias）摘要</h2><div class="card"><table><tr><th>系统</th><th>P1召回</th><th>P2召回</th><th>整份一致</th><th>阴性判对</th></tr><tr><td>原系统 BASE</td><td>50/72</td><td>40/149</td><td>74/200</td><td>49/60</td></tr>
+<tr><td>证据模型 E1（无LLM）</td><td>62/72</td><td>61/149</td><td>92/200</td><td>47/60</td></tr>
+<tr><td>旧版 CDA E3</td><td>61/72</td><td>47/149</td><td>94/200</td><td>55/60</td></tr>
+<tr><td>新版 DDx v2（E3′）</td><td>62/72</td><td>55/149</td><td>93/200</td><td>51/60</td></tr>
+<tr><td>消融：无笔记</td><td>63/72</td><td>51/149</td><td>95/200</td><td>54/60</td></tr>
+<tr><td>消融：无检验/时间</td><td>62/72</td><td>54/149</td><td>95/200</td><td>53/60</td></tr>
+<tr><td>消融：仅统计笔记</td><td>62/72</td><td>50/149</td><td>94/200</td><td>54/60</td></tr>
+</table></div><h2>5. 按菌类型 P1 召回（严格）</h2><div class="card"><table><tr><th>类型</th><th>E1</th><th>旧E3</th><th>E3′</th></tr><tr><td>bacteria</td><td>30/36</td><td>29/36</td><td>30/36</td></tr>
+<tr><td>fungi</td><td>1/3</td><td>1/3</td><td>1/3</td></tr>
+<tr><td>mtbc</td><td>5/6</td><td>5/6</td><td>5/6</td></tr>
+<tr><td>parasite</td><td>1/1</td><td>1/1</td><td>1/1</td></tr>
+<tr><td>virus</td><td>25/26</td><td>25/26</td><td>25/26</td></tr>
+</table></div><h2>6. 按报告结构（pattern）</h2><div class="card"><table><tr><th>pattern</th><th>E1 整份一致</th><th>E3′ 整份一致</th><th>E1 P1召回</th><th>E3′ P1召回</th></tr><tr><td>P1_only (n=38)</td><td>24/38</td><td>24/38</td><td>42/48</td><td>42/48</td></tr>
+<tr><td>P2_only (n=80)</td><td>15/80</td><td>11/80</td><td>—</td><td>—</td></tr>
+<tr><td>P1+P2 (n=22)</td><td>6/22</td><td>7/22</td><td>20/24</td><td>20/24</td></tr>
+<tr><td>negative (n=60)</td><td>47/60</td><td>51/60</td><td>—</td><td>—</td></tr>
+</table></div><h2>7. Phase II 翻转与笔记采纳</h2><div class="card"><p>used_note_ids：测试路由病例中 LLM 声明用了笔记的比例 <b>139/156</b>（89.1%）。拟合权重：{&quot;A_real&quot;: 0.4, &quot;A_bg&quot;: 0.4, &quot;C_P1&quot;: 0.5, &quot;C_P2&quot;: 0.15, &quot;B_win&quot;: 0.3, &quot;B_lose&quot;: 0.2, &quot;E_neg_suppress_P2&quot;: 0.0}</p><table><tr><th>note_id</th><th>有益</th><th>有害</th><th>净</th><th>覆盖病例</th></tr><tr><td><code>N-E-case_neg_vs_pos</code></td><td>47</td><td>0</td><td>47</td><td>105</td></tr>
+<tr><td><code>N-R-17a358de0b</code></td><td>40</td><td>0</td><td>40</td><td>83</td></tr>
+<tr><td><code>N-L-inflam_support</code></td><td>31</td><td>0</td><td>31</td><td>70</td></tr>
+<tr><td><code>N-R-a72db1c79c</code></td><td>30</td><td>0</td><td>30</td><td>66</td></tr>
+<tr><td><code>N-R-9d410cb0cc</code></td><td>19</td><td>0</td><td>19</td><td>51</td></tr>
+<tr><td><code>N-R-3db6dedd4b</code></td><td>15</td><td>0</td><td>15</td><td>36</td></tr>
+<tr><td><code>N-R-e34c464dd8</code></td><td>11</td><td>0</td><td>11</td><td>28</td></tr>
+<tr><td><code>N-R-d6731dcfaf</code></td><td>11</td><td>0</td><td>11</td><td>26</td></tr>
+<tr><td><code>N-A-1b29981ed4</code></td><td>2</td><td>0</td><td>2</td><td>11</td></tr>
+<tr><td><code>N-A-7dbe45c46b</code></td><td>1</td><td>0</td><td>1</td><td>7</td></tr>
+<tr><td><code>N-C-a332f78db8</code></td><td>1</td><td>0</td><td>1</td><td>3</td></tr>
+<tr><td><code>N-A-224c44ae74</code></td><td>0</td><td>0</td><td>0</td><td>3</td></tr>
+</table><h3>采纳笔记（accepted）</h3><ul><li><code>N-E-case_neg_vs_pos</code> 轴E · CASE_NEGATIVE vs CASE_WEAKPOS · support=204 · net=47 · 在轴E修补策略下，整例阴/阳错共204例，核心规则为：当判读为阴性但存在可疑信号时，不清空P1（即保留潜在病原体列表），以避免漏检。对于弱阳性结果，需重点评估其可信度，若P1中序列数极低或仅单端匹配，应视为疑似污染或背景，而非确证病原体。判</li>
+<li><code>N-L-inflam_support</code> 轴L · INFLAM_SUPPORT vs INFLAM_WEAK · support=100 · net=31 · 在炎症轴L中，INFLAM_SUPPORT与INFLAM_WEAK的鉴别核心在于宿主炎症反应强度与mNGS病原体证据的匹配程度。INFLAM_SUPPORT指CRP/IL-6显著升高（假设高于正常上限2倍以上）且mNGS检出与临床表现一致的</li>
+<li><code>N-R-17a358de0b</code> 轴R · PATTERN:P2_only vs PATTERN:P1+P2 · support=53 · net=40 · 当mNGS报告呈现P2_only（仅检出次要病原体）与P1+P2（同时检出主要和次要病原体）两种模式时，鉴别核心在于P1的存在与否及其临床意义。P2_only通常提示单一机会性病原体或背景菌群，可能为定植或污染；而P1+P2则提示主要病原体</li>
+<li><code>N-R-a72db1c79c</code> 轴R · PATTERN:P2_only vs PATTERN:P1_only · support=40 · net=30 · 当mNGS报告仅检出单一病原体（P2_only）时，需重点评估该病原体与临床感染灶的吻合度，并考虑是否为真正致病菌或污染菌；当仅检出另一种病原体（P1_only）时，需结合流行病学史和临床表现判断其致病可能性。若报告结构显示仅检出P2而漏报</li>
+<li><code>N-C-a332f78db8</code> 轴C · 结核分枝杆菌复合群#P1 vs 结核分枝杆菌复合群#P2 · support=21 · net=1 · 本对鉴别难点在于结核分枝杆菌复合群内部亚种（如结核分枝杆菌与牛分枝杆菌）或不同菌株间的错级分类。基于统计骨架，P1侧中位SMRN=3.0（低值），P2侧=19.0（高值），且错误类型包括P1_to_P2和P2_to_P1，失败模式为grad</li>
+<li><code>N-R-9d410cb0cc</code> 轴R · PATTERN:P1_only vs PATTERN:P1+P2 · support=21 · net=19 · 当mNGS报告仅检出单一病原体（P1_only）时，通常提示该病原体为当前感染的主要病因，但需排除污染或定植可能。当同时检出两种病原体（P1+P2）时，可能代表混合感染、继发感染或其中一种为背景菌。鉴别要点包括：1）病原体的致病性等级：若P</li>
+<li><code>N-A-1b29981ed4</code> 轴A · 鲍曼不动杆菌 vs BACKGROUND · support=20 · net=2 · 鉴别鲍曼不动杆菌与背景菌群时，应综合评估SMRN/NC比值和近窗炎症指标，避免仅依赖NC绝对值。鲍曼不动杆菌感染通常伴随SMRN/NC比值升高（即病原序列数相对中性粒细胞计数较高），且近窗炎症指标（如CRP、PCT或局部炎症标志物）显著上升</li>
+<li><code>N-R-3db6dedd4b</code> 轴R · PATTERN:P1+P2 vs PATTERN:P1_only · support=20 · net=15 · 当mNGS报告同时检出多种病原体（P1+P2）时，需警惕混合感染或污染可能；而仅检出单一病原体（P1_only）时，需排除假阳性或背景菌干扰。鉴别要点包括：1）P1+P2模式中，若两种病原体均具有临床相关性（如典型症状和影像学支持），则支持</li>
+<li><code>N-R-e34c464dd8</code> 轴R · PATTERN:P1_only vs PATTERN:multi_P1 · support=19 · net=11 · 当报告结构为PATTERN:P1_only（仅检出单一主要病原体）与PATTERN:multi_P1（检出多种主要病原体）时，鉴别要点在于：P1_only提示感染可能由单一病原体主导，而multi_P1则提示存在混合感染或污染/背景菌群干扰</li>
+<li><code>N-A-7dbe45c46b</code> 轴A · 粪肠球菌 vs BACKGROUND · support=17 · net=1 · 当mNGS检出粪肠球菌时，需结合SMRN/NC比值（即特异性微生物读数与非特异性背景读数之比）和近窗炎症指标（如感染部位邻近组织的炎症反应）进行综合判断，避免仅依赖中性粒细胞计数（NC）。若SMRN/NC比值偏低且近窗炎症不明显，则粪肠球菌</li>
+<li><code>N-R-d6731dcfaf</code> 轴R · PATTERN:P1+P2 vs PATTERN:multi_P1 · support=14 · net=11 · 当报告结构呈现为PATTERN:P1+P2（即同一份标本中同时检出两种病原体）与PATTERN:multi_P1（即同一患者多次送检均检出同一种病原体）时，鉴别核心在于区分&#x27;共感染&#x27;与&#x27;持续感染&#x27;。若为P1+P2模式，通常提示混合感染，需评</li>
+</ul></div>
+<h2>8. 相对旧 CDA 改了什么</h2>
+<div class="card">
+<ul>
+<li>笔记改为 schema v2：错误驱动（E1 折外）+ 相同点/四通道不同点/交互规则；S5 轴 R、轴 L、S7 分库</li>
+<li>提示词注入近窗检验与时间字段；要求输出 <code>used_note_ids</code></li>
+<li>轴权重在 Phase II 日志上网格拟合（不再纯手写常数）</li>
+<li>轴 E：判阴时 <b>永不删除 P1</b>；P2 仅在弱证据时条件抑制</li>
+<li>两阶段修订：留出折翻转筛选，net&gt;0 且 support≥3 才 accepted（不足时回补高支持 candidate）</li>
+</ul>
+</div>
+
+<h2>9. 诚实缺口</h2>
+<div class="card">
+<ul>
+<li>无专家 discussion；LLM 文字经验标 hypothesis，Phase II 翻转归因把「用过的笔记」都记到同一病例，存在过度归属。</li>
+<li>无患者键、无同指标纵向趋势，temporal 通道不含升降。</li>
+<li>消融 A_no_notes 在 P1/整份一致上不差于甚至略优于 E3′，说明笔记内容仍未成为主增益来源。</li>
+<li>轴 B 笔记极少（仅 1 条统计骨架），真凶对决仍主要靠 LLM 临场判断。</li>
+<li>权重拟合是对已记录 LLM 判断的重放网格，不是在线 Bradley-Terry。</li>
+</ul>
+</div>
+
+<h2>10. API 与产物路径</h2>
+<div class="card">
+<ul>
+<li>累计调用：2515 / 3600（历史 CDA 1797 + 本任务新增）</li>
+<li>目录：<code>/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v2_实验/</code></li>
+<li>本报告：<code>结果对比报告_v2.html</code></li>
+</ul>
+</div>
+</div>
+</body></html>

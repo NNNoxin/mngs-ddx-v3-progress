@@ -1,0 +1,71 @@
+{
+  "project": "mNGS 病原归因 DDx v3 优化",
+  "owner": "孙米子",
+  "entries": [
+    {
+      "time": "2026-12-10 19:14",
+      "version": "v3-优化 开工",
+      "kind": "开工与核对",
+      "title": "读取交接文档，核对文件清单",
+      "summary": "完整读完交接文档。用 文件清单_sha256.txt 核对：清单共 26923 行，除清单自身那一条（文件无法包含自己的哈希）外，其余 26922 个文件全部一致，没有缺失。",
+      "code": [],
+      "outputs": [],
+      "results": "文件无损耗。",
+      "api_calls": 0,
+      "reflection": "",
+      "next": "按交接文档第 4 节逐条落地 11 条优化。"
+    },
+    {
+      "time": "2026-12-10 19:20",
+      "version": "v3 代码第 1 版（第 3、4 条 v1 + 评测底座）",
+      "kind": "代码版本",
+      "title": "第 10 条评测底座、第 3 条事实门禁 v1、第 4 条统计骨架 v1",
+      "summary": "新建评测底座 eval_oof.py（训练集 2 折折外，三种口径）；第 3 条门禁 fact_gate.py；第 4 条骨架 stats_skeleton.py。",
+      "code": ["code/eval_oof.py", "code/fact_gate.py", "code/stats_skeleton.py", "code/replay_approx.py", "code/run_batch_a34.py", "config/terminology.json", "config/definitions.json"],
+      "outputs": ["results/eval_oof/e1_baseline_2fold.json", "results/fact_gate/", "results/skeleton/", "results/replay_approx/replay_report.json", "交付_评测底座_A.md", "交付_优化3_事实核查门禁.md", "交付_优化4_统计骨架与文字分离.md"],
+      "results": "E1 训练集折外（n=1000，严格口径=别名口径）：病例级 4 类 612/1000；整份菌名一致 436/1000；P1 F1 0.7447（召回 283/361，精确 283/487）；P2 F1 0.4811（召回 299/703，精确 299/628）。",
+      "api_calls": 0,
+      "reflection": "自查发现 v1 有问题，不能提交：（1）第 4 条骨架数字是从笔记自带字段抄来的，不是程序从训练集算的，结核笔记 N-C-a332f78db8 渲染成「P1侧中位SMRN=3.0（低值），P2侧=19.0（高值）」，与训练集方向相反；（2）按数值相等替换占位符，误伤了列表编号「2）」和名称 ESAT-6/CFP-10、IL-6、16S；（3）第 3 条术语检查把 N-A-f707ccbe21 误报（正则跨过了「）」和「。」）；（4）支持数检查把截断到 20 的 support_cases 当成可复算；（5）统计方向只硬查了结核笔记。",
+      "next": "修正以上 6 个问题。"
+    },
+    {
+      "time": "2026-12-10 19:44",
+      "version": "v3 代码第 2 版（第 3、4 条 v2）",
+      "kind": "代码版本",
+      "title": "第 3、4 条修正版：骨架改由程序从训练集计算，门禁扩展",
+      "summary": "新建 train_stats_skeleton.py 按鉴别对从训练集计算骨架；stats_skeleton_v2.py 模板只引用训练集字段，非统计数字原样保留；fact_gate_v2.py 修正术语误报、支持数从 errors.json 复算、方向检查覆盖所有笔记。",
+      "code": ["code/train_stats_skeleton.py", "code/stats_skeleton_v2.py", "code/fact_gate_v2.py", "code/compare_notes_v2.py", "config/terminology_v2.json"],
+      "outputs": ["results/train_skeleton_v2/train_skeleton_pool80.json", "results/skeleton_v2_final3/", "results/fact_gate_v2_final3/", "results/compare_notes_v2/note_level_before_after.json", "交付_优化3_事实核查门禁_v2.md", "交付_优化4_统计骨架与文字分离_v2.md", "落地跟踪表_11条_v2.md"],
+      "results": "笔记层面：第 3 条门禁池 80 条拒绝 22 条（术语 15、方向 6、支持数 1、定义 1）；原采纳 11 条中 6 条通过、5 条拒绝。第 4 条 80 条中 79 条可计算骨架；结核笔记渲染为「P1侧中位SMRN=82.0（高值），P2侧=5.0（低值）」；误伤从池 13 处列表编号 + 25 处名称降到 0。预测层面：尚无 v3 预测，门禁和骨架还没接进推理流程。",
+      "api_calls": 0,
+      "reflection": "仍有缺口：删掉无依据阈值后留下 199 处「[待核对数字已删除]」，部分规则残缺；结核笔记「若样本SMRN<…倾向P1侧（低载量）」的样本级规则方向仍与训练集相反，只记录未改写；方向检查依赖文字模式，52 条「无方向性统计声称」里可能有漏识别。",
+      "next": "用程序从训练集推导切点补回阈值，改写反向的样本级规则，然后提交监督员核查。"
+    },
+    {
+      "time": "2026-12-10 22:39",
+      "version": "复现核对",
+      "kind": "复现",
+      "title": "重跑第 3、4 条三个脚本",
+      "summary": "把 train_stats_skeleton.py、stats_skeleton_v2.py、fact_gate_v2.py 重跑到新目录 results/rerun_verify_2239/，输出与 *_final3 逐字节一致。监督员 22:38 也独立重跑并确认一致。",
+      "code": [],
+      "outputs": ["results/rerun_verify_2239/", "results/supervisor_rerun_2238/"],
+      "results": "结果可复现。",
+      "api_calls": 0,
+      "reflection": "",
+      "next": ""
+    },
+    {
+      "time": "2026-12-10 22:40",
+      "version": "监督核查（未通过）",
+      "kind": "监督核查",
+      "title": "监督员对第 3、4 条的核查意见",
+      "summary": "监督员确认代码存在、能跑、可复现、未调大模型、未读测试集；但指出第 4 条删掉阈值后没有用程序算出的阈值补上，门禁通过的笔记里也有 2 条出现残缺比较；结核笔记反向样本级规则仍在；门禁和骨架没有接进推理流程，没有预测层面前后对比。第 3、4 条尚未判通过。",
+      "code": [],
+      "outputs": [],
+      "results": "",
+      "api_calls": 0,
+      "reflection": "第 1 条的 17 例：监督员和 Coco 核对，v2 测试集送进 CDA 的 156 例里只有 139 例有调用记录，其余 17 例是按设计跳过、大模型没被调用，被误标成 CDAv2_PARSE_FAIL。按设计跳过 17 例，调用了但解析失败 0 例。判断依据应是有没有调用记录，不能只看 gray=0、B=0。",
+      "next": "修第 4 条两处缺口；第 1 条按调用记录把「按设计跳过」和「解析失败」分成两个标签。"
+    }
+  ]
+}
