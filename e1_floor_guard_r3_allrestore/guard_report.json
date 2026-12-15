@@ -1,0 +1,1196 @@
+{
+ "item": "第 2 条 不许比 E1 更差 r3",
+ "code": "code/e1_floor_guard_v3_r3_allrestore.py",
+ "code_sha256": "6858830942a089a9f57a064ccd3d1276577430369ed66d5ec53ec8f47db232e8",
+ "core_sha256": "236e40b2562941be58b2c5860f5f6cb19cdeb9d09ff23c55a3ceb76bb8b0910e",
+ "main_policy": "A 层默认全部恢复（E1 报出的 P2 一律不能删）；关闭补报；不读炎症；不调参数",
+ "rule_sets": {
+  "med_r3": {
+   "close_rescue_main": true,
+   "close_rescue_source": "规则文件无 rescue.enabled_main；按医学终审 R4「第 2 条主口径关闭补报」关闭",
+   "record_only_species": [],
+   "path": "config/medical_rules.json",
+   "sha256": "e7115b144e137558f42677ef330d652b42a42733c019879ab9d1ccf4ed131c24",
+   "version": "med_r3_20261216",
+   "status": null,
+   "never_drop_types": [
+    "mtbc",
+    "ntm",
+    "parasite",
+    "virus"
+   ]
+  },
+  "med_r3f": {
+   "close_rescue_main": true,
+   "close_rescue_source": "rescue.enabled_main=false",
+   "record_only_species": [],
+   "path": "config/medical_rules_med_r3f.json",
+   "sha256": "95387992d9c41a125339edf5b5f2509345b3e2e33a74e4461f43fc2fa3bb518f",
+   "version": "med_r3f_20261216",
+   "status": "冻结候选（按医学终审 R1–R4 修订，待医学复核与监督员核查）",
+   "never_drop_types": [
+    "mtbc",
+    "parasite"
+   ]
+  }
+ },
+ "e1_floor": {
+  "fold0": 309,
+  "fold1": 303
+ },
+ "specimen_type": "数据中无标本类型字段（cases/candidates/gold 均无此列）",
+ "api_calls": 0,
+ "test_split_read": false,
+ "gold_used_for_selection": false,
+ "rule_candidates": {
+  "E1": {
+   "n": 1000,
+   "raw": {
+    "n": 1000,
+    "e1_or_cand_4class_correct": "612/1000",
+    "exact_report": "436/1000",
+    "P1_f1": 0.7447,
+    "P2_f1": 0.4811,
+    "P1_recall": "283/361",
+    "P2_recall": "299/703",
+    "P2_precision": "299/628"
+   },
+   "raw_per_fold": {
+    "fold0": {
+     "n": 501,
+     "case_4class": "309/501",
+     "exact": "219/501",
+     "P2_f1": 0.5023,
+     "P1_f1": 0.7526,
+     "floor_min": 309,
+     "mark": "达标"
+    },
+    "fold1": {
+     "n": 499,
+     "case_4class": "303/499",
+     "exact": "217/499",
+     "P2_f1": 0.4576,
+     "P1_f1": 0.7368,
+     "floor_min": 303,
+     "mark": "达标"
+    }
+   },
+   "E1_reference": {
+    "n": 1000,
+    "e1_or_cand_4class_correct": "612/1000",
+    "exact_report": "436/1000",
+    "P1_f1": 0.7447,
+    "P2_f1": 0.4811,
+    "P1_recall": "283/361",
+    "P2_recall": "299/703",
+    "P2_precision": "299/628"
+   },
+   "E1_reference_per_fold": {
+    "fold0": {
+     "n": 501,
+     "case_4class": "309/501",
+     "exact": "219/501",
+     "P2_f1": 0.5023,
+     "P1_f1": 0.7526,
+     "floor_min": 309,
+     "mark": "达标"
+    },
+    "fold1": {
+     "n": 499,
+     "case_4class": "303/499",
+     "exact": "217/499",
+     "P2_f1": 0.4576,
+     "P1_f1": 0.7368,
+     "floor_min": 303,
+     "mark": "达标"
+    }
+   },
+   "by_rule_set": {
+    "med_r3": {
+     "main_close_rescue": true,
+     "main_close_rescue_source": "规则文件无 rescue.enabled_main；按医学终审 R4「第 2 条主口径关闭补报」关闭",
+     "A层全恢复": {
+      "e1_p2_deleted_by_candidate": 0,
+      "restored": 0,
+      "restored_by_gold_audit": {},
+      "rescue_closed_removed": 0,
+      "e1_p1_changed_log_only": 0
+     },
+     "after_allrestore": {
+      "n": 1000,
+      "e1_or_cand_4class_correct": "612/1000",
+      "exact_report": "436/1000",
+      "P1_f1": 0.7447,
+      "P2_f1": 0.4811,
+      "P1_recall": "283/361",
+      "P2_recall": "299/703",
+      "P2_precision": "299/628"
+     },
+     "after_allrestore_per_fold": {
+      "fold0": {
+       "n": 501,
+       "case_4class": "309/501",
+       "exact": "219/501",
+       "P2_f1": 0.5023,
+       "P1_f1": 0.7526,
+       "floor_min": 309,
+       "mark": "达标"
+      },
+      "fold1": {
+       "n": 499,
+       "case_4class": "303/499",
+       "exact": "217/499",
+       "P2_f1": 0.4576,
+       "P1_f1": 0.7368,
+       "floor_min": 303,
+       "mark": "达标"
+      }
+     },
+     "layerB_after_allrestore": "通过",
+     "final_output": "candidate+A层全恢复(关闭补报)",
+     "final": {
+      "n": 1000,
+      "e1_or_cand_4class_correct": "612/1000",
+      "exact_report": "436/1000",
+      "P1_f1": 0.7447,
+      "P2_f1": 0.4811,
+      "P1_recall": "283/361",
+      "P2_recall": "299/703",
+      "P2_precision": "299/628"
+     },
+     "final_per_fold": {
+      "fold0": {
+       "n": 501,
+       "case_4class": "309/501",
+       "exact": "219/501",
+       "P2_f1": 0.5023,
+       "P1_f1": 0.7526,
+       "floor_min": 309,
+       "mark": "达标"
+      },
+      "fold1": {
+       "n": 499,
+       "case_4class": "303/499",
+       "exact": "217/499",
+       "P2_f1": 0.4576,
+       "P1_f1": 0.7368,
+       "floor_min": 303,
+       "mark": "达标"
+      }
+     },
+     "appendix_r2_rule": {
+      "allowed": 0,
+      "allowed_gold_P2": 0,
+      "allowed_by_gold_audit": {},
+      "after_appendix_rule": {
+       "n": 1000,
+       "e1_or_cand_4class_correct": "612/1000",
+       "exact_report": "436/1000",
+       "P1_f1": 0.7447,
+       "P2_f1": 0.4811,
+       "P1_recall": "283/361",
+       "P2_recall": "299/703",
+       "P2_precision": "299/628"
+      },
+      "after_appendix_rule_per_fold": {
+       "fold0": {
+        "n": 501,
+        "case_4class": "309/501",
+        "exact": "219/501",
+        "P2_f1": 0.5023,
+        "P1_f1": 0.7526,
+        "floor_min": 309,
+        "mark": "达标"
+       },
+       "fold1": {
+        "n": 499,
+        "case_4class": "303/499",
+        "exact": "217/499",
+        "P2_f1": 0.4576,
+        "P1_f1": 0.7368,
+        "floor_min": 303,
+        "mark": "达标"
+       }
+      }
+     }
+    },
+    "med_r3f": {
+     "main_close_rescue": true,
+     "main_close_rescue_source": "rescue.enabled_main=false",
+     "A层全恢复": {
+      "e1_p2_deleted_by_candidate": 0,
+      "restored": 0,
+      "restored_by_gold_audit": {},
+      "rescue_closed_removed": 0,
+      "e1_p1_changed_log_only": 0
+     },
+     "after_allrestore": {
+      "n": 1000,
+      "e1_or_cand_4class_correct": "612/1000",
+      "exact_report": "436/1000",
+      "P1_f1": 0.7447,
+      "P2_f1": 0.4811,
+      "P1_recall": "283/361",
+      "P2_recall": "299/703",
+      "P2_precision": "299/628"
+     },
+     "after_allrestore_per_fold": {
+      "fold0": {
+       "n": 501,
+       "case_4class": "309/501",
+       "exact": "219/501",
+       "P2_f1": 0.5023,
+       "P1_f1": 0.7526,
+       "floor_min": 309,
+       "mark": "达标"
+      },
+      "fold1": {
+       "n": 499,
+       "case_4class": "303/499",
+       "exact": "217/499",
+       "P2_f1": 0.4576,
+       "P1_f1": 0.7368,
+       "floor_min": 303,
+       "mark": "达标"
+      }
+     },
+     "layerB_after_allrestore": "通过",
+     "final_output": "candidate+A层全恢复(关闭补报)",
+     "final": {
+      "n": 1000,
+      "e1_or_cand_4class_correct": "612/1000",
+      "exact_report": "436/1000",
+      "P1_f1": 0.7447,
+      "P2_f1": 0.4811,
+      "P1_recall": "283/361",
+      "P2_recall": "299/703",
+      "P2_precision": "299/628"
+     },
+     "final_per_fold": {
+      "fold0": {
+       "n": 501,
+       "case_4class": "309/501",
+       "exact": "219/501",
+       "P2_f1": 0.5023,
+       "P1_f1": 0.7526,
+       "floor_min": 309,
+       "mark": "达标"
+      },
+      "fold1": {
+       "n": 499,
+       "case_4class": "303/499",
+       "exact": "217/499",
+       "P2_f1": 0.4576,
+       "P1_f1": 0.7368,
+       "floor_min": 303,
+       "mark": "达标"
+      }
+     },
+     "appendix_r2_rule": {
+      "allowed": 0,
+      "allowed_gold_P2": 0,
+      "allowed_by_gold_audit": {},
+      "after_appendix_rule": {
+       "n": 1000,
+       "e1_or_cand_4class_correct": "612/1000",
+       "exact_report": "436/1000",
+       "P1_f1": 0.7447,
+       "P2_f1": 0.4811,
+       "P1_recall": "283/361",
+       "P2_recall": "299/703",
+       "P2_precision": "299/628"
+      },
+      "after_appendix_rule_per_fold": {
+       "fold0": {
+        "n": 501,
+        "case_4class": "309/501",
+        "exact": "219/501",
+        "P2_f1": 0.5023,
+        "P1_f1": 0.7526,
+        "floor_min": 309,
+        "mark": "达标"
+       },
+       "fold1": {
+        "n": 499,
+        "case_4class": "303/499",
+        "exact": "217/499",
+        "P2_f1": 0.4576,
+        "P1_f1": 0.7368,
+        "floor_min": 303,
+        "mark": "达标"
+       }
+      }
+     }
+    }
+   }
+  },
+  "r2c": {
+   "n": 1000,
+   "raw": {
+    "n": 1000,
+    "e1_or_cand_4class_correct": "597/1000",
+    "exact_report": "436/1000",
+    "P1_f1": 0.7447,
+    "P2_f1": 0.4567,
+    "P1_recall": "283/361",
+    "P2_recall": "264/703",
+    "P2_precision": "264/541"
+   },
+   "raw_per_fold": {
+    "fold0": {
+     "n": 501,
+     "case_4class": "300/501",
+     "exact": "220/501",
+     "P2_f1": 0.466,
+     "P1_f1": 0.7526,
+     "floor_min": 309,
+     "mark": "标红：低于下限"
+    },
+    "fold1": {
+     "n": 499,
+     "case_4class": "297/499",
+     "exact": "216/499",
+     "P2_f1": 0.4472,
+     "P1_f1": 0.7368,
+     "floor_min": 303,
+     "mark": "标红：低于下限"
+    }
+   },
+   "E1_reference": {
+    "n": 1000,
+    "e1_or_cand_4class_correct": "612/1000",
+    "exact_report": "436/1000",
+    "P1_f1": 0.7447,
+    "P2_f1": 0.4811,
+    "P1_recall": "283/361",
+    "P2_recall": "299/703",
+    "P2_precision": "299/628"
+   },
+   "E1_reference_per_fold": {
+    "fold0": {
+     "n": 501,
+     "case_4class": "309/501",
+     "exact": "219/501",
+     "P2_f1": 0.5023,
+     "P1_f1": 0.7526,
+     "floor_min": 309,
+     "mark": "达标"
+    },
+    "fold1": {
+     "n": 499,
+     "case_4class": "303/499",
+     "exact": "217/499",
+     "P2_f1": 0.4576,
+     "P1_f1": 0.7368,
+     "floor_min": 303,
+     "mark": "达标"
+    }
+   },
+   "by_rule_set": {
+    "med_r3": {
+     "main_close_rescue": true,
+     "main_close_rescue_source": "规则文件无 rescue.enabled_main；按医学终审 R4「第 2 条主口径关闭补报」关闭",
+     "A层全恢复": {
+      "e1_p2_deleted_by_candidate": 97,
+      "restored": 97,
+      "restored_by_gold_audit": {
+       "P2": 36,
+       "bg": 61
+      },
+      "rescue_closed_removed": 10,
+      "e1_p1_changed_log_only": 0
+     },
+     "after_allrestore": {
+      "n": 1000,
+      "e1_or_cand_4class_correct": "612/1000",
+      "exact_report": "436/1000",
+      "P1_f1": 0.7447,
+      "P2_f1": 0.4811,
+      "P1_recall": "283/361",
+      "P2_recall": "299/703",
+      "P2_precision": "299/628"
+     },
+     "after_allrestore_per_fold": {
+      "fold0": {
+       "n": 501,
+       "case_4class": "309/501",
+       "exact": "219/501",
+       "P2_f1": 0.5023,
+       "P1_f1": 0.7526,
+       "floor_min": 309,
+       "mark": "达标"
+      },
+      "fold1": {
+       "n": 499,
+       "case_4class": "303/499",
+       "exact": "217/499",
+       "P2_f1": 0.4576,
+       "P1_f1": 0.7368,
+       "floor_min": 303,
+       "mark": "达标"
+      }
+     },
+     "layerB_after_allrestore": "通过",
+     "final_output": "candidate+A层全恢复(关闭补报)",
+     "final": {
+      "n": 1000,
+      "e1_or_cand_4class_correct": "612/1000",
+      "exact_report": "436/1000",
+      "P1_f1": 0.7447,
+      "P2_f1": 0.4811,
+      "P1_recall": "283/361",
+      "P2_recall": "299/703",
+      "P2_precision": "299/628"
+     },
+     "final_per_fold": {
+      "fold0": {
+       "n": 501,
+       "case_4class": "309/501",
+       "exact": "219/501",
+       "P2_f1": 0.5023,
+       "P1_f1": 0.7526,
+       "floor_min": 309,
+       "mark": "达标"
+      },
+      "fold1": {
+       "n": 499,
+       "case_4class": "303/499",
+       "exact": "217/499",
+       "P2_f1": 0.4576,
+       "P1_f1": 0.7368,
+       "floor_min": 303,
+       "mark": "达标"
+      }
+     },
+     "appendix_r2_rule": {
+      "allowed": 51,
+      "allowed_gold_P2": 18,
+      "allowed_by_gold_audit": {
+       "P2": 18,
+       "bg": 33
+      },
+      "after_appendix_rule": {
+       "n": 1000,
+       "e1_or_cand_4class_correct": "601/1000",
+       "exact_report": "436/1000",
+       "P1_f1": 0.7447,
+       "P2_f1": 0.4715,
+       "P1_recall": "283/361",
+       "P2_recall": "281/703",
+       "P2_precision": "281/577"
+      },
+      "after_appendix_rule_per_fold": {
+       "fold0": {
+        "n": 501,
+        "case_4class": "301/501",
+        "exact": "220/501",
+        "P2_f1": 0.4877,
+        "P1_f1": 0.7526,
+        "floor_min": 309,
+        "mark": "标红：低于下限"
+       },
+       "fold1": {
+        "n": 499,
+        "case_4class": "300/499",
+        "exact": "216/499",
+        "P2_f1": 0.4544,
+        "P1_f1": 0.7368,
+        "floor_min": 303,
+        "mark": "标红：低于下限"
+       }
+      }
+     }
+    },
+    "med_r3f": {
+     "main_close_rescue": true,
+     "main_close_rescue_source": "rescue.enabled_main=false",
+     "A层全恢复": {
+      "e1_p2_deleted_by_candidate": 97,
+      "restored": 97,
+      "restored_by_gold_audit": {
+       "P2": 36,
+       "bg": 61
+      },
+      "rescue_closed_removed": 10,
+      "e1_p1_changed_log_only": 0
+     },
+     "after_allrestore": {
+      "n": 1000,
+      "e1_or_cand_4class_correct": "612/1000",
+      "exact_report": "436/1000",
+      "P1_f1": 0.7447,
+      "P2_f1": 0.4811,
+      "P1_recall": "283/361",
+      "P2_recall": "299/703",
+      "P2_precision": "299/628"
+     },
+     "after_allrestore_per_fold": {
+      "fold0": {
+       "n": 501,
+       "case_4class": "309/501",
+       "exact": "219/501",
+       "P2_f1": 0.5023,
+       "P1_f1": 0.7526,
+       "floor_min": 309,
+       "mark": "达标"
+      },
+      "fold1": {
+       "n": 499,
+       "case_4class": "303/499",
+       "exact": "217/499",
+       "P2_f1": 0.4576,
+       "P1_f1": 0.7368,
+       "floor_min": 303,
+       "mark": "达标"
+      }
+     },
+     "layerB_after_allrestore": "通过",
+     "final_output": "candidate+A层全恢复(关闭补报)",
+     "final": {
+      "n": 1000,
+      "e1_or_cand_4class_correct": "612/1000",
+      "exact_report": "436/1000",
+      "P1_f1": 0.7447,
+      "P2_f1": 0.4811,
+      "P1_recall": "283/361",
+      "P2_recall": "299/703",
+      "P2_precision": "299/628"
+     },
+     "final_per_fold": {
+      "fold0": {
+       "n": 501,
+       "case_4class": "309/501",
+       "exact": "219/501",
+       "P2_f1": 0.5023,
+       "P1_f1": 0.7526,
+       "floor_min": 309,
+       "mark": "达标"
+      },
+      "fold1": {
+       "n": 499,
+       "case_4class": "303/499",
+       "exact": "217/499",
+       "P2_f1": 0.4576,
+       "P1_f1": 0.7368,
+       "floor_min": 303,
+       "mark": "达标"
+      }
+     },
+     "appendix_r2_rule": {
+      "allowed": 51,
+      "allowed_gold_P2": 18,
+      "allowed_by_gold_audit": {
+       "P2": 18,
+       "bg": 33
+      },
+      "after_appendix_rule": {
+       "n": 1000,
+       "e1_or_cand_4class_correct": "601/1000",
+       "exact_report": "436/1000",
+       "P1_f1": 0.7447,
+       "P2_f1": 0.4715,
+       "P1_recall": "283/361",
+       "P2_recall": "281/703",
+       "P2_precision": "281/577"
+      },
+      "after_appendix_rule_per_fold": {
+       "fold0": {
+        "n": 501,
+        "case_4class": "301/501",
+        "exact": "220/501",
+        "P2_f1": 0.4877,
+        "P1_f1": 0.7526,
+        "floor_min": 309,
+        "mark": "标红：低于下限"
+       },
+       "fold1": {
+        "n": 499,
+        "case_4class": "300/499",
+        "exact": "216/499",
+        "P2_f1": 0.4544,
+        "P1_f1": 0.7368,
+        "floor_min": 303,
+        "mark": "标红：低于下限"
+       }
+      }
+     }
+    }
+   }
+  },
+  "r3b2_prefreeze": {
+   "n": 1000,
+   "raw": {
+    "n": 1000,
+    "e1_or_cand_4class_correct": "606/1000",
+    "exact_report": "428/1000",
+    "P1_f1": 0.7467,
+    "P2_f1": 0.4772,
+    "P1_recall": "283/361",
+    "P2_recall": "298/703",
+    "P2_precision": "298/636"
+   },
+   "raw_per_fold": {
+    "fold0": {
+     "n": 501,
+     "case_4class": "308/501",
+     "exact": "215/501",
+     "P2_f1": 0.4977,
+     "P1_f1": 0.7546,
+     "floor_min": 309,
+     "mark": "标红：低于下限"
+    },
+    "fold1": {
+     "n": 499,
+     "case_4class": "298/499",
+     "exact": "213/499",
+     "P2_f1": 0.4545,
+     "P1_f1": 0.7388,
+     "floor_min": 303,
+     "mark": "标红：低于下限"
+    }
+   },
+   "E1_reference": {
+    "n": 1000,
+    "e1_or_cand_4class_correct": "612/1000",
+    "exact_report": "436/1000",
+    "P1_f1": 0.7447,
+    "P2_f1": 0.4811,
+    "P1_recall": "283/361",
+    "P2_recall": "299/703",
+    "P2_precision": "299/628"
+   },
+   "E1_reference_per_fold": {
+    "fold0": {
+     "n": 501,
+     "case_4class": "309/501",
+     "exact": "219/501",
+     "P2_f1": 0.5023,
+     "P1_f1": 0.7526,
+     "floor_min": 309,
+     "mark": "达标"
+    },
+    "fold1": {
+     "n": 499,
+     "case_4class": "303/499",
+     "exact": "217/499",
+     "P2_f1": 0.4576,
+     "P1_f1": 0.7368,
+     "floor_min": 303,
+     "mark": "达标"
+    }
+   },
+   "by_rule_set": {
+    "med_r3": {
+     "main_close_rescue": true,
+     "main_close_rescue_source": "规则文件无 rescue.enabled_main；按医学终审 R4「第 2 条主口径关闭补报」关闭",
+     "A层全恢复": {
+      "e1_p2_deleted_by_candidate": 10,
+      "restored": 10,
+      "restored_by_gold_audit": {
+       "P2": 3,
+       "bg": 7
+      },
+      "rescue_closed_removed": 18,
+      "e1_p1_changed_log_only": 0
+     },
+     "after_allrestore": {
+      "n": 1000,
+      "e1_or_cand_4class_correct": "612/1000",
+      "exact_report": "436/1000",
+      "P1_f1": 0.7447,
+      "P2_f1": 0.4811,
+      "P1_recall": "283/361",
+      "P2_recall": "299/703",
+      "P2_precision": "299/628"
+     },
+     "after_allrestore_per_fold": {
+      "fold0": {
+       "n": 501,
+       "case_4class": "309/501",
+       "exact": "219/501",
+       "P2_f1": 0.5023,
+       "P1_f1": 0.7526,
+       "floor_min": 309,
+       "mark": "达标"
+      },
+      "fold1": {
+       "n": 499,
+       "case_4class": "303/499",
+       "exact": "217/499",
+       "P2_f1": 0.4576,
+       "P1_f1": 0.7368,
+       "floor_min": 303,
+       "mark": "达标"
+      }
+     },
+     "layerB_after_allrestore": "通过",
+     "final_output": "candidate+A层全恢复(关闭补报)",
+     "final": {
+      "n": 1000,
+      "e1_or_cand_4class_correct": "612/1000",
+      "exact_report": "436/1000",
+      "P1_f1": 0.7447,
+      "P2_f1": 0.4811,
+      "P1_recall": "283/361",
+      "P2_recall": "299/703",
+      "P2_precision": "299/628"
+     },
+     "final_per_fold": {
+      "fold0": {
+       "n": 501,
+       "case_4class": "309/501",
+       "exact": "219/501",
+       "P2_f1": 0.5023,
+       "P1_f1": 0.7526,
+       "floor_min": 309,
+       "mark": "达标"
+      },
+      "fold1": {
+       "n": 499,
+       "case_4class": "303/499",
+       "exact": "217/499",
+       "P2_f1": 0.4576,
+       "P1_f1": 0.7368,
+       "floor_min": 303,
+       "mark": "达标"
+      }
+     },
+     "appendix_r2_rule": {
+      "allowed": 10,
+      "allowed_gold_P2": 3,
+      "allowed_by_gold_audit": {
+       "P2": 3,
+       "bg": 7
+      },
+      "after_appendix_rule": {
+       "n": 1000,
+       "e1_or_cand_4class_correct": "612/1000",
+       "exact_report": "437/1000",
+       "P1_f1": 0.7447,
+       "P2_f1": 0.4801,
+       "P1_recall": "283/361",
+       "P2_recall": "296/703",
+       "P2_precision": "296/618"
+      },
+      "after_appendix_rule_per_fold": {
+       "fold0": {
+        "n": 501,
+        "case_4class": "309/501",
+        "exact": "219/501",
+        "P2_f1": 0.5015,
+        "P1_f1": 0.7526,
+        "floor_min": 309,
+        "mark": "达标"
+       },
+       "fold1": {
+        "n": 499,
+        "case_4class": "303/499",
+        "exact": "218/499",
+        "P2_f1": 0.4566,
+        "P1_f1": 0.7368,
+        "floor_min": 303,
+        "mark": "达标"
+       }
+      }
+     }
+    },
+    "med_r3f": {
+     "main_close_rescue": true,
+     "main_close_rescue_source": "rescue.enabled_main=false",
+     "A层全恢复": {
+      "e1_p2_deleted_by_candidate": 10,
+      "restored": 10,
+      "restored_by_gold_audit": {
+       "P2": 3,
+       "bg": 7
+      },
+      "rescue_closed_removed": 18,
+      "e1_p1_changed_log_only": 0
+     },
+     "after_allrestore": {
+      "n": 1000,
+      "e1_or_cand_4class_correct": "612/1000",
+      "exact_report": "436/1000",
+      "P1_f1": 0.7447,
+      "P2_f1": 0.4811,
+      "P1_recall": "283/361",
+      "P2_recall": "299/703",
+      "P2_precision": "299/628"
+     },
+     "after_allrestore_per_fold": {
+      "fold0": {
+       "n": 501,
+       "case_4class": "309/501",
+       "exact": "219/501",
+       "P2_f1": 0.5023,
+       "P1_f1": 0.7526,
+       "floor_min": 309,
+       "mark": "达标"
+      },
+      "fold1": {
+       "n": 499,
+       "case_4class": "303/499",
+       "exact": "217/499",
+       "P2_f1": 0.4576,
+       "P1_f1": 0.7368,
+       "floor_min": 303,
+       "mark": "达标"
+      }
+     },
+     "layerB_after_allrestore": "通过",
+     "final_output": "candidate+A层全恢复(关闭补报)",
+     "final": {
+      "n": 1000,
+      "e1_or_cand_4class_correct": "612/1000",
+      "exact_report": "436/1000",
+      "P1_f1": 0.7447,
+      "P2_f1": 0.4811,
+      "P1_recall": "283/361",
+      "P2_recall": "299/703",
+      "P2_precision": "299/628"
+     },
+     "final_per_fold": {
+      "fold0": {
+       "n": 501,
+       "case_4class": "309/501",
+       "exact": "219/501",
+       "P2_f1": 0.5023,
+       "P1_f1": 0.7526,
+       "floor_min": 309,
+       "mark": "达标"
+      },
+      "fold1": {
+       "n": 499,
+       "case_4class": "303/499",
+       "exact": "217/499",
+       "P2_f1": 0.4576,
+       "P1_f1": 0.7368,
+       "floor_min": 303,
+       "mark": "达标"
+      }
+     },
+     "appendix_r2_rule": {
+      "allowed": 10,
+      "allowed_gold_P2": 3,
+      "allowed_by_gold_audit": {
+       "P2": 3,
+       "bg": 7
+      },
+      "after_appendix_rule": {
+       "n": 1000,
+       "e1_or_cand_4class_correct": "612/1000",
+       "exact_report": "437/1000",
+       "P1_f1": 0.7447,
+       "P2_f1": 0.4801,
+       "P1_recall": "283/361",
+       "P2_recall": "296/703",
+       "P2_precision": "296/618"
+      },
+      "after_appendix_rule_per_fold": {
+       "fold0": {
+        "n": 501,
+        "case_4class": "309/501",
+        "exact": "219/501",
+        "P2_f1": 0.5015,
+        "P1_f1": 0.7526,
+        "floor_min": 309,
+        "mark": "达标"
+       },
+       "fold1": {
+        "n": 499,
+        "case_4class": "303/499",
+        "exact": "218/499",
+        "P2_f1": 0.4566,
+        "P1_f1": 0.7368,
+        "floor_min": 303,
+        "mark": "达标"
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "llm_replay": {
+  "n": 160,
+  "raw": {
+   "n": 160,
+   "e1_or_cand_4class_correct": "87/160",
+   "exact_report": "68/160",
+   "P1_f1": 0.5806,
+   "P2_f1": 0.5542,
+   "P1_recall": "36/48",
+   "P2_recall": "46/95",
+   "P2_precision": "46/74"
+  },
+  "raw_per_fold": {
+   "fold0": {
+    "n": 80,
+    "case_4class": "42/80",
+    "exact": "33/80",
+    "P2_f1": 0.6197,
+    "E1_same_subset_4class": "39/80",
+    "note": "子集逐折，不适用 309/303 全折下限"
+   },
+   "fold1": {
+    "n": 80,
+    "case_4class": "45/80",
+    "exact": "35/80",
+    "P2_f1": 0.5053,
+    "E1_same_subset_4class": "47/80",
+    "note": "子集逐折，不适用 309/303 全折下限"
+   }
+  },
+  "E1_reference": {
+   "n": 160,
+   "e1_or_cand_4class_correct": "86/160",
+   "exact_report": "69/160",
+   "P1_f1": 0.5873,
+   "P2_f1": 0.6012,
+   "P1_recall": "37/48",
+   "P2_recall": "52/95",
+   "P2_precision": "52/81"
+  },
+  "E1_reference_per_fold": {
+   "fold0": {
+    "n": 80,
+    "case_4class": "39/80",
+    "exact": "32/80",
+    "P2_f1": 0.6197,
+    "E1_same_subset_4class": "39/80",
+    "note": "子集逐折，不适用 309/303 全折下限"
+   },
+   "fold1": {
+    "n": 80,
+    "case_4class": "47/80",
+    "exact": "37/80",
+    "P2_f1": 0.5882,
+    "E1_same_subset_4class": "47/80",
+    "note": "子集逐折，不适用 309/303 全折下限"
+   }
+  },
+  "by_rule_set": {
+   "med_r3": {
+    "main_close_rescue": true,
+    "main_close_rescue_source": "规则文件无 rescue.enabled_main；按医学终审 R4「第 2 条主口径关闭补报」关闭",
+    "A层全恢复": {
+     "e1_p2_deleted_by_candidate": 10,
+     "restored": 10,
+     "restored_by_gold_audit": {
+      "bg": 3,
+      "P2": 7
+     },
+     "rescue_closed_removed": 9,
+     "e1_p1_changed_log_only": 11
+    },
+    "after_allrestore": {
+     "n": 160,
+     "e1_or_cand_4class_correct": "90/160",
+     "exact_report": "71/160",
+     "P1_f1": 0.6087,
+     "P2_f1": 0.6023,
+     "P1_recall": "35/48",
+     "P2_recall": "53/95",
+     "P2_precision": "53/84"
+    },
+    "after_allrestore_per_fold": {
+     "fold0": {
+      "n": 80,
+      "case_4class": "42/80",
+      "exact": "34/80",
+      "P2_f1": 0.6301,
+      "E1_same_subset_4class": "39/80",
+      "note": "子集逐折，不适用 309/303 全折下限"
+     },
+     "fold1": {
+      "n": 80,
+      "case_4class": "48/80",
+      "exact": "37/80",
+      "P2_f1": 0.5825,
+      "E1_same_subset_4class": "47/80",
+      "note": "子集逐折，不适用 309/303 全折下限"
+     }
+    },
+    "layerB_after_allrestore": "通过",
+    "final_output": "candidate+A层全恢复(关闭补报)",
+    "final": {
+     "n": 160,
+     "e1_or_cand_4class_correct": "90/160",
+     "exact_report": "71/160",
+     "P1_f1": 0.6087,
+     "P2_f1": 0.6023,
+     "P1_recall": "35/48",
+     "P2_recall": "53/95",
+     "P2_precision": "53/84"
+    },
+    "final_per_fold": {
+     "fold0": {
+      "n": 80,
+      "case_4class": "42/80",
+      "exact": "34/80",
+      "P2_f1": 0.6301,
+      "E1_same_subset_4class": "39/80",
+      "note": "子集逐折，不适用 309/303 全折下限"
+     },
+     "fold1": {
+      "n": 80,
+      "case_4class": "48/80",
+      "exact": "37/80",
+      "P2_f1": 0.5825,
+      "E1_same_subset_4class": "47/80",
+      "note": "子集逐折，不适用 309/303 全折下限"
+     }
+    },
+    "appendix_r2_rule": {
+     "allowed": 3,
+     "allowed_gold_P2": 3,
+     "allowed_by_gold_audit": {
+      "P2": 3
+     },
+     "after_appendix_rule": {
+      "n": 160,
+      "e1_or_cand_4class_correct": "88/160",
+      "exact_report": "69/160",
+      "P1_f1": 0.6087,
+      "P2_f1": 0.578,
+      "P1_recall": "35/48",
+      "P2_recall": "50/95",
+      "P2_precision": "50/81"
+     },
+     "after_appendix_rule_per_fold": {
+      "fold0": {
+       "n": 80,
+       "case_4class": "41/80",
+       "exact": "33/80",
+       "P2_f1": 0.6111,
+       "E1_same_subset_4class": "39/80",
+       "note": "子集逐折，不适用 309/303 全折下限"
+      },
+      "fold1": {
+       "n": 80,
+       "case_4class": "47/80",
+       "exact": "36/80",
+       "P2_f1": 0.5545,
+       "E1_same_subset_4class": "47/80",
+       "note": "子集逐折，不适用 309/303 全折下限"
+      }
+     }
+    }
+   },
+   "med_r3f": {
+    "main_close_rescue": true,
+    "main_close_rescue_source": "rescue.enabled_main=false",
+    "A层全恢复": {
+     "e1_p2_deleted_by_candidate": 10,
+     "restored": 10,
+     "restored_by_gold_audit": {
+      "bg": 3,
+      "P2": 7
+     },
+     "rescue_closed_removed": 9,
+     "e1_p1_changed_log_only": 11
+    },
+    "after_allrestore": {
+     "n": 160,
+     "e1_or_cand_4class_correct": "90/160",
+     "exact_report": "71/160",
+     "P1_f1": 0.6087,
+     "P2_f1": 0.6023,
+     "P1_recall": "35/48",
+     "P2_recall": "53/95",
+     "P2_precision": "53/84"
+    },
+    "after_allrestore_per_fold": {
+     "fold0": {
+      "n": 80,
+      "case_4class": "42/80",
+      "exact": "34/80",
+      "P2_f1": 0.6301,
+      "E1_same_subset_4class": "39/80",
+      "note": "子集逐折，不适用 309/303 全折下限"
+     },
+     "fold1": {
+      "n": 80,
+      "case_4class": "48/80",
+      "exact": "37/80",
+      "P2_f1": 0.5825,
+      "E1_same_subset_4class": "47/80",
+      "note": "子集逐折，不适用 309/303 全折下限"
+     }
+    },
+    "layerB_after_allrestore": "通过",
+    "final_output": "candidate+A层全恢复(关闭补报)",
+    "final": {
+     "n": 160,
+     "e1_or_cand_4class_correct": "90/160",
+     "exact_report": "71/160",
+     "P1_f1": 0.6087,
+     "P2_f1": 0.6023,
+     "P1_recall": "35/48",
+     "P2_recall": "53/95",
+     "P2_precision": "53/84"
+    },
+    "final_per_fold": {
+     "fold0": {
+      "n": 80,
+      "case_4class": "42/80",
+      "exact": "34/80",
+      "P2_f1": 0.6301,
+      "E1_same_subset_4class": "39/80",
+      "note": "子集逐折，不适用 309/303 全折下限"
+     },
+     "fold1": {
+      "n": 80,
+      "case_4class": "48/80",
+      "exact": "37/80",
+      "P2_f1": 0.5825,
+      "E1_same_subset_4class": "47/80",
+      "note": "子集逐折，不适用 309/303 全折下限"
+     }
+    },
+    "appendix_r2_rule": {
+     "allowed": 3,
+     "allowed_gold_P2": 3,
+     "allowed_by_gold_audit": {
+      "P2": 3
+     },
+     "after_appendix_rule": {
+      "n": 160,
+      "e1_or_cand_4class_correct": "88/160",
+      "exact_report": "69/160",
+      "P1_f1": 0.6087,
+      "P2_f1": 0.578,
+      "P1_recall": "35/48",
+      "P2_recall": "50/95",
+      "P2_precision": "50/81"
+     },
+     "after_appendix_rule_per_fold": {
+      "fold0": {
+       "n": 80,
+       "case_4class": "41/80",
+       "exact": "33/80",
+       "P2_f1": 0.6111,
+       "E1_same_subset_4class": "39/80",
+       "note": "子集逐折，不适用 309/303 全折下限"
+      },
+      "fold1": {
+       "n": 80,
+       "case_4class": "47/80",
+       "exact": "36/80",
+       "P2_f1": 0.5545,
+       "E1_same_subset_4class": "47/80",
+       "note": "子集逐折，不适用 309/303 全折下限"
+      }
+     }
+    }
+   }
+  },
+  "caveat": "非严格折外，仅作参考：phase2 用全训练集拟合 E1；且 160 例按金标挑出的 E1 最差病例",
+  "llm_preds": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v2_实验/results/phase2_with_notes/preds_rep0.json",
+  "llm_preds_sha256": "941ffcd6b6e96fab53407eda58c0f6a6191bcabfab0bf9d5144db0b6fbd10cde",
+  "train_membership_assertion": {
+   "passed": true,
+   "n_ids": 160
+  }
+ }
+}

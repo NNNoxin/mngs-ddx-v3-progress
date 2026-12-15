@@ -1,0 +1,78 @@
+{
+ "assertion": "主口径下输出中的补报条目数为 0；A 层全恢复下不存在未恢复的 E1 P2 删除",
+ "all_pass": true,
+ "checks": [
+  {
+   "raw_candidate_added_items": 0,
+   "main_output_added_items": 0,
+   "main_rescue_is_zero": true,
+   "candidate": "E1",
+   "rule_set": "med_r3",
+   "main_close_rescue": true,
+   "source": "规则文件无 rescue.enabled_main；按医学终审 R4「第 2 条主口径关闭补报」关闭"
+  },
+  {
+   "raw_candidate_added_items": 0,
+   "main_output_added_items": 0,
+   "main_rescue_is_zero": true,
+   "candidate": "E1",
+   "rule_set": "med_r3f",
+   "main_close_rescue": true,
+   "source": "rescue.enabled_main=false"
+  },
+  {
+   "raw_candidate_added_items": 10,
+   "main_output_added_items": 0,
+   "main_rescue_is_zero": true,
+   "candidate": "r2c",
+   "rule_set": "med_r3",
+   "main_close_rescue": true,
+   "source": "规则文件无 rescue.enabled_main；按医学终审 R4「第 2 条主口径关闭补报」关闭"
+  },
+  {
+   "raw_candidate_added_items": 10,
+   "main_output_added_items": 0,
+   "main_rescue_is_zero": true,
+   "candidate": "r2c",
+   "rule_set": "med_r3f",
+   "main_close_rescue": true,
+   "source": "rescue.enabled_main=false"
+  },
+  {
+   "raw_candidate_added_items": 18,
+   "main_output_added_items": 0,
+   "main_rescue_is_zero": true,
+   "candidate": "r3b2_prefreeze",
+   "rule_set": "med_r3",
+   "main_close_rescue": true,
+   "source": "规则文件无 rescue.enabled_main；按医学终审 R4「第 2 条主口径关闭补报」关闭"
+  },
+  {
+   "raw_candidate_added_items": 18,
+   "main_output_added_items": 0,
+   "main_rescue_is_zero": true,
+   "candidate": "r3b2_prefreeze",
+   "rule_set": "med_r3f",
+   "main_close_rescue": true,
+   "source": "rescue.enabled_main=false"
+  },
+  {
+   "raw_candidate_added_items": 9,
+   "main_output_added_items": 0,
+   "main_rescue_is_zero": true,
+   "candidate": "llm_replay_v2_sub160",
+   "rule_set": "med_r3",
+   "main_close_rescue": true,
+   "source": "规则文件无 rescue.enabled_main；按医学终审 R4「第 2 条主口径关闭补报」关闭"
+  },
+  {
+   "raw_candidate_added_items": 9,
+   "main_output_added_items": 0,
+   "main_rescue_is_zero": true,
+   "candidate": "llm_replay_v2_sub160",
+   "rule_set": "med_r3f",
+   "main_close_rescue": true,
+   "source": "rescue.enabled_main=false"
+  }
+ ]
+}
