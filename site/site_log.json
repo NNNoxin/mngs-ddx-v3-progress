@@ -339,6 +339,25 @@
    "api_calls": 0,
    "reflection": "医生把大量常驻菌标为 P2，医学规则禁止补报这些菌，所以 P2 召回的上限被医学约束卡住，这是有意为之。",
    "next": "运行 graded_p2_v3_3.py 训练集折外一次，跑完不改规则。"
+  },
+  {
+   "time": "2026-12-16 03:06",
+   "version": "优化1 r2 v3-strict-1",
+   "kind": "条目交付",
+   "title": "第 1 条：严格输出格式、解析失败重试一次、失败单独记录、不再静默回退",
+   "summary": "新增 code/cda_infer_v3.py：必填 6 键与枚举写死在提示词，严格解析不做截断补全；解析失败用更短更强约束的提示重试一次；两次失败写 parse_failures.jsonl 并标 llm_status=parse_fail、fallback=E1、needs_review；按设计未调用标 skipped_by_design。离线重放训练集 phase2 112 条真实响应：严格解析 112/112，回退 0；14 例旧 CDAv2_PARSE_FAIL 全部归为 skipped_by_design；160 例预测与 v2 完全一致。",
+   "code": [
+    "code/cda_infer_v3.py",
+    "code/replay_parse_v3.py"
+   ],
+   "outputs": [
+    "results/parse_v3_r1/",
+    "交付_优化1_严格格式与失败记录_r2.md"
+   ],
+   "results": "训练集折外严格=别名：E1 4类 612/1000、exact 436/1000、P1 F1 0.7447、P2 F1 0.4811；本条不改预测，新旧状态分流下指标相同。未来训练集真跑估算 646 次（上界 664，最坏 1292），需用户批准。",
+   "api_calls": 0,
+   "reflection": "v2 旧解析器会把截断 JSON 补全后当成功，故障注入中 3 类坏输出被它接收；v3 改为重试或显式失败。",
+   "next": "等待监督员与医学审核核查；真实推断需先装 openai 并经孙米子批准调用次数。"
   }
  ]
 }
