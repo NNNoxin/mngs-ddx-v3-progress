@@ -519,6 +519,28 @@
    "api_calls": 0,
    "reflection": "r3d 只标注了 E2 与医学定稿的冲突，没有改判定条件；NTM 口径、E2、IL-6 切点待医学审核确认后才能冻结。",
    "next": "交监督员核查；按排期继续第 5 条大模型层消融的调用数核算。"
+  },
+  {
+   "time": "2026-12-16 03:25",
+   "version": "med_r3e 冻结候选",
+   "kind": "交付",
+   "title": "med_r3e 冻结候选：NTM 限定口径、删除 drop_rule E2、IL-6 按院内↑标记仅描述",
+   "summary": "以 r3d 为基础新建 config/medical_rules_med_r3e.json（version med_r3e_20261216，状态：冻结候选（待医学终审与监督员核查））。r3e 只给第 2 条保护用，第 6/7/8 条已结项，不重开。NTM 只保护鸟分枝杆菌、脓肿分枝杆菌、堪萨斯分枝杆菌；drop_rule 删除 E2；IL-6/CRP/PCT 描述改为院内↑标记，IL-6 不设数值切点。新增 code/graded_p2_v3_3c.py 删去炎症删除条件和炎症否决补报，未跑评估。",
+   "code": [
+    "code/build_med_r3e.py",
+    "code/graded_p2_v3_3c.py"
+   ],
+   "outputs": [
+    "config/medical_rules_med_r3e.json",
+    "results/med_r3e_build/",
+    "results/med_r3e_build_repro/",
+    "results/med_r3e_code_diff/",
+    "交付_规则定稿_med_r3e_冻结候选_v2.md"
+   ],
+   "results": "r3e sha256 d657584aa3acd8dbda2bea3a119b801c260ec4bf3ae0eac6e60e6e0703b18363；单独提交 c7a049c09c7111f6cdc6786f5314b7476c0bdc8e。--outdir 复跑逐字节一致。待补文献 0 处；判定字段炎症引用 0；r3e 中「未核到」13 处，均未作为删除或补报依据。api_calls=0，未读测试集。",
+   "api_calls": 0,
+   "reflection": "交付文第一版 sha 表有一处占位符替换错误，未提交，另出 v2。第 2 条保护 r2 仍固定读取 med_r3，r3e 尚未接入。",
+   "next": "交医学终审与监督员核查；之后不再修改 r3e，要改只能出 r3f。"
   }
  ]
 }
