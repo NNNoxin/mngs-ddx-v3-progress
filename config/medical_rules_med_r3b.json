@@ -1,0 +1,228 @@
+{
+  "version": "med_r3b_20261216",
+  "frozen_note": "冻结后运行 r3 折外，跑完不得修改；若需修改另存 med_r3c 新文件并重新冻结提交。本版是零调参：所有门槛为固定值，不在训练集任何折上搜索。",
+  "never_drop_types": [
+    "mtbc",
+    "ntm",
+    "parasite",
+    "virus"
+  ],
+  "never_drop_species_cn": [
+    "结核分枝杆菌复合群",
+    "新生隐球菌",
+    "格特隐球菌",
+    "隐球菌属",
+    "耶氏肺孢子菌",
+    "肺孢子菌属",
+    "马尔尼菲篮状菌",
+    "荚膜组织胞浆菌",
+    "嗜肺军团菌",
+    "军团菌属",
+    "鹦鹉热衣原体",
+    "肺炎衣原体",
+    "肺炎支原体",
+    "布鲁氏菌属",
+    "贝氏柯克斯体",
+    "恙虫病东方体",
+    "立克次体属",
+    "诺卡菌属",
+    "单核细胞增生李斯特菌",
+    "鼠疫耶尔森菌",
+    "土拉弗朗西斯菌",
+    "炭疽芽孢杆菌",
+    "类鼻疽伯克霍尔德菌"
+  ],
+  "never_drop_semantics": "只是不删，不得升级：名单内条目不因在名单中而被补报、上调为 P1/P2",
+  "mtbc_rule": {
+    "detect_min_reads": 1,
+    "never_drop": true,
+    "nc_gt_0_flag": "疑似污染待复核（仍不删）",
+    "use_inflammation": false,
+    "auto_rescue": false
+  },
+  "colonizer_or_reagent_cn": {
+    "skin_CoNS": [
+      "表皮葡萄球菌",
+      "人葡萄球菌",
+      "头葡萄球菌",
+      "沃氏葡萄球菌",
+      "山羊葡萄球菌",
+      "解糖葡萄球菌"
+    ],
+    "skin_other": [
+      "痤疮丙酸杆菌",
+      "痤疮皮肤杆菌",
+      "颗粒丙酸杆菌",
+      "颗粒皮肤杆菌",
+      "藤黄微球菌",
+      "微球菌属",
+      "奥斯陆莫拉菌",
+      "克氏棒状杆菌",
+      "结核硬脂酸棒状杆菌",
+      "拥挤棒状杆菌"
+    ],
+    "skin_fungi": [
+      "限制性马拉色菌",
+      "球形马拉色菌",
+      "合轴马拉色菌",
+      "马拉色菌属"
+    ],
+    "oral_commensal": [
+      "轻型链球菌",
+      "口腔链球菌",
+      "缓症链球菌",
+      "唾液链球菌",
+      "副血链球菌",
+      "罗氏菌属",
+      "韦荣球菌属"
+    ],
+    "reagent_environment": [
+      "皮氏罗尔斯通菌",
+      "罗尔斯通菌属",
+      "慢生根瘤菌属",
+      "鞘氨醇单胞菌属",
+      "甲基杆菌属",
+      "食酸代尔夫特菌",
+      "贪铜菌属",
+      "皮氏罗尔斯顿菌",
+      "罗尔斯顿菌属"
+    ]
+  },
+  "colonizer_semantics": "只用来禁止补报，不能凭名单删除；名单里的菌如果已被 E1 报出，删不删仍按 SMRN/NC 规则走",
+  "genus_match_semantics": "名单项以「属」结尾时，按属名词干匹配数据中该属的种名（如 隐球菌属 匹配 *隐球菌；布鲁氏菌属 同时匹配 布鲁菌/布鲁氏菌）；实际匹配结果见 results/graded_p2_r3/medical_alias_map.json",
+  "rescue": {
+    "allowed_strata": [
+      "bacteria_G+",
+      "bacteria_G-",
+      "bacteria_other"
+    ],
+    "disabled_strata": {
+      "mtbc": "不自动补报；只受 never_drop 保护",
+      "ntm": "不补报",
+      "virus": "不补报",
+      "parasite": "不补报",
+      "fungi": "不补报"
+    },
+    "min_ratio": 2,
+    "ratio_def": "(SMRN+1)/(NC+1)",
+    "min_smrn_raw": 5,
+    "min_smrn_raw_sensitivity": [
+      3,
+      5,
+      10
+    ],
+    "min_smrn_raw_sensitivity_note": "只在开发折做 3/5/10 敏感性分析；留出折与测试集不参与该选择",
+    "require_nc_lt_smrn": true,
+    "require_inflam_support": false,
+    "forbid_colonizers": true,
+    "label": "P2_待结合临床",
+    "require_rank1_by_e1_p_any": true,
+    "require_named_species": true,
+    "forbid_never_drop_upgrade": true,
+    "max_per_case": 1,
+    "only_e1_negative_cases": true,
+    "inflam_secondary": {
+      "not_support": "否决",
+      "unknown": "不否决、不作为依据，grade 标注炎症未知",
+      "support": "仅加分记录"
+    },
+    "design_basis_124": {
+      "n_cases": 124,
+      "n_gold_P2_items": 141,
+      "colonizer_items": 115,
+      "non_colonizer_items": 26,
+      "theoretical_max_recoverable_under_this_rule": 2,
+      "recoverable": [
+        "FDMS0000649 鲍曼不动杆菌",
+        "FDMS0000862 嗜麦芽窄食单胞菌"
+      ],
+      "note": "属规则设计依据（训练集归因），不是评估结果；同一主条件在全部 E1 判阴病例上的排名第 1 候选里，非金标 P2 的有 16 条（金标 P1 3、背景 14 减去被炎症否决者见交付），预计伤害 4 类",
+      "table": "results/graded_p2_r3/prefreeze/p2only_124_attribution.tsv"
+    }
+  },
+  "small_stratum_rule": {
+    "min_events": 30,
+    "action": "开发折可选参事件数 <30 的层不单独选阈值：细菌各层并入相邻细菌层（合并后仍 <30 则沿用 E1）；非细菌层按本定稿禁用补报，删除只走 SMRN/NC 规则且受 never_drop 约束"
+  },
+  "inflam_window_hours": [
+    -24,
+    0
+  ],
+  "inflam_sensitivity_window_hours": [
+    -48,
+    0
+  ],
+  "inflam_thresholds": {
+    "crp_mg_L": 10,
+    "pct_ng_mL_single": 0.5,
+    "pct_ng_mL_pair": 0.25,
+    "il6_pg_mL": 7
+  },
+  "inflam_rule": "PCT>=0.5 单项即算支持；否则 CRP>10、PCT>=0.25、IL-6>7 三项中至少两项满足才算支持",
+  "missing_inflam": "unknown：不能作为补报依据，也不能当成「不高」来支持删除",
+  "inflam_role": "炎症只作加分/必要条件之一，不得单独成为补报理由；不用于结核",
+  "sources": {
+    "never_drop_types": {
+      "mtbc": "Lewinsohn DM, et al. Official ATS/IDSA/CDC Clinical Practice Guidelines: Diagnosis of Tuberculosis in Adults and Children. Clin Infect Dis. 2017;64(2):e1-e33（结核分枝杆菌非定植菌，检出需按结核诊断流程处理）",
+      "ntm": "Daley CL, et al. Treatment of Nontuberculous Mycobacterial Pulmonary Disease: An Official ATS/ERS/ESCMID/IDSA Clinical Practice Guideline. Clin Infect Dis. 2020;71(4):e1-e36（NTM 可为定植/环境来源，须结合临床判断，故不自动删除，交医生判定）",
+      "parasite": "待补文献：医学审核分身定稿",
+      "virus": "待补文献：医学审核分身定稿"
+    },
+    "never_drop_species_cn": {
+      "新生隐球菌/格特隐球菌/隐球菌属": "Perfect JR, et al. Clinical Practice Guidelines for the Management of Cryptococcal Disease: 2010 Update by the Infectious Diseases Society of America. Clin Infect Dis. 2010;50(3):291-322",
+      "其余条目": "待补文献：医学审核分身定稿"
+    },
+    "mtbc_rule": "待补文献：医学审核分身定稿",
+    "colonizer_or_reagent_cn": {
+      "skin_CoNS": "Hall KK, Lyman JA. Updated Review of Blood Culture Contamination. Clin Microbiol Rev. 2006;19(4):788-802（凝固酶阴性葡萄球菌、丙酸杆菌、微球菌、棒状杆菌为常见皮肤污染菌）",
+      "skin_other": "同上 Hall & Lyman 2006（丙酸杆菌/微球菌/棒状杆菌）；奥斯陆莫拉菌：待补文献：医学审核分身定稿",
+      "skin_fungi": "待补文献：医学审核分身定稿",
+      "oral_commensal": "待补文献：医学审核分身定稿",
+      "reagent_environment": "Salter SJ, et al. Reagent and laboratory contamination can critically impact sequence-based microbiome analyses. BMC Biol. 2014;12:87（罗尔斯通菌、慢生根瘤菌、鞘氨醇单胞菌、甲基杆菌、代尔夫特菌等为常见试剂污染属）"
+    },
+    "rescue_min_ratio": "思路参考 Miller S, et al. Laboratory validation of a clinical metagenomic sequencing assay for pathogen detection in cerebrospinal fluid. Genome Res. 2019;29(5):831-842（以与阴性对照的读数比值判阳性）；数值 2.0 与 min_smrn_raw=5 为待补文献：医学审核分身定稿",
+    "inflam_window_hours": "待补文献：医学审核分身定稿",
+    "inflam_thresholds": {
+      "pct": "Schuetz P, et al. Procalcitonin to initiate or discontinue antibiotics in acute respiratory tract infections. Cochrane Database Syst Rev. 2017;10:CD007498（PCT 0.25/0.5 ng/mL 分级算法）",
+      "crp": "待补文献：医学审核分身定稿",
+      "il6": "待补文献：医学审核分身定稿"
+    },
+    "small_stratum_rule": "项目方法学约束（监督员/医学审核要求），非医学文献",
+    "drop_rule": "依据 r2c 36 条误删逐例拆解 + 医学审核首轮报告 §1.3/§1.4（唯一 P2 不删、缺失≠不高、念珠菌不与马拉色菌共阈值）；样本读数须超过阴性对照的思路参考 Miller S, et al. Genome Res. 2019;29(5):831-842；具体组合为待补文献：医学审核分身定稿",
+    "rescue": "依据 124 例归因分布 + 医学审核定稿（med_r3）；炎症降级为次要条件按监督员 02:58 要求，待医学审核复核",
+    "colonizer_spelling_variants": "数据拼写核对（species 名中为「罗尔斯顿」），非医学改动"
+  },
+  "supersedes": "med_r3_20261216（config/medical_rules.json，提交 203232a，未改动、保留）",
+  "changes_vs_med_r3": [
+    "新增 drop_rule（固定条件，含 4 条例外条款 E1-E4，来自 r2c 36 条误删逐例拆解）",
+    "rescue 增加：候选须为该病例 E1 p_any 排名第 1、须为已命名菌种（非 '-' 或带 '*' 的未定种）、never_drop 名单菌不补报（只不删不升级）",
+    "炎症按监督员 02:58 要求降级为次要条件：主条件全部满足后，炎症「明确不支持」一票否决；「unknown」不否决也不作为依据（标注炎症未知）；「support」只记为加分。此处偏离 med_r3 的 require_inflam_support=true，须医学审核复核",
+    "常驻/试剂菌名单补拼写变体：皮氏罗尔斯顿菌、罗尔斯顿菌属（数据中写作「罗尔斯顿」）"
+  ],
+  "drop_rule": {
+    "applies_to": "E1 已报出的 P2 条目",
+    "drop_only_if_all": [
+      "不属 never_drop_types / never_drop_species_cn",
+      "E4：不属真菌层中 skin_fungi 以外的菌（念珠菌、曲霉等不自动删除）",
+      "E1：该病例 E1 报出 P2 ≥2 条，且本条不是 p_any 最强的一条（唯一/最强 P2 一律不删）",
+      "E3：SMRN < NC，即 (SMRN+1)/(NC+1) < 1（样本读数不高于阴性对照）",
+      "E2：近窗炎症状态已知且为 not_support（unknown 不能支持删除）"
+    ],
+    "grade_on_drop": "background_待复核",
+    "design_basis_r2c_misdrop": {
+      "n_gold_P2_misdropped": 36,
+      "saved_by_E1": 25,
+      "saved_by_E2": 29,
+      "saved_by_E3": 18,
+      "saved_by_E4": 1,
+      "saved_by_any": 34,
+      "still_dropped": [
+        "FDMS0000233 痤疮丙酸杆菌",
+        "FDMS0001454 缓症链球菌"
+      ],
+      "r2c_background_drops": 61,
+      "background_still_dropped": 7,
+      "table": "results/graded_p2_r3/prefreeze/misdrop_36_audit.tsv"
+    }
+  }
+}
