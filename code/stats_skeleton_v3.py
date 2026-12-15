@@ -438,6 +438,8 @@ def process_note(n2: dict, orig: dict, td) -> dict:
                                口径=_kou(mm, axis))
             records.append(rec)
 
+    semantic_changes = semantic_audit(records, {note['note_id']: texts})
+
     # 重新渲染：按字段把 v2 的 MARK 依序替换
     by_field = collections.defaultdict(list)
     for r in records:
@@ -483,6 +485,157 @@ def _kou(metric, axis):
 LOW_WORDS = {"低载量": "高载量", "低丰度": "高丰度", "低值": "高值"}
 HIGH_WORDS = {"高载量": "低载量", "高丰度": "低丰度", "高值": "低值"}
 
+
+
+def _num(x):
+    try:
+        return float(x)
+    except (TypeError, ValueError):
+        return None
+
+
+def semantic_audit(records, texts_by_note):
+    """按原句语义检查每个程序回填值。只改 fill_train_derived。
+    1) 倍数示例：保留原文举例倍数，不换成两侧中位数之比。
+    2) 种类数（n_units）保持整数。
+    3) 「低 / 低于 / 均低」若填成高于两侧中位数的较大者，改为较低一侧中位数；
+       「升高 / 高于 / 较高 / 占优」若填成低于两侧中位数的较小者，改为两侧中位数的中点。
+    4) 同一笔记、同一指标，原文高侧阈值与低侧阈值不同，却被填成同一个数时，
+       低侧改为较低一侧中位数，使「低」的阈值低于「升高」的阈值。
+    """
+    changes = []
+
+    def ctx_of(r):
+        texts = texts_by_note.get(r["note_id"], {})
+        return texts.get(r["field"], "") or r.get("context", "")
+
+    # locate token occurrence by matching raw inside context is unreliable; use context string stored
+    for r in records:
+        if r.get("action") != "fill_train_derived":
+            continue
+        method = r.get("method") or ""
+        if method.startswith("倍数"):
+            before = r["value"]
+            r["value"] = r["raw"]
+            r["example_fold_kept"] = True
+            r["method"] = "倍数示例保留原文举例，不换成两侧中位数之比"
+            r["semantic_before"] = before
+            changes.append({"note_id": r["note_id"], "field": r["field"], "raw": r["raw"],
+                            "before": before, "after": r["value"], "rule": "倍数示例保留原文"})
+
+    for r in records:
+        if r.get("action") != "fill_train_derived" or r.get("metric") != "n_units":
+            continue
+        v = _num(r["value"])
+        if v is not None and abs(v - round(v)) > 1e-9:
+            before = r["value"]
+            r["value"] = str(int(v + 0.5))
+            r["method"] = (r.get("method") or "") + "；种类数取整"
+            changes.append({"note_id": r["note_id"], "field": r["field"], "raw": r["raw"],
+                            "before": before, "after": r["value"], "rule": "种类数保持整数"})
+
+    def role(r):
+        c = r.get("context") or ""
+        raw = str(r["raw"])
+        i = c.find(raw)
+        left = c[:i] if i >= 0 else c
+        right = c[i + len(raw):] if i >= 0 else ""
+        window = left[-12:]
+        if "倍" in right[:3]:
+            return "fold"
+        if re.search(r"[-~～]\s*$", left) or re.match(r"\s*[-~～]", right):
+            return "range"
+        if re.search(r"均低|极低|较低|偏低|低于|低（|低\(|序列数低|比值低|低值", window) or re.search(r"[<≤＜]\s*$", left):
+            if re.search(r"[>≥＞]\s*$", left) and not re.search(r"低", window):
+                return "high"
+            return "low"
+        if re.search(r"升高|高于|较高|占优|显著高|高（|高\(", window) or re.search(r"[>≥＞]\s*$", left):
+            return "high"
+        if re.search(r"[<≤＜]\s*$", left):
+            return "low"
+        return "other"
+
+    for r in records:
+        if r.get("action") != "fill_train_derived":
+            continue
+        if r.get("median_A") is None or r.get("median_B") is None:
+            continue
+        rl = role(r)
+        r["semantic_role"] = rl
+        v = _num(r["value"])
+        if v is None or rl in ("fold", "range"):
+            continue
+        lo = min(r["median_A"], r["median_B"])
+        hi = max(r["median_A"], r["median_B"])
+        if rl == "low" and v > hi:
+            before = r["value"]
+            r["value"] = fmt(lo)
+            r["method"] = (r.get("method") or "") + f"；语义修正：「低」不能高于两侧中位数的较大者 {fmt(hi)}，改为较低一侧中位数 {fmt(lo)}"
+            changes.append({"note_id": r["note_id"], "field": r["field"], "raw": r["raw"],
+                            "before": before, "after": r["value"], "rule": "低侧不超过两侧中位数"})
+        elif rl == "high" and v < lo:
+            before = r["value"]
+            mid = (lo + hi) / 2
+            r["value"] = fmt(round(mid, 2))
+            r["method"] = (r.get("method") or "") + f"；语义修正：「升高/占优」不能低于两侧中位数的较小者 {fmt(lo)}，改为两侧中位数中点"
+            changes.append({"note_id": r["note_id"], "field": r["field"], "raw": r["raw"],
+                            "before": before, "after": r["value"], "rule": "升高侧不低于两侧中位数"})
+
+    # 同一笔记同一指标：高、低两侧原文不同，填成同一个数
+    groups = collections.defaultdict(list)
+    for r in records:
+        if r.get("action") == "fill_train_derived" and r.get("semantic_role") in ("high", "low"):
+            groups[(r["note_id"], r.get("metric"))].append(r)
+    for (nid, metric), rs in groups.items():
+        highs = [r for r in rs if r["semantic_role"] == "high"]
+        lows = [r for r in rs if r["semantic_role"] == "low"]
+        if not highs or not lows:
+            continue
+        raw_high = {r["raw"] for r in highs}
+        raw_low = {r["raw"] for r in lows}
+        if raw_high == raw_low:
+            continue  # 原文就是同一个分界
+        if not (raw_high - raw_low or raw_low - raw_high):
+            continue
+        for r in lows:
+            same = [h for h in highs if h["value"] == r["value"]]
+            if not same:
+                continue
+            if r.get("median_A") is None:
+                continue
+            lo = min(r["median_A"], r["median_B"])
+            if _num(r["value"]) is not None and abs(_num(r["value"]) - lo) < 1e-9:
+                continue
+            before = r["value"]
+            r["value"] = fmt(lo)
+            r["method"] = (r.get("method") or "") + f"；语义修正：原文高侧与低侧阈值不同，低侧改为较低一侧中位数 {fmt(lo)}"
+            changes.append({"note_id": nid, "field": r["field"], "raw": r["raw"],
+                            "before": before, "after": r["value"], "rule": "高低阈值分开"})
+    # 原文高、低两侧用的是同一个分界时，修正后仍应是同一个分界；
+    # 若该分界落在两侧中位数之外，且两侧中位数不同，改用两侧中位数的中点。
+    for (nid, metric), rs in groups.items():
+        highs = [r for r in rs if r["semantic_role"] == "high"]
+        lows = [r for r in rs if r["semantic_role"] == "low"]
+        if not highs or not lows:
+            continue
+        if {r["raw"] for r in highs} != {r["raw"] for r in lows}:
+            continue
+        target = highs[0]["value"]
+        ref = highs[0]
+        if ref.get("median_A") is not None and ref.get("median_B") is not None:
+            lo = min(ref["median_A"], ref["median_B"])
+            hi = max(ref["median_A"], ref["median_B"])
+            tv = _num(target)
+            if tv is not None and hi > lo and (tv > hi or tv < lo):
+                target = fmt(round((lo + hi) / 2, 2))
+        for r in highs + lows:
+            if r["value"] != target:
+                before = r["value"]
+                r["value"] = target
+                r["method"] = (r.get("method") or "") + f"；语义修正：原文高、低两侧是同一个分界，统一为 {target}"
+                changes.append({"note_id": nid, "field": r["field"], "raw": r["raw"],
+                                "before": before, "after": target, "rule": "同一分界保持一致"})
+    return changes
 
 def rewrite_tb_rules(note, rendered, sides, td):
     """样本级规则方向与训练集相反时改写。只处理轴 C。"""
