@@ -117,6 +117,45 @@
    "api_calls": 0,
    "reflection": "",
    "next": "每次出新版本或新结果时，追加 site_log.json 并运行 site/publish.sh 发布。"
+  },
+  {
+   "time": "2026-12-16 00:47",
+   "version": "v3 代码第 3 版（第 4 条骨架 v3）",
+   "kind": "代码版本",
+   "title": "第 4 条骨架 v3：按数字语义从训练集补回被删阈值，并改正结核方向",
+   "summary": "code/stats_skeleton_v3.py 产出 results/skeleton_v3_r8/。池 80 中 v2 删除的 199 处「[待核对数字已删除]」在 v3 渲染里剩 0。倍数按两侧中位数之比填写；轴 C 的 P1/P2 两侧比值保留定义性参照；示例值按较低侧或较高侧中位数填写。结核笔记 N-C-a332f78db8 的样本级规则改为 SMRN<5.0 倾向 P2、SMRN>82.0 倾向 P1，监督员指出的两处反向叙述一并改掉。补回阈值是修缺口，不算预测层面的新模块。",
+   "code": [
+    "code/stats_skeleton_v3.py"
+   ],
+   "outputs": [
+    "results/skeleton_v3_r8/notes_pool80_skeleton_v3.json",
+    "results/skeleton_v3_r8/fills_v3.json",
+    "results/skeleton_v3_r8/skeleton_v3_summary.json",
+    "交付_优化4_统计骨架与文字分离_v3.md"
+   ],
+   "results": "笔记文本层面：删除标记 199→0。预测层面未对比，因为骨架尚未接入推断。API 0，累计 2515/3600。未读测试集。",
+   "api_calls": 0,
+   "reflection": "r4 曾把绝对切点填进「倍」前面，并把 P1/P2 比值误当成 SMRN/NC。r8 按数字语义分开取数。倍数 100.69 来自两侧中位数之比，和原文举例的 2–3 倍差距很大，需要核查。",
+   "next": "提交第 3、4 条给监督员。下一轮用训练集折外逐例归因，再引入条目级真 P2 对背景的新判定，而不是继续改同一套阈值。"
+  },
+  {
+   "time": "2026-12-16 00:47",
+   "version": "训练集逐例归因 r1",
+   "kind": "归因",
+   "title": "E1 折外把金标准 P2_only 判成阴性的 124 例",
+   "summary": "训练集金标准 P2_only 398 例中，E1 折外判阴 124 例，与 errors.json 轴 E 的 124 条一致。被判阴条目 SMRN 中位 3.0、NC 中位 4.0、比值中位 1.0；判对的 P2_only 条目 SMRN 中位 5.5、NC 中位 1.0、比值中位 3.0。124 例中 83 例近窗 CRP 或 PCT 升高仍判阴。124 例的 E1 摘要都是 nP1=0 nP2=0。",
+   "code": [
+    "code/case_root_train_oof.py"
+   ],
+   "outputs": [
+    "results/case_root_train_oof_r1/summary.json",
+    "results/case_root_train_oof_r1/cases_gold_P2_only_e1_negative.json",
+    "交付_训练集逐例归因_P2判阴_r1.md"
+   ],
+   "results": "根源不只一种：有的金标准条目接近或低于阴性对照，有的载量不低但 p_any 低于报出阈值，有的炎症已升高。",
+   "api_calls": 0,
+   "reflection": "测试集上 36 例阴性轴压掉弱 P2 的汇总，不能直接当成训练集根源。训练集折外要逐例看候选、阴性对照和模型分数。",
+   "next": "引入条目级真 P2 对背景判定，并结合菌类型；外部知识核对规则前不自行消耗 API 额度。"
   }
  ]
 }
