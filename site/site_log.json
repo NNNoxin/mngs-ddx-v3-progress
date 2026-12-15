@@ -541,6 +541,26 @@
    "api_calls": 0,
    "reflection": "交付文第一版 sha 表有一处占位符替换错误，未提交，另出 v2。第 2 条保护 r2 仍固定读取 med_r3，r3e 尚未接入。",
    "next": "交医学终审与监督员核查；之后不再修改 r3e，要改只能出 r3f。"
+  },
+  {
+   "time": "2026-12-16 03:29",
+   "version": "med_r3f",
+   "kind": "交付",
+   "title": "med_r3f：按医学终审 R1–R4 修订",
+   "summary": "新建 config/medical_rules_med_r3f.json 与 code/build_med_r3f.py，r3e 不动。R1 NTM sources 改为限定口径；R2 补入胞内、嵌合、马赛、博莱分枝杆菌，match_note 改为只按名单匹配；R3 别名映射实际路径为 results/graded_p2_r3/run/medical_alias_map.json，列出训练集 3 个立克次体种，属级规则只匹配到猫蚤立克次体，无种改为只记录；R4 主口径关闭补报（rescue.enabled_main=false），补报只作开发折附录敏感性分析。",
+   "code": [
+    "code/build_med_r3f.py"
+   ],
+   "outputs": [
+    "config/medical_rules_med_r3f.json",
+    "results/med_r3f_build/",
+    "results/med_r3f_build_repro/",
+    "交付_规则定稿_med_r3f.md"
+   ],
+   "results": "r3f sha256 95387992d9c41a125339edf5b5f2509345b3e2e33a74e4461f43fc2fa3bb518f；提交 87c4d0f3efe4ab28558b0946e2d0b48dcb72c869。--outdir 复跑逐字节一致。api_calls=0，未读测试集。",
+   "api_calls": 0,
+   "reflection": "graded_p2_v3_3c.py 仍会执行 rescue 段，接入 r3f 的第 2 条保护代码需读取 enabled_main=false 并另出新文件。R. argasii 对人致病性未确立，待医学审核确认。",
+   "next": "交医学复核与监督员核查。"
   }
  ]
 }
