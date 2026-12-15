@@ -576,6 +576,29 @@
    "api_calls": 0,
    "reflection": "diff 文件为手工生成，已把实际命令写入补充说明。",
    "next": "按冻结版 r3f 继续第 2 条保护的接入核查。"
+  },
+  {
+   "time": "2026-12-16 03:31",
+   "version": "v3-优化 第2条 r2 验收版（r3f）",
+   "kind": "交付",
+   "title": "第2条保护 r2 验收版：接 med_r3f 冻结版，主口径关闭补报，接入大模型层回放",
+   "summary": "新文件 code/e1_guard_r3f_v2_core.py、code/e1_floor_guard_v3_r3f_v2.py、code/cda_infer_v3_guard_r3f_v2.py。A 层不读炎症；读 rescue.enabled_main，为 false 时关闭补报，并输出 rescue_main_zero_assertion.json（全部为 0）。回放读 DDx_v2_实验/results/phase2_with_notes/preds_rep0.json（训练集 160 例），断言全部在训练集内。med_r3 与 r3f 两口径并列，逐折对照下限。B 层遇 split=test 或测试集 study_id 时 raise。",
+   "code": [
+    "code/e1_guard_r3f_v2_core.py",
+    "code/e1_floor_guard_v3_r3f_v2.py",
+    "code/cda_infer_v3_guard_r3f_v2.py"
+   ],
+   "outputs": [
+    "results/e1_floor_guard_r3f_v2/",
+    "results/e1_floor_guard_r3f_v2_repro/",
+    "results/e1_floor_guard_r3f_v2_llm_replay/",
+    "results/e1_floor_guard_r3f_v2_llm_replay_repro/",
+    "交付_优化2_不比E1差保护_r2_验收版_r3f.md"
+   ],
+   "results": "E1 通过。r2c：原始 597，A 层后 601，两折 301/300 标红，回退 E1。r3b2 试跑：原始 606 标红；关闭补报后 612，两折 309/303 达标，exact 437，P2 F1 0.4801，不算提升。大模型回放：删掉 E1 P2 10 条，恢复 7 条，其中金标 P2 4 条。允许删除中金标 P2 占比：r2c 18/51，r3b2 3/10，大模型 3/3，需医学审核加条件。两口径结果相同。复跑逐字节一致。",
+   "api_calls": 0,
+   "reflection": "results/e1_floor_guard_r2/ 是 r1 代码误写出的目录，已在交付中说明。反向测试为验证断言打开过测试集预测文件（未读金标准），已在交付中注明。",
+   "next": "交监督员核查；A 层条件待医学审核。"
   }
  ]
 }
