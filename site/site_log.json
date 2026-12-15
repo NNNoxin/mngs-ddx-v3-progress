@@ -754,6 +754,31 @@
         "estimate_r3": "94d63c7adddcd886b26ccaaa7dc41d63a9945d2aaa0405d476d49caee714aa7f",
         "budget_r3": "58c29a25a8d6659b23595c7b7b1848eb2690adacda99457526787254b1ed8428"
       }
+    },
+    {
+      "time": "2026-12-16 04:06",
+      "version": "v3-优化 第5条/第1条 r3b",
+      "kind": "交付",
+      "title": "门禁白名单检索 notes_v3、停止线 3320、不给臂抽样顺序",
+      "summary": "根因：retrieve_notes_v2 不看第3条门禁结果。新建 notes_v3.py（白名单=门禁 pass 的 58 条，校验 sha，医学排除炎症笔记）与 cda_infer_v3_notesgate.py（拼提示词处断言）。训练集干跑：改后被拒笔记出现 0 次；每例仍 8 条；need_call 仍 646（300+346）。不给臂折0 300 例排序种子 20261216 已落盘。budget_v3.py 停止线 3320，合成反向测试 7/7 通过，尚未接入推理。API=0，未打开 v2 results/raw_llm。",
+      "code": [
+        "code/notes_v3.py",
+        "code/cda_infer_v3_notesgate.py",
+        "code/notesgate_dryrun_r3b.py",
+        "code/budget_v3.py",
+        "code/budget_v3_reverse_test.py"
+      ],
+      "outputs": [
+        "results/llm_ablation_estimate_r3b/",
+        "交付_优化5_LLM消融调用估算_r3b.md"
+      ],
+      "results": "白名单 58 条；被拒笔记改前出现 N-L 646、N-R-d6731dcfaf 550 等，改后 0。",
+      "api_calls": 0,
+      "reflection": "笔记结构取自本项目 skeleton_v2_final 副本，与 notes_final.json 是否逐字段一致未直接比对。",
+      "next": "交监督员核查。",
+      "sha256": {
+        "doc_r3b": "fe81a481612ba6953e632683da7cac24523feb692436011d90ce41bb8b1ac14a"
+      }
     }
   ]
 }
