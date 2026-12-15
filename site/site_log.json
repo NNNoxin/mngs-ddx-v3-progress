@@ -358,6 +358,22 @@
    "api_calls": 0,
    "reflection": "v2 旧解析器会把截断 JSON 补全后当成功，故障注入中 3 类坏输出被它接收；v3 改为重试或显式失败。",
    "next": "等待监督员与医学审核核查；真实推断需先装 openai 并经孙米子批准调用次数。"
+  },
+  {
+   "time": "2026-12-16 03:05",
+   "version": "freeze medical_rules med_r3b2_20261216",
+   "kind": "规则冻结",
+   "title": "第 6、7、8 条 r3：医学规则 med_r3b2 正式冻结",
+   "summary": "config/medical_rules_med_r3b2.json（sha256 ）正式冻结。相对 med_r3b_final：寄生虫、病毒的 never_drop 无出处，移入 pending 不生效；min_smrn 主值固定 5，3/10 只作附录。之前 eb9550a 与他路 a93f437 推上的 med_r3b / med_r3b_final 是冻结前草稿。上一条进度记录时间写成 03:10，实际提交时间 03:03。",
+   "code": [
+    "config/medical_rules_med_r3b2.json",
+    "config/freeze_med_r3b2_20261216.json"
+   ],
+   "outputs": [],
+   "results": "仅冻结，尚无运行结果。",
+   "api_calls": 0,
+   "reflection": "没有出处的规则不能当外部医学知识。",
+   "next": "用 med_r3b2 跑 r3 训练集折外一次，跑完不改规则。"
   }
  ]
 }

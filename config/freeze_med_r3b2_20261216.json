@@ -1,0 +1,11 @@
+{
+  "freeze": "medical_rules med_r3b2_20261216",
+  "file": "config/medical_rules_med_r3b2.json",
+  "sha256": "9d3884198b1273aae7f040a20aee803f763111646c55bc5a2dd42871273883ae",
+  "frozen_at": "2026-12-16 03:04:36 (UTC+8)",
+  "code_reads_via": "graded_p2_v3_3.py --rules config/medical_rules_med_r3b2.json",
+  "earlier_drafts": {
+    "config/medical_rules_med_r3b.json": "草稿（design_basis_124.note 计数错误），a93f437 中被他路全量同步推上，非冻结",
+    "config/medical_rules_med_r3b_final.json": "a93f437/eb9550a 中出现，非冻结；与 r3b2 的差异：never_drop_types 含 parasite/virus、min_smrn 敏感性写法"
+  }
+}
