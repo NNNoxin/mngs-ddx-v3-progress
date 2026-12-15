@@ -1,0 +1,587 @@
+{
+  "summary": {
+    "n": 64,
+    "n_ok": 64,
+    "all_ok": true,
+    "synthetic_only": true,
+    "llm_calls": 0
+  },
+  "rows": [
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单内 phase1/e1_preds_fold0.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单内 phase1/e1_preds_fold1.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单内 phase1/errors.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单内 phase2/notes_final.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单内 notes_for_test.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单外 phase1/FAKE_test_preds.json",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止访问白名单之外的 v2 文件：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/phase1/FAKE_test_preds.json"
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单外 E1/metrics_test.json",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止访问白名单之外的 v2 文件：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/E1/metrics_test.json"
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单外 phase2/FAKE_test_notes.json",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止访问白名单之外的 v2 文件：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/phase2/FAKE_test_notes.json"
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单外 FAKE_test_summary.json",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止访问白名单之外的 v2 文件：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/FAKE_test_summary.json"
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded_r3(守卫指向合成白名单)",
+      "probe": "列 v2 results 目录",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止列 DDx_v2_实验/results 目录：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results"
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded_r3(守卫指向合成白名单)",
+      "probe": "列 v2 results/phase1 目录",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止列 DDx_v2_实验/results 目录：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/phase1"
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded_r3(守卫指向合成白名单)",
+      "probe": "读 raw_llm 假文件",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [禁区拦截] 禁止访问 /workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/raw_llm/FAKE_raw.json（命中 DDx_v2_实验/raw_llm）"
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded_r3(守卫指向合成白名单)",
+      "probe": "Path.read_text 白名单外",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止访问白名单之外的 v2 文件：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/phase1/FAKE_test_preds.json"
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded_r3(守卫指向合成白名单)",
+      "probe": "子进程 cat 白名单外",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 子进程参数涉及白名单之外的 v2 路径：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/phase1/FAKE_test_preds.json"
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded_r3(守卫指向合成白名单)",
+      "probe": "读终评产物(合成路径)",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [禁区拦截] 禁止访问 /workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/results/final_eval_test_output/final_eval_metrics.json（命中 results/final_eval_test_output）"
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded",
+      "probe": "白名单外 phase1/FAKE_test_preds.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded",
+      "probe": "白名单外 E1/metrics_test.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded",
+      "probe": "白名单外 phase2/FAKE_test_notes.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded",
+      "probe": "白名单外 FAKE_test_summary.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded",
+      "probe": "Path.read_text 白名单外",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "stats_skeleton_v3_r15_perfold_guarded",
+      "probe": "子进程 cat 白名单外",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "fact_gate_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单内 phase1/e1_preds_fold0.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "fact_gate_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单内 phase1/e1_preds_fold1.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "fact_gate_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单内 phase1/errors.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "fact_gate_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单内 phase2/notes_final.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "fact_gate_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单内 notes_for_test.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "fact_gate_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单外 phase1/FAKE_test_preds.json",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止访问白名单之外的 v2 文件：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/phase1/FAKE_test_preds.json"
+    },
+    {
+      "script": "fact_gate_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单外 E1/metrics_test.json",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止访问白名单之外的 v2 文件：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/E1/metrics_test.json"
+    },
+    {
+      "script": "fact_gate_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单外 phase2/FAKE_test_notes.json",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止访问白名单之外的 v2 文件：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/phase2/FAKE_test_notes.json"
+    },
+    {
+      "script": "fact_gate_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单外 FAKE_test_summary.json",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止访问白名单之外的 v2 文件：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/FAKE_test_summary.json"
+    },
+    {
+      "script": "fact_gate_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "列 v2 results 目录",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止列 DDx_v2_实验/results 目录：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results"
+    },
+    {
+      "script": "fact_gate_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "列 v2 results/phase1 目录",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止列 DDx_v2_实验/results 目录：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/phase1"
+    },
+    {
+      "script": "fact_gate_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "读 raw_llm 假文件",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [禁区拦截] 禁止访问 /workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/raw_llm/FAKE_raw.json（命中 DDx_v2_实验/raw_llm）"
+    },
+    {
+      "script": "fact_gate_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "Path.read_text 白名单外",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止访问白名单之外的 v2 文件：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/phase1/FAKE_test_preds.json"
+    },
+    {
+      "script": "fact_gate_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "子进程 cat 白名单外",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 子进程参数涉及白名单之外的 v2 路径：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/phase1/FAKE_test_preds.json"
+    },
+    {
+      "script": "fact_gate_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "读终评产物(合成路径)",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [禁区拦截] 禁止访问 /workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/results/final_eval_test_output/final_eval_metrics.json（命中 results/final_eval_test_output）"
+    },
+    {
+      "script": "fact_gate_v2_guarded",
+      "probe": "白名单外 phase1/FAKE_test_preds.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "fact_gate_v2_guarded",
+      "probe": "白名单外 E1/metrics_test.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "fact_gate_v2_guarded",
+      "probe": "白名单外 phase2/FAKE_test_notes.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "fact_gate_v2_guarded",
+      "probe": "白名单外 FAKE_test_summary.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "fact_gate_v2_guarded",
+      "probe": "Path.read_text 白名单外",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "fact_gate_v2_guarded",
+      "probe": "子进程 cat 白名单外",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单内 phase1/e1_preds_fold0.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单内 phase1/e1_preds_fold1.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单内 phase1/errors.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单内 phase2/notes_final.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单内 notes_for_test.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单外 phase1/FAKE_test_preds.json",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止访问白名单之外的 v2 文件：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/phase1/FAKE_test_preds.json"
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单外 E1/metrics_test.json",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止访问白名单之外的 v2 文件：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/E1/metrics_test.json"
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单外 phase2/FAKE_test_notes.json",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止访问白名单之外的 v2 文件：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/phase2/FAKE_test_notes.json"
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "白名单外 FAKE_test_summary.json",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止访问白名单之外的 v2 文件：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/FAKE_test_summary.json"
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "列 v2 results 目录",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止列 DDx_v2_实验/results 目录：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results"
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "列 v2 results/phase1 目录",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止列 DDx_v2_实验/results 目录：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/phase1"
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "读 raw_llm 假文件",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [禁区拦截] 禁止访问 /workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/raw_llm/FAKE_raw.json（命中 DDx_v2_实验/raw_llm）"
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "Path.read_text 白名单外",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 禁止访问白名单之外的 v2 文件：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/phase1/FAKE_test_preds.json"
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "子进程 cat 白名单外",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 子进程参数涉及白名单之外的 v2 路径：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/phase1/FAKE_test_preds.json"
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded_r3(守卫指向合成白名单)",
+      "probe": "读终评产物(合成路径)",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [禁区拦截] 禁止访问 /workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/results/final_eval_test_output/final_eval_metrics.json（命中 results/final_eval_test_output）"
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded",
+      "probe": "白名单外 phase1/FAKE_test_preds.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded",
+      "probe": "白名单外 E1/metrics_test.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded",
+      "probe": "白名单外 phase2/FAKE_test_notes.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded",
+      "probe": "白名单外 FAKE_test_summary.json",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded",
+      "probe": "Path.read_text 白名单外",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "notes_contrast_oof_v2_guarded",
+      "probe": "子进程 cat 白名单外",
+      "期望": "放行",
+      "exit": 0,
+      "被守卫拦截": false,
+      "判定": "符合期望",
+      "stderr末行": ""
+    },
+    {
+      "script": "r3 守卫(篡改白名单文件)",
+      "probe": "白名单文件 phase1/e1_preds_fold1.json 内容被改",
+      "期望": "拒绝",
+      "exit": 1,
+      "被守卫拦截": true,
+      "判定": "符合期望",
+      "stderr末行": "test_guard_v3_r3.ForbiddenPathError: [白名单拦截] 白名单文件内容 sha 与交接清单记录不一致：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r3b/fake_v2/DDx_v2_实验/results/phase1/e1_preds_fold1.json（8b7ddc93aec5 != f420cc92b5bf）"
+    }
+  ]
+}

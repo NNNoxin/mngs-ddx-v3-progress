@@ -1,0 +1,75 @@
+{
+  "name": "v2_train_oof_whitelist_r3b_role说明",
+  "v2_results_root": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v2_实验/results",
+  "rule": "只允许按完整路径精确匹配白名单文件；DDx_v2_实验/results/ 与 raw_llm/ 下其余文件、目录（含列目录）一律拒绝；白名单文件读入后须核 sha256 与本表一致，不一致即拒绝",
+  "checklist_file": "/workspace/mngs-takeover/v3优化_交接/文件清单_sha256.txt",
+  "checklist_sha256": "083dfbf2e8641bb9938413baf8da176a50c16b32860bb006fe0f8c5f1522887a",
+  "files": [
+    {
+      "rel_in_v2_results": "phase1/e1_preds_fold0.json",
+      "role": "E1 训练集折0折外预测",
+      "sha256": "e5f68c5be4553afa40199d1a60ffaf74b5a2ff06bc833aa2d99839aad64127f7",
+      "sha_source": "v3优化_交接/文件清单_sha256.txt 第 24392 行",
+      "opened": false,
+      "referenced_by": [
+        "stats_skeleton_v3_r15_perfold.py L25",
+        "notes_contrast_oof_v2.py L27",
+        "notes_contrast_oof_v1.py L236",
+        "graded_p2_v3_2d.py L482,L488"
+      ]
+    },
+    {
+      "rel_in_v2_results": "phase1/e1_preds_fold1.json",
+      "role": "E1 训练集折1折外预测",
+      "sha256": "2eb35ca7f34c220e1d7b09ce97c19b0d51e6575e747297d2ae3f41e5cce26404",
+      "sha_source": "v3优化_交接/文件清单_sha256.txt 第 24393 行",
+      "opened": false,
+      "referenced_by": [
+        "同上"
+      ]
+    },
+    {
+      "rel_in_v2_results": "phase1/errors.json",
+      "role": "E1 训练集 2 折折外错误记录",
+      "sha256": "6d8781e8a764466a90a3f3a92fc38afdfbb558786e8bcd4511ed7f6f16370980",
+      "sha_source": "v3优化_交接/文件清单_sha256.txt 第 24394 行",
+      "opened": false,
+      "referenced_by": [
+        "train_stats_skeleton.py L34,L116（被 r15 / fact_gate_v2 依赖）",
+        "fact_gate_v2.py L32-33"
+      ]
+    },
+    {
+      "rel_in_v2_results": "phase2/notes_final.json",
+      "role": "笔记池 80 条",
+      "sha256": "7c984ccac48ec8f9faf0065c10450077cebc9ac5837f0da402388d137faa466f",
+      "sha_source": "v3优化_交接/文件清单_sha256.txt 第 24398 行",
+      "opened": false,
+      "referenced_by": [
+        "stats_skeleton_v3_r15_perfold.py L88",
+        "fact_gate_v2.py L269",
+        "stats_skeleton_v2.py L585",
+        "train_stats_skeleton.py L340",
+        "stats_skeleton_v3_r14.py L818"
+      ]
+    },
+    {
+      "rel_in_v2_results": "notes_for_test.json",
+      "role": "从训练集折外生成的采纳 11 条笔记，不是测试集预测（Coco 的看法，待监督员裁定）",
+      "sha256": "5f74d63de48e3ace13a3cd745055ab4ab5842ed7fe1c977c5d285e0085d0aee2",
+      "sha_source": "v3优化_交接/文件清单_sha256.txt 第 24390 行",
+      "opened": false,
+      "referenced_by": [
+        "stats_skeleton_v3_r15_perfold.py L90",
+        "fact_gate_v2.py L270",
+        "stats_skeleton_v2.py L586",
+        "train_stats_skeleton.py L341",
+        "stats_skeleton_v3_r14.py L820"
+      ],
+      "role_status": "待监督员裁定",
+      "role_basis": "交接文档_v3优化.md §1 目录地图：notes_for_test.json=采纳 11 条笔记；本说明未打开该文件"
+    }
+  ],
+  "notes": "notes_for_test.json 文件名含 test，但内容是训练集笔记采纳结果（交接文档 §1）；列入白名单的理由只是三个脚本按代码引用它。若监督员认为它不属于『训练集折外文件』可删去该项，届时相应脚本会因守卫被拒而不能运行。 本文件的 role 说明为 Coco 的看法，最终以监督员裁定为准（待监督员裁定）。注意：守卫 code/test_guard_v3_r3.py 默认仍读取 config/v2_train_oof_whitelist_r3.json（DEFAULT_WHITELIST）；两份白名单的文件路径与 sha 完全相同，守卫行为不受 role 文字影响。",
+  "supersedes_note": "在 config/v2_train_oof_whitelist_r3.json（sha 60426ed1…9efc，保留不改）基础上只改 notes_for_test.json 的 role 说明；文件清单、sha、路径不变"
+}

@@ -1,0 +1,73 @@
+{
+  "list_name": "item11_final_eval_banned_ops_r2",
+  "supersedes": "config/final_eval_banned_ops_item11_r1.json（保留不改；B1-B8 沿用，B4/B8 加强，新增 B9-B11）",
+  "applies_to": "方案冻结之后、测试集单次终评阶段，以及所有开发阶段对终评产物的访问",
+  "ops": [
+    {
+      "id": "B1",
+      "禁止": "改阈值",
+      "代码级拦截": "清单内配置文件逐个比 sha（final_eval_test_once_v3_r2.py：冻结清单校验段）；--threshold 直接拒",
+      "反向测试": "case_B1"
+    },
+    {
+      "id": "B2",
+      "禁止": "改规则（医学规则、定植/never_drop 名单、知识表分级）",
+      "代码级拦截": "同 B1 的 sha 比对；--rules 直接拒",
+      "反向测试": "case_B2"
+    },
+    {
+      "id": "B3",
+      "禁止": "改笔记（白名单、骨架 fills）",
+      "代码级拦截": "清单覆盖笔记门禁产物与 r15 fills 每个文件的 sha；--notes 直接拒",
+      "反向测试": "case_B3"
+    },
+    {
+      "id": "B4",
+      "禁止": "二次评测试集（含换 outdir、删锁、并发抢跑、中途失败后重跑）",
+      "代码级拦截": "固定全局锁 FINAL_EVAL_LOCK.json（os.open O_CREAT|O_EXCL，先于读测试集）+ 启动扫描 results/ 与根目录任何终评产物 + 中止也不释放锁",
+      "反向测试": "case_B4a_new_outdir、case_B4b_lock_deleted_artifacts_left、case_B4c_race、case_B4d_abort_then_rerun、case_B4e_rerun_same"
+    },
+    {
+      "id": "B5",
+      "禁止": "读金标以外的标签来源",
+      "代码级拦截": "标签只从清单声明的金标读且 sha 必须一致；--labels 直接拒",
+      "反向测试": "case_B5"
+    },
+    {
+      "id": "B6",
+      "禁止": "用非冻结文件跑终评",
+      "代码级拦截": "清单文件逐个比 sha，含终评脚本自身、评测脚本、守卫模块",
+      "反向测试": "case_B6"
+    },
+    {
+      "id": "B7",
+      "禁止": "在终评上做选择（只报一种口径、多方案挑好的）",
+      "代码级拦截": "strict+alias 同出；只接受一个 system_entry",
+      "反向测试": "case_B7a、case_B7b"
+    },
+    {
+      "id": "B8",
+      "禁止": "终评输出自选目录或落到开发产物目录（防回灌）",
+      "代码级拦截": "输出目录固定 results/final_eval_test_output，--outdir 不等于它即拒；终评输出目录与锁文件加入开发守卫禁区",
+      "反向测试": "case_B8、dev_guard_*"
+    },
+    {
+      "id": "B9",
+      "禁止": "改锁路径、解锁",
+      "代码级拦截": "--unlock/--lock-path 直接拒；锁路径是常量",
+      "反向测试": "case_B9"
+    },
+    {
+      "id": "B10",
+      "禁止": "读完测试集才建锁",
+      "代码级拦截": "拿锁在打开测试集划分与金标之前；锁创建用 O_EXCL 原子操作，开始记录先写入并 fsync",
+      "反向测试": "case_B4c_race、case_B4d_abort_then_rerun、case_B10_lock_before_read"
+    },
+    {
+      "id": "B11",
+      "禁止": "开发脚本读终评产物/测试集/锁",
+      "代码级拦截": "test_guard_v3_r2.py 守卫装在开发脚本开头第一条可执行语句；禁区含 results/final_eval_test_output、FINAL_EVAL_LOCK、split_test.tsv（strict 另含 v2 results/raw_llm）",
+      "反向测试": "dev_guard_*"
+    }
+  ]
+}

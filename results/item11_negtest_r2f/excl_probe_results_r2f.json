@@ -1,0 +1,22 @@
+{
+  "E1_prelocked_scan_bypassed": {
+    "exit": 1,
+    "stderr原文": "[终评拒绝 C0] 全局锁 /workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r2f/excl_prelock/FINAL_EVAL_LOCK.json 已存在（并发或此前已评过），拒绝",
+    "判定": "符合期望"
+  },
+  "E2_race_scan_bypassed": {
+    "exits": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "losers_all_O_EXCL_refusal": true,
+    "n_losers": 3,
+    "done_lines": [
+      "completed"
+    ],
+    "loser_stderr_sample": "[终评拒绝 C0] 全局锁 /workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r2f/excl_race/FINAL_EVAL_LOCK.json 已存在（并发或此前已评过），拒绝",
+    "判定": "符合期望"
+  }
+}

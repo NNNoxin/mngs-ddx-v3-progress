@@ -1,0 +1,49 @@
+baseline	system	mode	fold	metric	base_only_correct	sys_only_correct	net	mcnemar_exact_p
+E1	r2c	strict	all	four_ok	34	19	-15	0.053439
+E1	r2c	strict	all	exact_ok	25	25	0	1.0
+E1	r2c	strict	fold0	four_ok	26	17	-9	0.222053
+E1	r2c	strict	fold0	exact_ok	19	20	1	1.0
+E1	r2c	strict	fold1	four_ok	8	2	-6	0.109375
+E1	r2c	strict	fold1	exact_ok	6	5	-1	1.0
+E1	r2c	alias	all	four_ok	34	19	-15	0.053439
+E1	r2c	alias	all	exact_ok	25	25	0	1.0
+E1	r2c	alias	fold0	four_ok	26	17	-9	0.222053
+E1	r2c	alias	fold0	exact_ok	19	20	1	1.0
+E1	r2c	alias	fold1	four_ok	8	2	-6	0.109375
+E1	r2c	alias	fold1	exact_ok	6	5	-1	1.0
+E1	r3b2	strict	all	four_ok	11	5	-6	0.210114
+E1	r3b2	strict	all	exact_ok	13	5	-8	0.096252
+E1	r3b2	strict	fold0	four_ok	5	4	-1	1.0
+E1	r3b2	strict	fold0	exact_ok	7	3	-4	0.34375
+E1	r3b2	strict	fold1	four_ok	6	1	-5	0.125
+E1	r3b2	strict	fold1	exact_ok	6	2	-4	0.289062
+E1	r3b2	alias	all	four_ok	11	5	-6	0.210114
+E1	r3b2	alias	all	exact_ok	13	5	-8	0.096252
+E1	r3b2	alias	fold0	four_ok	5	4	-1	1.0
+E1	r3b2	alias	fold0	exact_ok	7	3	-4	0.34375
+E1	r3b2	alias	fold1	four_ok	6	1	-5	0.125
+E1	r3b2	alias	fold1	exact_ok	6	2	-4	0.289062
+E1	r2c_allrestore_r3c	strict	all	four_ok	0	0	0	
+E1	r2c_allrestore_r3c	strict	all	exact_ok	0	0	0	
+E1	r2c_allrestore_r3c	strict	fold0	four_ok	0	0	0	
+E1	r2c_allrestore_r3c	strict	fold0	exact_ok	0	0	0	
+E1	r2c_allrestore_r3c	strict	fold1	four_ok	0	0	0	
+E1	r2c_allrestore_r3c	strict	fold1	exact_ok	0	0	0	
+E1	r2c_allrestore_r3c	alias	all	four_ok	0	0	0	
+E1	r2c_allrestore_r3c	alias	all	exact_ok	0	0	0	
+E1	r2c_allrestore_r3c	alias	fold0	four_ok	0	0	0	
+E1	r2c_allrestore_r3c	alias	fold0	exact_ok	0	0	0	
+E1	r2c_allrestore_r3c	alias	fold1	four_ok	0	0	0	
+E1	r2c_allrestore_r3c	alias	fold1	exact_ok	0	0	0	
+E1	r3b2_allrestore_r3c	strict	all	four_ok	0	0	0	
+E1	r3b2_allrestore_r3c	strict	all	exact_ok	0	0	0	
+E1	r3b2_allrestore_r3c	strict	fold0	four_ok	0	0	0	
+E1	r3b2_allrestore_r3c	strict	fold0	exact_ok	0	0	0	
+E1	r3b2_allrestore_r3c	strict	fold1	four_ok	0	0	0	
+E1	r3b2_allrestore_r3c	strict	fold1	exact_ok	0	0	0	
+E1	r3b2_allrestore_r3c	alias	all	four_ok	0	0	0	
+E1	r3b2_allrestore_r3c	alias	all	exact_ok	0	0	0	
+E1	r3b2_allrestore_r3c	alias	fold0	four_ok	0	0	0	
+E1	r3b2_allrestore_r3c	alias	fold0	exact_ok	0	0	0	
+E1	r3b2_allrestore_r3c	alias	fold1	four_ok	0	0	0	
+E1	r3b2_allrestore_r3c	alias	fold1	exact_ok	0	0	0	

@@ -1,0 +1,91 @@
+{
+  "name": "v2_train_oof_whitelist_r3c_role_按代码",
+  "v2_results_root": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v2_实验/results",
+  "rule": "只允许按完整路径精确匹配白名单文件；DDx_v2_实验/results/ 与 raw_llm/ 下其余文件、目录（含列目录）一律拒绝；白名单文件读入后须核 sha256 与本表一致，不一致即拒绝",
+  "checklist_file": "/workspace/mngs-takeover/v3优化_交接/文件清单_sha256.txt",
+  "checklist_sha256": "083dfbf2e8641bb9938413baf8da176a50c16b32860bb006fe0f8c5f1522887a",
+  "files": [
+    {
+      "rel_in_v2_results": "phase1/e1_preds_fold0.json",
+      "role": "E1 训练集折0折外预测",
+      "sha256": "e5f68c5be4553afa40199d1a60ffaf74b5a2ff06bc833aa2d99839aad64127f7",
+      "sha_source": "v3优化_交接/文件清单_sha256.txt 第 24392 行",
+      "opened": false,
+      "referenced_by": [
+        "stats_skeleton_v3_r15_perfold.py L25",
+        "notes_contrast_oof_v2.py L27",
+        "notes_contrast_oof_v1.py L236",
+        "graded_p2_v3_2d.py L482,L488"
+      ]
+    },
+    {
+      "rel_in_v2_results": "phase1/e1_preds_fold1.json",
+      "role": "E1 训练集折1折外预测",
+      "sha256": "2eb35ca7f34c220e1d7b09ce97c19b0d51e6575e747297d2ae3f41e5cce26404",
+      "sha_source": "v3优化_交接/文件清单_sha256.txt 第 24393 行",
+      "opened": false,
+      "referenced_by": [
+        "同上"
+      ]
+    },
+    {
+      "rel_in_v2_results": "phase1/errors.json",
+      "role": "E1 训练集 2 折折外错误记录",
+      "sha256": "6d8781e8a764466a90a3f3a92fc38afdfbb558786e8bcd4511ed7f6f16370980",
+      "sha_source": "v3优化_交接/文件清单_sha256.txt 第 24394 行",
+      "opened": false,
+      "referenced_by": [
+        "train_stats_skeleton.py L34,L116（被 r15 / fact_gate_v2 依赖）",
+        "fact_gate_v2.py L32-33"
+      ]
+    },
+    {
+      "rel_in_v2_results": "phase2/notes_final.json",
+      "role": "笔记池 80 条",
+      "sha256": "7c984ccac48ec8f9faf0065c10450077cebc9ac5837f0da402388d137faa466f",
+      "sha_source": "v3优化_交接/文件清单_sha256.txt 第 24398 行",
+      "opened": false,
+      "referenced_by": [
+        "stats_skeleton_v3_r15_perfold.py L88",
+        "fact_gate_v2.py L269",
+        "stats_skeleton_v2.py L585",
+        "train_stats_skeleton.py L340",
+        "stats_skeleton_v3_r14.py L818"
+      ]
+    },
+    {
+      "rel_in_v2_results": "notes_for_test.json",
+      "role": "训练集两折第二阶段笔记判定后挑出的笔记集合，不是测试集预测",
+      "sha256": "5f74d63de48e3ace13a3cd745055ab4ab5842ed7fe1c977c5d285e0085d0aee2",
+      "sha_source": "v3优化_交接/文件清单_sha256.txt 第 24390 行",
+      "opened": false,
+      "referenced_by": [
+        "stats_skeleton_v3_r15_perfold.py L90",
+        "fact_gate_v2.py L270",
+        "stats_skeleton_v2.py L586",
+        "train_stats_skeleton.py L341",
+        "stats_skeleton_v3_r14.py L820"
+      ],
+      "role_evidence": {
+        "code_file": "DDx_v2_实验/code/run_ddx_v2.py（sha256 cfa140595e05d12b98ea73ec613fb27a9c2e2092a0da9b1a097990286590b262；本轮打开核对）",
+        "lines": {
+          "L316": "空行（监督员给的区间 316–327 从这里开始）",
+          "L317": "注释 '# Accepted-only notes for test'",
+          "L318-319": "accepted_notes = [n for n in notes_final['notes'] if status in ('accepted','candidate')]：从第二阶段结果 notes_final 里取 status 为 accepted 或 candidate 的笔记",
+          "L320": "注释 '# prefer accepted'",
+          "L321": "acc = 其中 status == 'accepted' 的笔记",
+          "L322-325": "if len(acc) >= 5: test_notes = acc；else: test_notes = accepted_notes（accepted 不足 5 条时把 candidate 一起放进来）",
+          "L326-327": "(OUT / 'notes_for_test.json').write_text(json.dumps(test_notes, ...))：写出文件，内容是 {'notes': [...], 'n_notes': ...}，即笔记文本",
+          "L329-332": "L329 注释 '# Test E1 refresh'；L330 打印 'Fitting E1 on full train for test...'；L331 ev = EvidenceModel().fit(train_ids) 用全量训练集重拟合；L332 e1_preds = ev.predict_cases(test_ids) 跑测试集。写入（L326-327）在这些步骤之前"
+        },
+        "upstream": "notes_final 来自 phase2_flips（L306 调用，函数定义 L119），其输入 folds 来自 phase1_oof(train_ids, n_folds=2)（L295），即训练集两折。",
+        "caveat_如实说明": "phase2_flips 内部 L137-139 为给选出的病例算 CDA 基础分，用全量训练集拟合了一个 E1（L139 ev = EvidenceModel().fit(train_ids)）；这些病例仍是训练集病例（L126-133 从各折 held 中选），不是测试集病例。监督员的表述「用训练集两折第二阶段的笔记判定」与此不矛盾，但这一点如实记录。",
+        "content_check": "本轮没有打开 notes_for_test.json（它在禁区 DDx_v2_实验/results/ 下），所以「内容是笔记文本、不含测试集预测或指标」是依据上述写文件代码的结构推断，并由监督员直接核对该文件真实 sha 与交接清单一致来支持；我没有读取文件内容。",
+        "count_11": "「11 条」这个数只出自交接文档（交接文档_v3优化.md 第 52 行「采纳 11 条」及 §1 目录地图 L25 一带 notes_for_test.json=采纳 11 条笔记 的描述），本文件不把它当作已核实的条数。"
+      },
+      "leakage_assessment": "按写入代码，文件在用全量训练集重拟合、跑测试集之前写出，内容是笔记文本；监督员裁定不算泄漏。"
+    }
+  ],
+  "notes": "notes_for_test.json 保留在白名单（监督员裁定）。role 说明照 DDx_v2_实验/code/run_ddx_v2.py 原文写，见该条目的 role_evidence。",
+  "supersedes_note": "在 r3 / r3b 两份白名单（均保留不改）基础上只重写 notes_for_test.json 的 role 说明；文件清单、路径、sha 不变。监督员裁定：notes_for_test.json 保留在白名单。"
+}

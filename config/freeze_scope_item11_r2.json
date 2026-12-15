@@ -1,0 +1,144 @@
+{
+  "scope_name": "item11_freeze_scope_r2",
+  "status": "候选冻结清单（r2）：第 1 条真跑与第 5 条给/不给对照尚未完成，方案未最终冻结；58 条白名单在对照跑完前一律算未经折外对照验证、不算采纳",
+  "members": [
+    {
+      "role": "终评唯一入口r2(带全局锁)",
+      "path": "code/final_eval_test_once_v3_r2.py"
+    },
+    {
+      "role": "统一评测脚本r2(先校验后建目录+守卫)",
+      "path": "code/eval_three_metrics_v3_r2.py"
+    },
+    {
+      "role": "开发守卫r2",
+      "path": "code/test_guard_v3_r2.py"
+    },
+    {
+      "role": "终评禁用清单r2",
+      "path": "config/final_eval_banned_ops_item11_r2.json"
+    },
+    {
+      "role": "冻结清单生成器r2",
+      "path": "code/freeze_manifest_v3_r2.py"
+    },
+    {
+      "role": "守卫副本生成脚本",
+      "path": "code/build_guarded_copies_item11_r2.py"
+    },
+    {
+      "role": "评测底座",
+      "path": "code/eval_oof.py"
+    },
+    {
+      "role": "路径定义",
+      "path": "code/paths_v3.py"
+    },
+    {
+      "role": "真跑入口r3e(带守卫)",
+      "path": "code/run_cda_v3_notesgate_entry_r3e_guarded.py"
+    },
+    {
+      "role": "真跑入口r3e原件(被守卫版 import 的依赖之外，登记以便比对)",
+      "path": "code/run_cda_v3_notesgate_entry_r3e.py"
+    },
+    {
+      "role": "真跑入口r3d_v2(被入口 import)",
+      "path": "code/run_cda_v3_notesgate_entry_r3d_v2.py"
+    },
+    {
+      "role": "累计账本工具",
+      "path": "code/api_ledger_v3.py"
+    },
+    {
+      "role": "推理实现(notesgate+停止线)",
+      "path": "code/cda_infer_v3_notesgate_stop.py"
+    },
+    {
+      "role": "预算/停止线",
+      "path": "code/budget_v3.py"
+    },
+    {
+      "role": "笔记检索白名单",
+      "path": "code/notes_v3.py"
+    },
+    {
+      "role": "骨架生成r15(带守卫)",
+      "path": "code/stats_skeleton_v3_r15_perfold_guarded.py"
+    },
+    {
+      "role": "骨架依赖 r14",
+      "path": "code/stats_skeleton_v3_r14.py"
+    },
+    {
+      "role": "事实门禁v2(带守卫)",
+      "path": "code/fact_gate_v2_guarded.py"
+    },
+    {
+      "role": "笔记折外对照v2(带守卫)",
+      "path": "code/notes_contrast_oof_v2_guarded.py"
+    },
+    {
+      "role": "推理-条目级P2分级(r3b2)",
+      "path": "code/graded_p2_v3_3c.py"
+    },
+    {
+      "role": "推理-不比E1差保护(r3c全恢复)",
+      "path": "code/e1_floor_guard_v3_r3c_allrestore.py"
+    },
+    {
+      "role": "推理-保护核心",
+      "path": "code/e1_guard_r3_allrestore_core.py"
+    },
+    {
+      "role": "医学规则(冻结 r3f)",
+      "path": "config/medical_rules_med_r3f.json"
+    },
+    {
+      "role": "医学规则冻结记录(r3b2)",
+      "path": "config/freeze_med_r3b2_20261216.json"
+    },
+    {
+      "role": "知识表(第9条 r3)",
+      "path": "config/pathogen_knowledge_item9_r3.json"
+    },
+    {
+      "role": "新生儿危险因素词表(冻结)",
+      "path": "config/neonatal_risk_keywords_item9_r1.json"
+    },
+    {
+      "role": "NATURAL_HABITAT判据(冻结)",
+      "path": "config/natural_habitat_criterion_item9_r1.json"
+    },
+    {
+      "role": "术语表",
+      "path": "config/terminology_v2.json"
+    },
+    {
+      "role": "定义表",
+      "path": "config/definitions_v3_r3.json"
+    },
+    {
+      "role": "笔记池事实门禁结果(80条)",
+      "path": "results/fact_gate_v2_final3/gate_v2_pool80.json"
+    },
+    {
+      "role": "统计骨架 fills fold0(r15)",
+      "path": "results/skeleton_v3_r15_perfold/fold0"
+    },
+    {
+      "role": "统计骨架 fills fold1(r15)",
+      "path": "results/skeleton_v3_r15_perfold/fold1"
+    }
+  ],
+  "pending_not_frozen": [
+    {
+      "item": "第1条 真跑（解析失败修复）",
+      "why": "须孙米子本人批准预算后才真跑；本轮不真跑"
+    },
+    {
+      "item": "第5条 给/不给笔记折外对照",
+      "why": "同上；真跑顺序、280 次测试集预留与 4 条附加条件见交付文"
+    }
+  ]
+}

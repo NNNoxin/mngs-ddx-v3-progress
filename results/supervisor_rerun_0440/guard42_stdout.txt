@@ -1,0 +1,43 @@
+{"n_scenarios": 42, "n_pass": 42, "all_pass": true}
+PASS T1_give_missing_start exit= 3 [GUARD_REFUSED] G1_MISSING_START: 真跑模式必须显式给出 --budget-used-start（当前累计 API 用量），不得缺省 
+PASS T2_give_budget_none exit= 3 [GUARD_REFUSED] G4_BUDGET_MISSING: budget 为 None，停止线未启用；真跑禁止在无停止线时运行 
+PASS T3_give_illegal_abc exit= 3 [GUARD_REFUSED] G2_ILLEGAL_START: --budget-used-start='abc' 不是合法非负整数（只接受十进制数字串，如 2515） 
+PASS T3_give_illegal_neg5 exit= 3 [GUARD_REFUSED] G2_ILLEGAL_START: --budget-used-start='-5' 不是合法非负整数（只接受十进制数字串，如 2515） 
+PASS T3_give_illegal_float exit= 3 [GUARD_REFUSED] G2_ILLEGAL_START: --budget-used-start='2515.5' 不是合法非负整数（只接受十进制数字串，如 2515） 
+PASS T3_give_illegal_empty exit= 3 [GUARD_REFUSED] G2_ILLEGAL_START: --budget-used-start='' 不是合法非负整数（只接受十进制数字串，如 2515） 
+PASS T3_give_illegal_hex exit= 3 [GUARD_REFUSED] G2_ILLEGAL_START: --budget-used-start='0x9d3' 不是合法非负整数（只接受十进制数字串，如 2515） 
+PASS T3_give_illegal_over_cap exit= 3 [GUARD_REFUSED] G3_START_OUT_OF_RANGE: --budget-used-start=3601 超过预算上限 3600 
+PASS T3_give_illegal_at_stopline exit= 3 [GUARD_REFUSED] G3_START_OUT_OF_RANGE: --budget-used-start=3320 已达停止线 3320，没有可用余量 
+PASS T3_give_illegal_huge exit= 3 [GUARD_REFUSED] G2_ILLEGAL_START: --budget-used-start='99999999' 不是合法非负整数（只接受十进制数字串，如 2515） 
+PASS T4_give_legal_2515 exit= 0  {'fake_client_calls': 300, 'n_chat_calls_in_ledger_this_run': 300, 'final_cum_used_from_ledger': 2815, 'budget_used_final_in_process': 2815, 'ledger_equals_budget_counter': True, 'ended_by': 'completed', 'mode': 'real'}
+PASS T5_give_below_ledger exit= 3 [GUARD_REFUSED] G5_START_BELOW_LEDGER: --budget-used-start=2515 小于账本 /workspace/mngs-takeover/new-chat/outputs 
+PASS T5_give_ledger_tool_next_start exit= None  
+PASS T5_give_from_ledger_next_start exit= 0  {'fake_client_calls': 300, 'n_chat_calls_in_ledger_this_run': 300, 'final_cum_used_from_ledger': 3115, 'budget_used_final_in_process': 3115, 'ledger_equals_budget_counter': True, 'ended_by': 'completed', 'mode': 'real'}
+PASS T6_give_hook_misuse exit= 3 [GUARD_REFUSED] G0_TEST_HOOK: budget=None 注入只允许在 --test-fake-in-real-mode 下使用 
+PASS T7_give_dry_missing_start_r3e exit= 2 run_cda_v3_notesgate_entry_r3e_guarded.py: error: the following arguments are required: --budget-used-start 
+PASS T7_give_dry_missing_start_r3d_v2_reference exit= 2 run_cda_v3_notesgate_entry_r3d_v2.py: error: the following arguments are required: --budget-used-start 
+PASS T7_give_dry_2515 exit= 0  {'fake_client_calls': 300, 'n_chat_calls_in_ledger_this_run': 300, 'final_cum_used_from_ledger': 2815, 'budget_used_final_in_process': 2815, 'ledger_equals_budget_counter': True, 'ended_by': 'completed', 'mode': 'dry'}
+PASS T8_give_realpath_missing exit= 3 [GUARD_REFUSED] G1_MISSING_START: 真跑模式必须显式给出 --budget-used-start（当前累计 API 用量），不得缺省 
+PASS T8_give_realpath_illegal_abc exit= 3 [GUARD_REFUSED] G2_ILLEGAL_START: --budget-used-start='abc' 不是合法非负整数（只接受十进制数字串，如 2515） 
+PASS T8_give_realpath_illegal_neg exit= 3 [GUARD_REFUSED] G2_ILLEGAL_START: --budget-used-start='-1' 不是合法非负整数（只接受十进制数字串，如 2515） 
+PASS T1_nogive_missing_start exit= 3 [GUARD_REFUSED] G1_MISSING_START: 真跑模式必须显式给出 --budget-used-start（当前累计 API 用量），不得缺省 
+PASS T2_nogive_budget_none exit= 3 [GUARD_REFUSED] G4_BUDGET_MISSING: budget 为 None，停止线未启用；真跑禁止在无停止线时运行 
+PASS T3_nogive_illegal_abc exit= 3 [GUARD_REFUSED] G2_ILLEGAL_START: --budget-used-start='abc' 不是合法非负整数（只接受十进制数字串，如 2515） 
+PASS T3_nogive_illegal_neg5 exit= 3 [GUARD_REFUSED] G2_ILLEGAL_START: --budget-used-start='-5' 不是合法非负整数（只接受十进制数字串，如 2515） 
+PASS T3_nogive_illegal_float exit= 3 [GUARD_REFUSED] G2_ILLEGAL_START: --budget-used-start='2515.5' 不是合法非负整数（只接受十进制数字串，如 2515） 
+PASS T3_nogive_illegal_empty exit= 3 [GUARD_REFUSED] G2_ILLEGAL_START: --budget-used-start='' 不是合法非负整数（只接受十进制数字串，如 2515） 
+PASS T3_nogive_illegal_hex exit= 3 [GUARD_REFUSED] G2_ILLEGAL_START: --budget-used-start='0x9d3' 不是合法非负整数（只接受十进制数字串，如 2515） 
+PASS T3_nogive_illegal_over_cap exit= 3 [GUARD_REFUSED] G3_START_OUT_OF_RANGE: --budget-used-start=3601 超过预算上限 3600 
+PASS T3_nogive_illegal_at_stopline exit= 3 [GUARD_REFUSED] G3_START_OUT_OF_RANGE: --budget-used-start=3320 已达停止线 3320，没有可用余量 
+PASS T3_nogive_illegal_huge exit= 3 [GUARD_REFUSED] G2_ILLEGAL_START: --budget-used-start='99999999' 不是合法非负整数（只接受十进制数字串，如 2515） 
+PASS T4_nogive_legal_2515 exit= 0  {'fake_client_calls': 20, 'n_chat_calls_in_ledger_this_run': 20, 'final_cum_used_from_ledger': 2535, 'budget_used_final_in_process': 2535, 'ledger_equals_budget_counter': True, 'ended_by': 'completed', 'mode': 'real'}
+PASS T5_nogive_below_ledger exit= 3 [GUARD_REFUSED] G5_START_BELOW_LEDGER: --budget-used-start=2515 小于账本 /workspace/mngs-takeover/new-chat/outputs 
+PASS T5_nogive_ledger_tool_next_start exit= None  
+PASS T5_nogive_from_ledger_next_start exit= 0  {'fake_client_calls': 20, 'n_chat_calls_in_ledger_this_run': 20, 'final_cum_used_from_ledger': 2555, 'budget_used_final_in_process': 2555, 'ledger_equals_budget_counter': True, 'ended_by': 'completed', 'mode': 'real'}
+PASS T6_nogive_hook_misuse exit= 3 [GUARD_REFUSED] G0_TEST_HOOK: budget=None 注入只允许在 --test-fake-in-real-mode 下使用 
+PASS T7_nogive_dry_missing_start_r3e exit= 2 run_cda_v3_notesgate_entry_r3e_guarded.py: error: the following arguments are required: --budget-used-start 
+PASS T7_nogive_dry_missing_start_r3d_v2_reference exit= 2 run_cda_v3_notesgate_entry_r3d_v2.py: error: the following arguments are required: --budget-used-start 
+PASS T7_nogive_dry_2515 exit= 0  {'fake_client_calls': 20, 'n_chat_calls_in_ledger_this_run': 20, 'final_cum_used_from_ledger': 2535, 'budget_used_final_in_process': 2535, 'ledger_equals_budget_counter': True, 'ended_by': 'completed', 'mode': 'dry'}
+PASS T8_nogive_realpath_missing exit= 3 [GUARD_REFUSED] G1_MISSING_START: 真跑模式必须显式给出 --budget-used-start（当前累计 API 用量），不得缺省 
+PASS T8_nogive_realpath_illegal_abc exit= 3 [GUARD_REFUSED] G2_ILLEGAL_START: --budget-used-start='abc' 不是合法非负整数（只接受十进制数字串，如 2515） 
+PASS T8_nogive_realpath_illegal_neg exit= 3 [GUARD_REFUSED] G2_ILLEGAL_START: --budget-used-start='-1' 不是合法非负整数（只接受十进制数字串，如 2515） 

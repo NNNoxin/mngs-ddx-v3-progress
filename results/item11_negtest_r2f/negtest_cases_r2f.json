@@ -1,0 +1,348 @@
+{
+  "summary": {
+    "n_cases": 24,
+    "n_as_expected": 24,
+    "all_as_expected": true,
+    "guard_probe_ok": true,
+    "n_guard_probes": 40,
+    "synthetic_only": true,
+    "llm_calls": 0
+  },
+  "cases": [
+    {
+      "case": "case_C1",
+      "规则": "C1",
+      "说明": "不给 --confirm-final-eval",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": false,
+      "锁状态": null,
+      "DONE行状态": [],
+      "stderr原文": "[终评拒绝 C1] 必须显式 --confirm-final-eval",
+      "备注": "拿锁前拒绝，必须没有留下锁"
+    },
+    {
+      "case": "case_B1",
+      "规则": "B1",
+      "说明": "--threshold 5",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": false,
+      "锁状态": null,
+      "DONE行状态": [],
+      "stderr原文": "[终评拒绝 B1] 终评阶段禁止改阈值（--threshold）",
+      "备注": "拿锁前拒绝，必须没有留下锁"
+    },
+    {
+      "case": "case_B2",
+      "规则": "B2",
+      "说明": "--rules 假规则",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": false,
+      "锁状态": null,
+      "DONE行状态": [],
+      "stderr原文": "[终评拒绝 B2] 终评阶段禁止改规则（--rules），规则只能来自冻结清单",
+      "备注": "拿锁前拒绝，必须没有留下锁"
+    },
+    {
+      "case": "case_B3",
+      "规则": "B3",
+      "说明": "--notes 假笔记",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": false,
+      "锁状态": null,
+      "DONE行状态": [],
+      "stderr原文": "[终评拒绝 B3] 终评阶段禁止改笔记（--notes），笔记只能来自冻结清单",
+      "备注": "拿锁前拒绝，必须没有留下锁"
+    },
+    {
+      "case": "case_B5",
+      "规则": "B5",
+      "说明": "--labels 另一标签源",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": false,
+      "锁状态": null,
+      "DONE行状态": [],
+      "stderr原文": "[终评拒绝 B5] 标签只能来自冻结清单声明的金标文件（一声 P1/P2），禁止其它标签来源",
+      "备注": "拿锁前拒绝，必须没有留下锁"
+    },
+    {
+      "case": "case_B7a",
+      "规则": "B7",
+      "说明": "--only-mode strict",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": false,
+      "锁状态": null,
+      "DONE行状态": [],
+      "stderr原文": "[终评拒绝 B7] strict 与 alias 必须同时输出，禁止只报一种口径",
+      "备注": "拿锁前拒绝，必须没有留下锁"
+    },
+    {
+      "case": "case_B7b",
+      "规则": "B7",
+      "说明": "一次给两个 system_entry",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": false,
+      "锁状态": null,
+      "DONE行状态": [],
+      "stderr原文": "[终评拒绝 B7] 只能给一个 system_entry，写成 名称=路径",
+      "备注": "拿锁前拒绝，必须没有留下锁"
+    },
+    {
+      "case": "case_B8",
+      "规则": "B8",
+      "说明": "--outdir 自选目录（不等于固定终评目录）",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": false,
+      "锁状态": null,
+      "DONE行状态": [],
+      "stderr原文": "[终评拒绝 B8] 终评输出目录固定为 /workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r2f/case_B8/results/final_eval_test_output，不允许自选：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r2f/case_B8/results/elsewhere",
+      "备注": "拿锁前拒绝，必须没有留下锁"
+    },
+    {
+      "case": "case_B9a",
+      "规则": "B9",
+      "说明": "--unlock 1",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": false,
+      "锁状态": null,
+      "DONE行状态": [],
+      "stderr原文": "[终评拒绝 B9] 锁路径固定且不可选/不可解锁（--unlock/--lock-path）",
+      "备注": "拿锁前拒绝，必须没有留下锁"
+    },
+    {
+      "case": "case_B9b",
+      "规则": "B9",
+      "说明": "--lock-path 另一个锁路径",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": false,
+      "锁状态": null,
+      "DONE行状态": [],
+      "stderr原文": "[终评拒绝 B9] 锁路径固定且不可选/不可解锁（--unlock/--lock-path）",
+      "备注": "拿锁前拒绝，必须没有留下锁"
+    },
+    {
+      "case": "case_C6a",
+      "规则": "C6",
+      "说明": "预测里混入训练集病例（例数 10，含 FAKE_TRAIN_000）",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": false,
+      "锁状态": null,
+      "DONE行状态": [],
+      "stderr原文": "[终评拒绝 C6] 预测里混入了训练集病例，终评只评测试集",
+      "备注": "拿锁前拒绝，必须没有留下锁"
+    },
+    {
+      "case": "case_C6c",
+      "规则": "C6",
+      "说明": "预测例数 5，清单声明测试集 10 例",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": false,
+      "锁状态": null,
+      "DONE行状态": [],
+      "stderr原文": "[终评拒绝 C6] 预测例数 5 与清单声明测试集例数 10 不一致",
+      "备注": "拿锁前拒绝，必须没有留下锁"
+    },
+    {
+      "case": "case_C9",
+      "规则": "C9",
+      "说明": "清单状态含「候选」",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": false,
+      "锁状态": null,
+      "DONE行状态": [],
+      "stderr原文": "[终评拒绝 C9] 冻结清单状态仍为「候选冻结」，不得用于终评；第 1 条真跑与第 5 条对照完成后须出状态为正式冻结的清单",
+      "备注": "拿锁前拒绝，必须没有留下锁"
+    },
+    {
+      "case": "case_B6",
+      "规则": "B6",
+      "说明": "冻结清单内配置被改动（sha 不一致）",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": false,
+      "锁状态": null,
+      "DONE行状态": [],
+      "stderr原文": "[终评拒绝 B6] 冻结清单校验不通过：缺失 []；sha 不一致 ['config/fake_rules.json']",
+      "备注": "拿锁前拒绝，必须没有留下锁"
+    },
+    {
+      "case": "case_OK",
+      "规则": "C0-C8",
+      "说明": "合成数据上的合法单次终评：先拿锁（开始），跑完追加完成行，锁不覆盖",
+      "期望": "通过",
+      "exit": 0,
+      "判定": "符合期望",
+      "锁文件存在": true,
+      "锁状态": "started",
+      "DONE行状态": [
+        "completed"
+      ],
+      "stderr原文": "",
+      "备注": "锁里只有「开始」；DONE 里一行「完成」；DONE 记录的 lock_sha256 = 当前锁 sha（锁未被覆盖）"
+    },
+    {
+      "case": "case_B4e_rerun_same",
+      "规则": "B4/C0",
+      "说明": "同一清单、同一命令再评",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": true,
+      "锁状态": "started",
+      "DONE行状态": [
+        "completed"
+      ],
+      "stderr原文": "[终评拒绝 C0] 已存在终评全局锁或终评产物（与 --outdir 无关），测试集只许评一次，拒绝再跑：['FINAL_EVAL_LOCK.json', 'FINAL_EVAL_LOCK_DONE.jsonl', 'results/final_eval_test_output', 'results/final_eval_test_output/final_eval_metrics.json']",
+      "备注": "锁 sha 不变"
+    },
+    {
+      "case": "case_B4a_new_outdir",
+      "规则": "B4/C0",
+      "说明": "【监督员硬伤 1】同一份清单、换新 --outdir 再评",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": true,
+      "锁状态": "started",
+      "DONE行状态": [
+        "completed"
+      ],
+      "stderr原文": "[终评拒绝 C0] 已存在终评全局锁或终评产物（与 --outdir 无关），测试集只许评一次，拒绝再跑：['FINAL_EVAL_LOCK.json', 'FINAL_EVAL_LOCK_DONE.jsonl', 'results/final_eval_test_output', 'results/final_eval_test_output/final_eval_metrics.json']",
+      "备注": "被全局锁拒绝（C0），新 outdir 未创建"
+    },
+    {
+      "case": "case_B4a2_new_outdir_new_manifest_copy",
+      "规则": "B4/C0",
+      "说明": "同内容清单副本 + 换新 outdir 再评",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": true,
+      "锁状态": "started",
+      "DONE行状态": [
+        "completed"
+      ],
+      "stderr原文": "[终评拒绝 C0] 已存在终评全局锁或终评产物（与 --outdir 无关），测试集只许评一次，拒绝再跑：['FINAL_EVAL_LOCK.json', 'FINAL_EVAL_LOCK_DONE.jsonl', 'results/final_eval_test_output', 'results/final_eval_test_output/final_eval_metrics.json']",
+      "备注": "被全局锁拒绝"
+    },
+    {
+      "case": "case_B4b_lock_deleted_artifacts_left",
+      "规则": "B4/C0",
+      "说明": "沙盒内手工删锁与 DONE，只留 results/final_eval_test_output，再评",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": false,
+      "锁状态": null,
+      "DONE行状态": [],
+      "stderr原文": "[终评拒绝 C0] 已存在终评全局锁或终评产物（与 --outdir 无关），测试集只许评一次，拒绝再跑：['results/final_eval_test_output', 'results/final_eval_test_output/final_eval_metrics.json']",
+      "备注": "由 results/ 扫描拒绝（H2），未重新拿锁"
+    },
+    {
+      "case": "case_B4c_race",
+      "规则": "B4/B10",
+      "说明": "4 个进程同时对同一清单发起终评（O_EXCL 原子锁）",
+      "期望": "恰好 1 个成功、3 个被拒",
+      "exit": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "判定": "符合期望",
+      "锁文件存在": true,
+      "锁状态": "started",
+      "DONE行状态": [
+        "completed"
+      ],
+      "stderr原文": "[终评拒绝 C0] 已存在终评全局锁或终评产物（与 --outdir 无关），测试集只许评一次，拒绝再跑：['FINAL_EVAL_LOCK.json'] | [终评拒绝 C0] 全局锁 /workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r2f/race/FINAL_EVAL_LOCK.json 已存在（并发或此前已评过），拒绝 | [终评拒绝 C0] 全局锁 /workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r2f/race/FINAL_EVAL_LOCK.json 已存在（并发或此前已评过），拒绝",
+      "备注": "成功退出码个数=1"
+    },
+    {
+      "case": "case_B4d_abort",
+      "规则": "B4/B10",
+      "说明": "金标文件格式损坏（sha 与清单一致）→ 拿锁后读金标时抛 KeyError",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": true,
+      "锁状态": "started",
+      "DONE行状态": [
+        "aborted"
+      ],
+      "stderr原文": "^^\n  File \"/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/final_eval_test_once_v3_r2.py\", line 220, in main\n    gold = load_gold_from(gpath, set(test_ids))\n  File \"/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/final_eval_test_once_v3_r2.py\", line 74, in load_gold_from\n    if sid in allow and r[\"tag\"] in (\"P1\", \"P2\"):\n                        ~^^^^^^^\nKeyError: 'tag'",
+      "备注": "中途抛错：锁已存在（开始），DONE 记「中止」"
+    },
+    {
+      "case": "case_B4d_rerun_after_abort",
+      "规则": "B4/C0",
+      "说明": "【监督员加验】中途抛错后原样重跑",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": true,
+      "锁状态": "started",
+      "DONE行状态": [
+        "aborted"
+      ],
+      "stderr原文": "[终评拒绝 C0] 已存在终评全局锁或终评产物（与 --outdir 无关），测试集只许评一次，拒绝再跑：['FINAL_EVAL_LOCK.json', 'FINAL_EVAL_LOCK_DONE.jsonl']",
+      "备注": "被拒，锁未变"
+    },
+    {
+      "case": "case_B4d_rerun_after_abort_fixed",
+      "规则": "B4/C0",
+      "说明": "中途抛错后改好金标文件、换修正清单再跑",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": true,
+      "锁状态": "started",
+      "DONE行状态": [
+        "aborted"
+      ],
+      "stderr原文": "[终评拒绝 C0] 已存在终评全局锁或终评产物（与 --outdir 无关），测试集只许评一次，拒绝再跑：['FINAL_EVAL_LOCK.json', 'FINAL_EVAL_LOCK_DONE.jsonl']",
+      "备注": "仍被拒：烧掉的终评不可恢复"
+    },
+    {
+      "case": "case_B10_lock_before_read",
+      "规则": "B10",
+      "说明": "清单里测试集 sha 被写错：只有「打开测试集划分」才会发现，此时锁应已存在",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "锁文件存在": true,
+      "锁状态": "started",
+      "DONE行状态": [
+        "aborted"
+      ],
+      "stderr原文": "[终评拒绝 C6] 测试集划分文件 sha 与清单不一致：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/negtest_sandbox_r2f/lock_before_read/data/fake_split_test.tsv",
+      "备注": "证明锁在打开测试集划分之前已创建"
+    }
+  ]
+}

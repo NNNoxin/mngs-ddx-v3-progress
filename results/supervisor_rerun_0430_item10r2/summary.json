@@ -1,0 +1,41 @@
+{
+  "split": "train_oof_only",
+  "n_train_cases": 1000,
+  "folds": {
+    "fold0": 501,
+    "fold1": 499
+  },
+  "modes": [
+    "strict",
+    "alias"
+  ],
+  "systems": {
+    "E1": {
+      "path": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results/e1_floor_guard_r3c_allrestore/E1/med_r3f/preds_main_allrestore.json",
+      "sha256": "211a5e391603693969a911051f9dee0da7552eac559ee7f7f9fdb3f99e009555"
+    },
+    "r2c": {
+      "path": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results/graded_p2_r2c/preds_oof.json",
+      "sha256": "4481b2adba37662e0828025079feec61e22f5e45a29b3d2ab9fe2adce81936e4"
+    },
+    "r3b2": {
+      "path": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results/graded_p2_r3/run/preds_oof.json",
+      "sha256": "59bab1f0ec2ebe4ff994ce04b6e04f830d2d87412034ebd38bcfb4450ce322aa"
+    },
+    "r2c_allrestore_r3c": {
+      "path": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results/e1_floor_guard_r3c_allrestore/r2c/med_r3f/preds_main_allrestore.json",
+      "sha256": "5645aa30ef23fde8e9c320a0ecac76f9131090556c106cd76c2bae22cf9f8b52"
+    },
+    "r3b2_allrestore_r3c": {
+      "path": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results/e1_floor_guard_r3c_allrestore/r3b2_prefreeze/med_r3f/preds_main_allrestore.json",
+      "sha256": "211a5e391603693969a911051f9dee0da7552eac559ee7f7f9fdb3f99e009555"
+    }
+  },
+  "forbidden_substrings_enforced": [
+    "DDx_v2_实验/results",
+    "DDx_v2_实验/raw_llm",
+    "split_test.tsv"
+  ],
+  "llm_calls": 0,
+  "note": "未读取、未评测 split_test.tsv；未读取 DDx_v2_实验/results/ 与 raw_llm/"
+}
