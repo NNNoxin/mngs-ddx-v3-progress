@@ -615,6 +615,27 @@
    "api_calls": 0,
    "reflection": "反向测试不应打开真实测试集文件。",
    "next": "后续反向测试一律用伪造测试集 ID。"
+  },
+  {
+   "time": "2026-12-16 03:35",
+   "version": "v3-优化 第2条 r3",
+   "kind": "交付",
+   "title": "第2条 r3：A 层默认全部恢复，r2 放行规则降为附录对照",
+   "summary": "按监督员打回意见，E1 报出的 P2 被删时一律恢复；只有医学审核给出带出处的明确背景规则后才开放删除。新文件 code/e1_guard_r3_allrestore_core.py、code/e1_floor_guard_v3_r3_allrestore.py。接 med_r3f 冻结版并校验 sha；主口径关闭补报；反向测试只用合成假 ID。",
+   "code": [
+    "code/e1_guard_r3_allrestore_core.py",
+    "code/e1_floor_guard_v3_r3_allrestore.py"
+   ],
+   "outputs": [
+    "results/e1_floor_guard_r3_allrestore/",
+    "results/e1_floor_guard_r3_allrestore_repro/",
+    "results/e1_floor_guard_r3_allrestore_synthetic_negtest/",
+    "交付_优化2_不比E1差保护_r3_全恢复.md"
+   ],
+   "results": "A 层全恢复后：r2c 与 r3b2 均为 612/1000、exact 436、P2 F1 0.4811，逐折 309/303，等于 E1，是保护效果不是提升。大模型回放 90/160、exact 71、P2 F1 0.6023（非严格折外，仅作参考）。附录 r2 规则：r2c 601（301/300 标红），r3b2 612。交医学审核清单 48 行（两口径各 24 行）。复跑逐字节一致。",
+   "api_calls": 0,
+   "reflection": "数据中无标本类型字段，清单中如实标注。",
+   "next": "交监督员核查；等医学审核给出带出处的明确背景规则。"
   }
  ]
 }
