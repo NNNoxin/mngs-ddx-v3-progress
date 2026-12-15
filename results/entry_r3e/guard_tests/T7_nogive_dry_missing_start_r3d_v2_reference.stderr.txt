@@ -1,0 +1,7 @@
+usage: run_cda_v3_notesgate_entry_r3d_v2.py [-h] --outdir OUTDIR
+                                            --arm {give,nogive}
+                                            --budget-used-start BUDGET_USED_START
+                                            [--threads THREADS]
+                                            [--nogive-n NOGIVE_N] [--dry-run]
+                                            [--fake-mode {ok,bad}]
+run_cda_v3_notesgate_entry_r3d_v2.py: error: the following arguments are required: --budget-used-start

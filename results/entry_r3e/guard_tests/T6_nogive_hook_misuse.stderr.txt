@@ -1,0 +1,1 @@
+[GUARD_REFUSED] G0_TEST_HOOK: budget=None 注入只允许在 --test-fake-in-real-mode 下使用

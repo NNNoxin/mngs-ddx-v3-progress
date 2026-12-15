@@ -1,0 +1,10 @@
+usage: run_cda_v3_notesgate_entry_r3e.py [-h] --outdir OUTDIR
+                                         --arm {give,nogive}
+                                         [--budget-used-start BUDGET_USED_START]
+                                         [--threads THREADS]
+                                         [--nogive-n NOGIVE_N] [--folds FOLDS]
+                                         [--ledger LEDGER] [--dry-run]
+                                         [--fake-mode {ok,bad}]
+                                         [--test-fake-in-real-mode]
+                                         [--test-inject-budget-none]
+run_cda_v3_notesgate_entry_r3e.py: error: the following arguments are required: --budget-used-start

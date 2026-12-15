@@ -1,0 +1,42 @@
+{
+ "arm": "give",
+ "impl": "cda_infer_v3_notesgate_stop.py",
+ "entry": "run_cda_v3_notesgate_entry_r3e.py",
+ "mode": "dry",
+ "budget_used_start": 3300,
+ "stop_line": 3320,
+ "folds": {
+  "0": {
+   "n_held": 501,
+   "dev_n": 499,
+   "routed": 384,
+   "n_in_arm": 501,
+   "todo": 384,
+   "need_call": 300,
+   "status": {
+    "skipped_by_design": 201,
+    "parse_fail": 9,
+    "not_run_budget": 291
+   },
+   "notes_render_from": "skeleton_v3_r15_perfold/fold1",
+   "t_p1": 0.09999999999999999,
+   "t_any": 0.3
+  }
+ },
+ "stopped": true,
+ "api_client": "FakeClient",
+ "ledger_path": "results/entry_r3e/ledger_evidence/api_ledger_evidence_fake.jsonl",
+ "run_id": "r3e_20261216_040425_give_give_bad_stop_at_3320",
+ "ledger_summary": {
+  "n_chat_calls_in_ledger_this_run": 20,
+  "final_cum_used_from_ledger": 3320,
+  "budget_used_final_in_process": 3320,
+  "ledger_equals_budget_counter": true,
+  "ended_by": "stop_line"
+ },
+ "budget_used_end_local_counter": 3320,
+ "per_case_rows": 384,
+ "need_call_total": 300,
+ "dry_run": true,
+ "fake_client_calls": 20
+}

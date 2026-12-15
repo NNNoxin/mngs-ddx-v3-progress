@@ -1,0 +1,1 @@
+[GUARD_REFUSED] G5_START_BELOW_LEDGER: --budget-used-start=2515 小于账本 /workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results/entry_r3e/guard_tests/ledger_T4_give.jsonl 已记录的累计用量 2815（少报）

@@ -1,0 +1,93 @@
+{
+  "scope_name": "item11_freeze_scope_r1",
+  "status": "候选冻结清单（r1）：第 1 条真跑与第 5 条给/不给对照尚未完成，方案未最终冻结；本清单先把已定稿部分逐个记 sha，待两条完成后出 r2 正式冻结版",
+  "note_gold": "金标准 = 一声 P1/P2（mac_inputs2/mngs1200/sample_results_de_20250720.tsv），终评只读这一个标签来源",
+  "members": [
+    {
+      "role": "评测脚本(第10条统一口径)",
+      "path": "code/eval_three_metrics_v3.py"
+    },
+    {
+      "role": "评测底座",
+      "path": "code/eval_oof.py"
+    },
+    {
+      "role": "路径定义",
+      "path": "code/paths_v3.py"
+    },
+    {
+      "role": "推理-条目级P2分级(r3b2)",
+      "path": "code/graded_p2_v3_3c.py"
+    },
+    {
+      "role": "推理-不比E1差保护(r3c全恢复)",
+      "path": "code/e1_floor_guard_v3_r3c_allrestore.py"
+    },
+    {
+      "role": "推理-保护核心逻辑",
+      "path": "code/e1_guard_r3_allrestore_core.py"
+    },
+    {
+      "role": "推理-笔记门禁唯一入口(真跑)",
+      "path": "code/cda_infer_v3_notesgate.py"
+    },
+    {
+      "role": "真跑入口(带停止线)",
+      "path": "code/run_cda_v3_notesgate_entry_r3d_v2.py"
+    },
+    {
+      "role": "预算/停止线",
+      "path": "code/budget_v3.py"
+    },
+    {
+      "role": "医学规则(冻结 r3f)",
+      "path": "config/medical_rules_med_r3f.json"
+    },
+    {
+      "role": "医学规则冻结记录(r3b2)",
+      "path": "config/freeze_med_r3b2_20261216.json"
+    },
+    {
+      "role": "知识表(第9条 r3)",
+      "path": "config/pathogen_knowledge_item9_r3.json"
+    },
+    {
+      "role": "新生儿危险因素词表(第9条 冻结)",
+      "path": "config/neonatal_risk_keywords_item9_r1.json"
+    },
+    {
+      "role": "NATURAL_HABITAT 判据(第9条 冻结)",
+      "path": "config/natural_habitat_criterion_item9_r1.json"
+    },
+    {
+      "role": "术语表(事实门禁)",
+      "path": "config/terminology_v2.json"
+    },
+    {
+      "role": "定义表(事实门禁)",
+      "path": "config/definitions_v3_r3.json"
+    },
+    {
+      "role": "笔记池事实门禁结果(80条)",
+      "path": "results/fact_gate_v2_final3/gate_v2_pool80.json"
+    },
+    {
+      "role": "统计骨架 fills fold0(r15)",
+      "path": "results/skeleton_v3_r15_perfold/fold0"
+    },
+    {
+      "role": "统计骨架 fills fold1(r15)",
+      "path": "results/skeleton_v3_r15_perfold/fold1"
+    }
+  ],
+  "pending_not_frozen": [
+    {
+      "item": "第1条 真跑（解析失败修复）",
+      "why": "待孙米子本人批准预算后真跑，产物未生成"
+    },
+    {
+      "item": "第5条 给/不给笔记折外对照",
+      "why": "同上；58 条白名单在对照跑完前一律算未经折外对照验证，不算采纳"
+    }
+  ]
+}

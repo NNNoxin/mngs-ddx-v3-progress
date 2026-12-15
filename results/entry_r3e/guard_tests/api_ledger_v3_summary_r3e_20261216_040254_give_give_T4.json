@@ -1,0 +1,20 @@
+{
+  "run_id": "r3e_20261216_040254_give_give_T4",
+  "arm": "give",
+  "mode": "real",
+  "written_at": "2026-12-16 04:02:58+0800",
+  "ledger_path": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results/entry_r3e/guard_tests/ledger_T4_give.jsonl",
+  "ledger_sha256_at_write": "5477eef84e09013eeac3508ddef3cfc7d07b60e1e4253fd86b7f444a1eb92175",
+  "budget_used_start": 2515,
+  "stop_line": 3320,
+  "n_chat_calls_in_ledger_this_run": 300,
+  "final_cum_used_from_ledger": 2815,
+  "budget_used_final_in_process": 2815,
+  "ledger_equals_budget_counter": true,
+  "run_seq_contiguous_1_to_n": true,
+  "stopped_at_stop_line": false,
+  "stop_events": 0,
+  "ended_by": "completed",
+  "next_budget_used_start": 2815,
+  "note": "next_budget_used_start = 本次运行结束时的累计用量；多次运行请取账本全部行 cum_used 的最大值（--print-next-start）。"
+}

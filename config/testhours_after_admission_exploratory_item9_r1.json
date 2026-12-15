@@ -1,0 +1,18 @@
+{
+  "version": "testhours_after_admission_exploratory_item9_r1_20261216",
+  "written_before_running_this_analysis": true,
+  "written_after_seeing_r1_results": true,
+  "not_predesigned_statement": "因为已经看过 r1 结果，不得写成预先设计的检验",
+  "status_label": "探索性",
+  "medical_review": {"file": "/workspace/mngs-takeover/医学审核/医学审核_优化9_新生儿词表_NATURAL_HABITAT_20261216.md", "sha256": "2865dda4be9ff965c53623fea1529d6dfc24323f7785f711b9e3964fa57865aa", "item": "M1 替代口径 1b"},
+  "variable": "cases.parquet 的 TestHours：mac_inputs2/README 第 9 行「宏基因检测和入院时间的时间差（以小时为单位）」",
+  "meaning": "入院后 >72 h 才检测，即住院期间才送检（接近院内发病）；不是日龄，不是晚发型，不能叫 LOS",
+  "primary_cutoff_hours": 72,
+  "cutoff_choice": "72 与 48 二选一，选 72；48 不运行、不作为敏感性分析",
+  "positive_rule": "TestHours > 72 记为阳性；TestHours 缺失记为未知，不计入分子",
+  "target_items": "漏斗三组中属于 r3f colonizer_or_reagent_cn 的 skin_CoNS、skin_other、skin_fungi、oral_commensal 的条目（皮肤菌和口腔菌），与新生儿词表抽取同一对象",
+  "descriptive_reference": "沿用词表判据的数值门槛仅作描述参照：漏选组与已报对组都比背景组高至少 10 个百分点，且双侧 Fisher p < 0.05；不论结果如何都只标「探索性」，不作预先设计的检验，不作临床解读",
+  "usage": "只作标注和描述，不删除、不补报、不改 P1/P2",
+  "api_calls": 0,
+  "test_split_read": false
+}

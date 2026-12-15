@@ -1,0 +1,20 @@
+{
+  "run_id": "r3e_20261216_040408_give_give_full_ok",
+  "arm": "give",
+  "mode": "dry",
+  "written_at": "2026-12-16 04:04:18+0800",
+  "ledger_path": "results/entry_r3e/ledger_evidence/api_ledger_evidence_fake.jsonl",
+  "ledger_sha256_at_write": "bf7b992d4f63ab8279a7808e80a4e8f9ab66dc6e3d8648655adb92d73be8960f",
+  "budget_used_start": 2515,
+  "stop_line": 3320,
+  "n_chat_calls_in_ledger_this_run": 646,
+  "final_cum_used_from_ledger": 3161,
+  "budget_used_final_in_process": 3161,
+  "ledger_equals_budget_counter": true,
+  "run_seq_contiguous_1_to_n": true,
+  "stopped_at_stop_line": false,
+  "stop_events": 0,
+  "ended_by": "completed",
+  "next_budget_used_start": 3161,
+  "note": "next_budget_used_start = 本次运行结束时的累计用量；多次运行请取账本全部行 cum_used 的最大值（--print-next-start）。"
+}

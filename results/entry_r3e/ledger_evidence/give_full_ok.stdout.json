@@ -1,0 +1,56 @@
+{
+ "arm": "give",
+ "impl": "cda_infer_v3_notesgate_stop.py",
+ "entry": "run_cda_v3_notesgate_entry_r3e.py",
+ "mode": "dry",
+ "budget_used_start": 2515,
+ "stop_line": 3320,
+ "folds": {
+  "0": {
+   "n_held": 501,
+   "dev_n": 499,
+   "routed": 384,
+   "n_in_arm": 501,
+   "todo": 384,
+   "need_call": 300,
+   "status": {
+    "skipped_by_design": 201,
+    "called_ok": 300
+   },
+   "notes_render_from": "skeleton_v3_r15_perfold/fold1",
+   "t_p1": 0.09999999999999999,
+   "t_any": 0.3
+  },
+  "1": {
+   "n_held": 499,
+   "dev_n": 501,
+   "routed": 416,
+   "n_in_arm": 499,
+   "todo": 416,
+   "need_call": 346,
+   "status": {
+    "skipped_by_design": 153,
+    "called_ok": 346
+   },
+   "notes_render_from": "skeleton_v3_r15_perfold/fold0",
+   "t_p1": 0.07,
+   "t_any": 0.3499999999999999
+  }
+ },
+ "stopped": false,
+ "api_client": "FakeClient",
+ "ledger_path": "results/entry_r3e/ledger_evidence/api_ledger_evidence_fake.jsonl",
+ "run_id": "r3e_20261216_040408_give_give_full_ok",
+ "ledger_summary": {
+  "n_chat_calls_in_ledger_this_run": 646,
+  "final_cum_used_from_ledger": 3161,
+  "budget_used_final_in_process": 3161,
+  "ledger_equals_budget_counter": true,
+  "ended_by": "completed"
+ },
+ "budget_used_end_local_counter": 3161,
+ "per_case_rows": 800,
+ "need_call_total": 646,
+ "dry_run": true,
+ "fake_client_calls": 646
+}

@@ -1,0 +1,40 @@
+{
+ "arm": "nogive",
+ "impl": "cda_infer_v3_notesgate_stop.py",
+ "entry": "run_cda_v3_notesgate_entry_r3e.py",
+ "mode": "real",
+ "budget_used_start": 2515,
+ "stop_line": 3320,
+ "folds": {
+  "0": {
+   "n_held": 501,
+   "dev_n": 499,
+   "routed": 384,
+   "n_in_arm": 20,
+   "todo": 20,
+   "need_call": 20,
+   "status": {
+    "called_ok": 20
+   },
+   "notes_render_from": "skeleton_v3_r15_perfold/fold1",
+   "t_p1": 0.09999999999999999,
+   "t_any": 0.3
+  }
+ },
+ "stopped": false,
+ "api_client": "FakeClient",
+ "ledger_path": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results/entry_r3e/guard_tests/ledger_T4_nogive.jsonl",
+ "run_id": "r3e_20261216_040333_nogive_nogive_T4",
+ "ledger_summary": {
+  "n_chat_calls_in_ledger_this_run": 20,
+  "final_cum_used_from_ledger": 2535,
+  "budget_used_final_in_process": 2535,
+  "ledger_equals_budget_counter": true,
+  "ended_by": "completed"
+ },
+ "budget_used_end_local_counter": 2535,
+ "per_case_rows": 20,
+ "need_call_total": 20,
+ "dry_run": false,
+ "fake_client_calls": 20
+}

@@ -858,6 +858,48 @@
    ],
    "api_calls": 0,
    "next": "医学审核过目词表与判据，再交监督员。"
+  },
+  {
+   "time": "2026-12-16 04:10",
+   "version": "v3-优化 r3e 真跑护栏 + 累计账本 + 独立发布脚本",
+   "kind": "交付",
+   "title": "r3e：入口真跑护栏（缺/非法/budget=None 拒跑）、每次 chat 追加累计账本、不碰 DDx_v2_实验/ 的发布脚本",
+   "summary": "新入口 run_cda_v3_notesgate_entry_r3e.py：真跑模式下缺 --budget-used-start、值非法、budget 为空、起始值小于账本记录均退出码 3 拒跑，两臂共用；反向测试 42/42 通过。新增 api_ledger_v3.py：每次 chat() 追加一行、结束写汇总；假 client 646+20+20=686 行与终值 3161/3320/3320 对得上。新增 publish_v3e.sh + build_site_v3e.py：用量作参数、v2 两个看板改用已发布副本；干跑审计 0 次触碰 DDx_v2_实验/，与原脚本逐字节等价。起始累计 2515 出处：交接文档 L9（交付_优化3 L4、估算 r3 L45 同），真跑前仍须孙米子本人确认。白名单不改；52 条通过门禁的候选在第 5 条给/不给对照跑完前算「未经折外对照验证」。泄漏登记：03:55 发布（35dcb6d）经 publish_v3.sh→build_site.py L112 读了 v2 预算文件，已登记。",
+   "code": [
+    "code/run_cda_v3_notesgate_entry_r3e.py",
+    "code/api_ledger_v3.py",
+    "code/entry_guard_tests_r3e.py",
+    "code/verify_ledger_r3e.py",
+    "site/build_site_v3e.py",
+    "site/publish_v3e.sh",
+    "site/publish_dryrun_check_v3e.py"
+   ],
+   "outputs": [
+    "results/entry_r3e/guard_tests/",
+    "results/entry_r3e/ledger_evidence/",
+    "results/entry_r3e/publish_dryrun/",
+    "交付_r3e_真跑护栏_累计账本_独立发布.md",
+    "泄漏日志_补充_发布脚本读v2文件_20261216.md"
+   ],
+   "results": "反向测试 42/42；账本行数与终值一致（646→3161，20→3320，20→3320）；发布干跑 forbidden_touch_hits=[]、与原脚本（垫片）逐字节一致。",
+   "api_calls": 0,
+   "reflection": "护栏的 G6（推理实现 budget 脱钩）只有代码断言、没有单独反向测试；真 client 放行路径未执行（无批准、未装 openai）。",
+   "next": "监督员核查 r3e；通过后由孙米子确认起始用量 2515 并批准真跑。"
+  },
+  {
+   "time": "2026-12-16 04:10",
+   "version": "site_log 时间更正（追加，原条目不改）",
+   "kind": "更正",
+   "title": "更正第 41 条（记 03:57）的发布时间，并说明第 38、40 条的记录时间偏晚",
+   "summary": "第 41 条「第9条 知识表r3…」记的 03:57 不对：对应发布提交 35dcb6df93ff 的 git 提交时间是 03:55:14（Asia/Shanghai），远端引用 03:55:17 更新；监督员/调度方记录的发布时 box 时钟为 03:55:21（我无对应文件时间戳可复核），实际发布在 03:55 前后，不是 03:57。另：第 38 条（记 04:06）对应提交 5e1724f 为 03:45:57，第 40 条（记 04:16）对应提交 598ef02 为 03:47:34，记录时间都比实际晚；以上原条目一律保留不改，以 git 提交时间为准。",
+   "code": [],
+   "outputs": [
+    "泄漏日志_补充_发布脚本读v2文件_20261216.md"
+   ],
+   "results": "仅更正时间，无数字变化。",
+   "api_calls": 0,
+   "reflection": "site_log 的时间应取 date / git 提交时间，不凭估计填。",
+   "next": "后续条目的时间一律取发布时 box 时钟。"
   }
  ]
 }

@@ -1,0 +1,49 @@
+2c2,6
+< """生成 mNGS DDx v3 优化项目的在线进度站点（静态 HTML）。
+---
+> """生成 mNGS DDx v3 优化项目的在线进度站点（静态 HTML）。【r3e 副本 build_site_v3e.py：与 build_site.py 的差异只有三处，见 build_site_v3e.diff】
+>   1. api_budget()：不再读 DDx_v2_实验/results/api_budget.json，用量由命令行 --api-used/--api-cap 传入；
+>   2. v2_compare.html / v2_badcase.html 两个历史看板：不再读 DDx_v2_实验/ 下的源文件，改用 site/public/boards/ 里已发布的（已隐去病例编号的）副本；
+>   3. 输出目录 --pub-dir 必须显式给出（可渲染到临时目录做干跑对比）。
+>   全程不打开、不列、不 stat DDx_v2_实验/ 下任何路径（路径只作为字符串出现在页面文字里）。
+13a18
+> import argparse
+109a115,120
+> API = {}  # 由 main() 按命令行填入：{"calls": 已用, "budget": 上限, "remaining": 剩余}
+> API_NOTE = ""
+> V2_REUSE = {"v2_compare.html", "v2_badcase.html"}  # 不读 v2 源文件，改用已发布副本
+> REUSE_DIR = SITE / "public" / "boards"
+> 
+> 
+111,114c122
+<     try:
+<         return json.loads((COCO / "DDx_v2_实验" / "results" / "api_budget.json").read_text())
+<     except Exception:
+<         return {}
+---
+>     return dict(API)
+130c138
+<  <div class="kpi"><div class="v">{b.get('calls','?')} / {b.get('budget','?')}</div><div class="l">大模型 API 累计调用（剩余 {b.get('remaining','?')}）</div></div>
+---
+>  <div class="kpi"><div class="v">{b.get('calls','?')} / {b.get('budget','?')}</div><div class="l">大模型 API 累计调用（剩余 {b.get('remaining','?')}）{esc(API_NOTE)}</div></div>
+295c303
+<         if not src.exists():
+---
+>         if not ((REUSE_DIR / name).exists() if name in V2_REUSE else src.exists()):
+298c306
+<         txt = src.read_text(encoding="utf-8", errors="replace")
+---
+>         txt = (REUSE_DIR / name).read_text(encoding="utf-8", errors="replace") if name in V2_REUSE else src.read_text(encoding="utf-8", errors="replace")
+311a320,331
+>     global PUB, API, API_NOTE, REUSE_DIR
+>     ap = argparse.ArgumentParser()
+>     ap.add_argument("--pub-dir", type=Path, required=True)
+>     ap.add_argument("--api-used", type=int, required=True, help="API 累计已用次数（由调用方给出，不读 v2 文件）")
+>     ap.add_argument("--api-cap", type=int, required=True)
+>     ap.add_argument("--api-note", default="", help="附在 KPI 标签后的出处说明（空则与 build_site.py 输出一致）")
+>     ap.add_argument("--reuse-boards-dir", type=Path, default=REUSE_DIR, help="已发布的 boards/ 目录（读取 v2 两个看板的已发布副本）")
+>     a = ap.parse_args()
+>     if a.api_used < 0 or a.api_cap < a.api_used:
+>         raise SystemExit("--api-used / --api-cap 不合法")
+>     PUB, REUSE_DIR, API_NOTE = a.pub_dir, a.reuse_boards_dir, a.api_note
+>     API = {"calls": a.api_used, "budget": a.api_cap, "remaining": a.api_cap - a.api_used}

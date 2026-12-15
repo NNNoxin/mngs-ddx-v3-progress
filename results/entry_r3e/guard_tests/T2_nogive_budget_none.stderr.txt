@@ -1,0 +1,1 @@
+[GUARD_REFUSED] G4_BUDGET_MISSING: budget 为 None，停止线未启用；真跑禁止在无停止线时运行

@@ -1,0 +1,102 @@
+{
+  "tmp_dir": "/tmp/mngs_v3e_dryrun_288jg2rk",
+  "attempt": 0,
+  "n_files_new": 13,
+  "n_files_orig_shim": 13,
+  "same_file_set": true,
+  "new_vs_orig_shim_differing": [],
+  "new_vs_orig_shim_byte_identical": true,
+  "forbidden_touch_hits": [],
+  "n_open_events": 5307,
+  "vs_published": {
+    ".nojekyll": {
+      "status": "identical",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "boards.html": {
+      "status": "differs",
+      "published_sha256": "e203711e7fdc550e9779bb68d881051a8f9dacdd535d32ff0d0bf01feb2c7d48",
+      "new_sha256": "fd5e9f8def9e4c66cfd9dca1771b7c03194187da5d05709f8f203349817f83b9",
+      "diff_lines": 2,
+      "published_bytes": 4963,
+      "new_bytes": 4963
+    },
+    "boards/master_report.html": {
+      "status": "identical",
+      "sha256": "00818988198365ce581e8030e5318f822d171a079f3a72d95d9c1d792b0b0df4"
+    },
+    "boards/night_check.html": {
+      "status": "identical",
+      "sha256": "e2892391865831837472af7b8557986be63f1632323a28501ddd567da6c123eb"
+    },
+    "boards/research_board.html": {
+      "status": "identical",
+      "sha256": "a73332ca806ec8b1865d44bd5197387a1e40d7f8b88f8aff3a0ca2a9b1d6c1e5"
+    },
+    "boards/slides_3pages.html": {
+      "status": "identical",
+      "sha256": "50f3ac53114dfa031003fa8e0cfabde08ab0b5dedc7e8119a7d46f1c7f30c784"
+    },
+    "boards/v2_badcase.html": {
+      "status": "identical",
+      "sha256": "204ed68b87b65ddc509ea76d537455a841683770c23685a57ad06df8d852267a"
+    },
+    "boards/v2_compare.html": {
+      "status": "identical",
+      "sha256": "b50cbd82a2bc8c045d98f9e4e6310aaf159ebca7baf760926b2796a6b8d91704"
+    },
+    "code.html": {
+      "status": "differs",
+      "published_sha256": "c1c45578f43cebf89d7120e68a54e22a77cc56f44a147b56d611b7bc278fbfb1",
+      "new_sha256": "aba8d1d8e3499506e38b324010c568489f23a935803ebd32d5447e11c58250d5",
+      "diff_lines": 4,
+      "published_bytes": 47618,
+      "new_bytes": 53810
+    },
+    "index.html": {
+      "status": "differs",
+      "published_sha256": "40946ac97eab2e76be3b4fa666addaf9eecbdc3dab9088857b745ce32aa7b259",
+      "new_sha256": "dcdc957276a45c33b8a9b43c7a37c495211aa2aecf49eb922994c958394a7f27",
+      "diff_lines": 2,
+      "published_bytes": 7418,
+      "new_bytes": 7418
+    },
+    "reflection.html": {
+      "status": "differs",
+      "published_sha256": "5836c7726bd968c268147197e964348d1c099b3a37e52ef134034b308a0cf143",
+      "new_sha256": "acd2cf6e94558939e842910f6ef4d0924da404c1dc32f6bc7087170ee7d0d872",
+      "diff_lines": 2,
+      "published_bytes": 20173,
+      "new_bytes": 20173
+    },
+    "results.html": {
+      "status": "differs",
+      "published_sha256": "c991fd54cdec494ede788df818e4d38fe8682dde04580c63455ba9619c74f4c6",
+      "new_sha256": "be80080322068e95c2c864b879ac09b6fc9d6fbc30425559724026c570f450e6",
+      "diff_lines": 2,
+      "published_bytes": 8980,
+      "new_bytes": 8980
+    },
+    "timeline.html": {
+      "status": "differs",
+      "published_sha256": "1428118525d4de50ca5d9eeb205a5b28c13165d440f6495ed99398e9936fc41e",
+      "new_sha256": "cfe85205019c700c998d31a8c1a665cdd2d774bc921f38acacf215faae8dffa1",
+      "diff_lines": 4,
+      "published_bytes": 388753,
+      "new_bytes": 433213
+    }
+  },
+  "structure_check": {
+    "same_page_set_as_published": true,
+    "nav_and_headings_identical": {
+      "boards.html": true,
+      "code.html": true,
+      "index.html": true,
+      "reflection.html": true,
+      "results.html": true,
+      "timeline.html": true
+    }
+  },
+  "kpi_line_new": "<div class=\"v\">2515 / 3600</div><div class=\"l\">大模型 API 累计调用（剩余 1085）",
+  "kpi_line_published": "<div class=\"v\">2515 / 3600</div><div class=\"l\">大模型 API 累计调用（剩余 1085）"
+}

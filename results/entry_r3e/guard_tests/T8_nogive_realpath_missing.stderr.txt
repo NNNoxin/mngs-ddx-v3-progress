@@ -1,0 +1,1 @@
+[GUARD_REFUSED] G1_MISSING_START: 真跑模式必须显式给出 --budget-used-start（当前累计 API 用量），不得缺省
