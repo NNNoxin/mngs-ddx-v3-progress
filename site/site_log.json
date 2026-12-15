@@ -1,285 +1,301 @@
 {
-  "project": "mNGS 病原归因 DDx v3 优化",
-  "owner": "孙米子",
-  "entries": [
-    {
-      "time": "2026-12-10 19:14",
-      "version": "v3-优化 开工",
-      "kind": "开工与核对",
-      "title": "读取交接文档，核对文件清单",
-      "summary": "完整读完交接文档。用 文件清单_sha256.txt 核对：清单共 26923 行，除清单自身那一条（文件无法包含自己的哈希）外，其余 26922 个文件全部一致，没有缺失。",
-      "code": [],
-      "outputs": [],
-      "results": "文件无损耗。",
-      "api_calls": 0,
-      "reflection": "",
-      "next": "按交接文档第 4 节逐条落地 11 条优化。"
-    },
-    {
-      "time": "2026-12-10 19:20",
-      "version": "v3 代码第 1 版（第 3、4 条 v1 + 评测底座）",
-      "kind": "代码版本",
-      "title": "第 10 条评测底座、第 3 条事实门禁 v1、第 4 条统计骨架 v1",
-      "summary": "新建评测底座 eval_oof.py（训练集 2 折折外，三种口径）；第 3 条门禁 fact_gate.py；第 4 条骨架 stats_skeleton.py。",
-      "code": [
-        "code/eval_oof.py",
-        "code/fact_gate.py",
-        "code/stats_skeleton.py",
-        "code/replay_approx.py",
-        "code/run_batch_a34.py",
-        "config/terminology.json",
-        "config/definitions.json"
-      ],
-      "outputs": [
-        "results/eval_oof/e1_baseline_2fold.json",
-        "results/fact_gate/",
-        "results/skeleton/",
-        "results/replay_approx/replay_report.json",
-        "交付_评测底座_A.md",
-        "交付_优化3_事实核查门禁.md",
-        "交付_优化4_统计骨架与文字分离.md"
-      ],
-      "results": "E1 训练集折外（n=1000，严格口径=别名口径）：病例级 4 类 612/1000；整份菌名一致 436/1000；P1 F1 0.7447（召回 283/361，精确 283/487）；P2 F1 0.4811（召回 299/703，精确 299/628）。",
-      "api_calls": 0,
-      "reflection": "自查发现 v1 有问题，不能提交：（1）第 4 条骨架数字是从笔记自带字段抄来的，不是程序从训练集算的，结核笔记 N-C-a332f78db8 渲染成「P1侧中位SMRN=3.0（低值），P2侧=19.0（高值）」，与训练集方向相反；（2）按数值相等替换占位符，误伤了列表编号「2）」和名称 ESAT-6/CFP-10、IL-6、16S；（3）第 3 条术语检查把 N-A-f707ccbe21 误报（正则跨过了「）」和「。」）；（4）支持数检查把截断到 20 的 support_cases 当成可复算；（5）统计方向只硬查了结核笔记。",
-      "next": "修正以上 6 个问题。"
-    },
-    {
-      "time": "2026-12-10 19:44",
-      "version": "v3 代码第 2 版（第 3、4 条 v2）",
-      "kind": "代码版本",
-      "title": "第 3、4 条修正版：骨架改由程序从训练集计算，门禁扩展",
-      "summary": "新建 train_stats_skeleton.py 按鉴别对从训练集计算骨架；stats_skeleton_v2.py 模板只引用训练集字段，非统计数字原样保留；fact_gate_v2.py 修正术语误报、支持数从 errors.json 复算、方向检查覆盖所有笔记。",
-      "code": [
-        "code/train_stats_skeleton.py",
-        "code/stats_skeleton_v2.py",
-        "code/fact_gate_v2.py",
-        "code/compare_notes_v2.py",
-        "config/terminology_v2.json"
-      ],
-      "outputs": [
-        "results/train_skeleton_v2/train_skeleton_pool80.json",
-        "results/skeleton_v2_final3/",
-        "results/fact_gate_v2_final3/",
-        "results/compare_notes_v2/note_level_before_after.json",
-        "交付_优化3_事实核查门禁_v2.md",
-        "交付_优化4_统计骨架与文字分离_v2.md",
-        "落地跟踪表_11条_v2.md"
-      ],
-      "results": "笔记层面：第 3 条门禁池 80 条拒绝 22 条（术语 15、方向 6、支持数 1、定义 1）；原采纳 11 条中 6 条通过、5 条拒绝。第 4 条 80 条中 79 条可计算骨架；结核笔记渲染为「P1侧中位SMRN=82.0（高值），P2侧=5.0（低值）」；误伤从池 13 处列表编号 + 25 处名称降到 0。预测层面：尚无 v3 预测，门禁和骨架还没接进推理流程。",
-      "api_calls": 0,
-      "reflection": "仍有缺口：删掉无依据阈值后留下 199 处「[待核对数字已删除]」，部分规则残缺；结核笔记「若样本SMRN<…倾向P1侧（低载量）」的样本级规则方向仍与训练集相反，只记录未改写；方向检查依赖文字模式，52 条「无方向性统计声称」里可能有漏识别。",
-      "next": "用程序从训练集推导切点补回阈值，改写反向的样本级规则，然后提交监督员核查。"
-    },
-    {
-      "time": "2026-12-10 22:39",
-      "version": "复现核对",
-      "kind": "复现",
-      "title": "重跑第 3、4 条三个脚本",
-      "summary": "把 train_stats_skeleton.py、stats_skeleton_v2.py、fact_gate_v2.py 重跑到新目录 results/rerun_verify_2239/，输出与 *_final3 逐字节一致。监督员 22:38 也独立重跑并确认一致。",
-      "code": [],
-      "outputs": [
-        "results/rerun_verify_2239/",
-        "results/supervisor_rerun_2238/"
-      ],
-      "results": "结果可复现。",
-      "api_calls": 0,
-      "reflection": "",
-      "next": ""
-    },
-    {
-      "time": "2026-12-10 22:40",
-      "version": "监督核查（未通过）",
-      "kind": "监督意见（未正式提交，尚无正式结论）",
-      "title": "监督员指出第 3、4 条的缺口（尚未正式提交核查）",
-      "summary": "监督员确认代码存在、能跑、可复现、未调大模型、未读测试集；但指出第 4 条删掉阈值后没有用程序算出的阈值补上，门禁通过的笔记里也有 2 条出现残缺比较；结核笔记反向样本级规则仍在；门禁和骨架没有接进推理流程，没有预测层面前后对比。第 3、4 条尚未判通过。",
-      "code": [],
-      "outputs": [],
-      "results": "",
-      "api_calls": 0,
-      "reflection": "第 1 条的 17 例：监督员和 Coco 核对，v2 测试集送进 CDA 的 156 例里只有 139 例有调用记录，其余 17 例是按设计跳过、大模型没被调用，被误标成 CDAv2_PARSE_FAIL。按设计跳过 17 例，调用了但解析失败 0 例。判断依据应是有没有调用记录，不能只看 gray=0、B=0。",
-      "next": "修第 4 条两处缺口；第 1 条按调用记录把「按设计跳过」和「解析失败」分成两个标签。"
-    },
-    {
-      "time": "2026-12-11 16:28",
-      "version": "进度站上线",
-      "kind": "站点",
-      "title": "建立公开在线进度站并汇总旧看板",
-      "summary": "站点 https://nnnoxin.github.io/mngs-ddx-v3-progress/ ，六个页面：进度看板、版本时间线、运行结果、代码与路径、反思与 bad case、历史看板汇总。代码快照放在公开仓库 https://github.com/NNNoxin/mngs-ddx-v3-progress 。按监督员意见，把 12-10 22:40 那条从「未通过」改为「监督意见，尚未正式提交」。",
-      "code": [
-        "site/build_site.py",
-        "site/publish.sh"
-      ],
-      "outputs": [
-        "site/public/"
-      ],
-      "results": "",
-      "api_calls": 0,
-      "reflection": "",
-      "next": "每次出新版本或新结果时，追加 site_log.json 并运行 site/publish.sh 发布。"
-    },
-    {
-      "time": "2026-12-16 00:47",
-      "version": "v3 代码第 3 版（第 4 条骨架 v3）",
-      "kind": "代码版本",
-      "title": "第 4 条骨架 v3：按数字语义从训练集补回被删阈值，并改正结核方向",
-      "summary": "code/stats_skeleton_v3.py 产出 results/skeleton_v3_r8/。池 80 中 v2 删除的 199 处「[待核对数字已删除]」在 v3 渲染里剩 0。倍数按两侧中位数之比填写；轴 C 的 P1/P2 两侧比值保留定义性参照；示例值按较低侧或较高侧中位数填写。结核笔记 N-C-a332f78db8 的样本级规则改为 SMRN<5.0 倾向 P2、SMRN>82.0 倾向 P1，监督员指出的两处反向叙述一并改掉。补回阈值是修缺口，不算预测层面的新模块。",
-      "code": [
-        "code/stats_skeleton_v3.py"
-      ],
-      "outputs": [
-        "results/skeleton_v3_r8/notes_pool80_skeleton_v3.json",
-        "results/skeleton_v3_r8/fills_v3.json",
-        "results/skeleton_v3_r8/skeleton_v3_summary.json",
-        "交付_优化4_统计骨架与文字分离_v3.md"
-      ],
-      "results": "笔记文本层面：删除标记 199→0。预测层面未对比，因为骨架尚未接入推断。API 0，累计 2515/3600。未读测试集。",
-      "api_calls": 0,
-      "reflection": "r4 曾把绝对切点填进「倍」前面，并把 P1/P2 比值误当成 SMRN/NC。r8 按数字语义分开取数。倍数 100.69 来自两侧中位数之比，和原文举例的 2–3 倍差距很大，需要核查。",
-      "next": "提交第 3、4 条给监督员。下一轮用训练集折外逐例归因，再引入条目级真 P2 对背景的新判定，而不是继续改同一套阈值。"
-    },
-    {
-      "time": "2026-12-16 00:47",
-      "version": "训练集逐例归因 r1",
-      "kind": "归因",
-      "title": "E1 折外把金标准 P2_only 判成阴性的 124 例",
-      "summary": "训练集金标准 P2_only 398 例中，E1 折外判阴 124 例，与 errors.json 轴 E 的 124 条一致。被判阴条目 SMRN 中位 3.0、NC 中位 4.0、比值中位 1.0；判对的 P2_only 条目 SMRN 中位 5.5、NC 中位 1.0、比值中位 3.0。124 例中 83 例近窗 CRP 或 PCT 升高仍判阴。124 例的 E1 摘要都是 nP1=0 nP2=0。",
-      "code": [
-        "code/case_root_train_oof.py"
-      ],
-      "outputs": [
-        "results/case_root_train_oof_r1/summary.json",
-        "results/case_root_train_oof_r1/cases_gold_P2_only_e1_negative.json",
-        "交付_训练集逐例归因_P2判阴_r1.md"
-      ],
-      "results": "根源不只一种：有的金标准条目接近或低于阴性对照，有的载量不低但 p_any 低于报出阈值，有的炎症已升高。",
-      "api_calls": 0,
-      "reflection": "测试集上 36 例阴性轴压掉弱 P2 的汇总，不能直接当成训练集根源。训练集折外要逐例看候选、阴性对照和模型分数。",
-      "next": "引入条目级真 P2 对背景判定，并结合菌类型；外部知识核对规则前不自行消耗 API 额度。"
-    },
-    {
-      "time": "2026-12-16 01:10",
-      "version": "统计骨架 v3 r11",
-      "kind": "修正",
-      "title": "第 4 条按原句语义修正回填数字",
-      "summary": "监督员打回后，倍数示例回到原文，种类数取整，低侧与显著升高按两侧训练集中位数检查。点名四处：种类 22.5 改为 23，均低 615.0 改为 87.0，2-3 倍不再写成 100.69 倍，显著升高 0.15 改为 0.44，比值低 24.67 改为 1.5。相对 r8 有 43 处回填值变化。删除标记仍为 0。",
-      "code": [
-        "code/stats_skeleton_v3.py"
-      ],
-      "outputs": [
-        "results/skeleton_v3_r11/",
-        "交付_优化4_统计骨架与文字分离_v4.md"
-      ],
-      "results": "池 80 与采纳 11 的删除标记均为 0。未接入推断，无预测层面折外对比。API 0。",
-      "api_calls": 0,
-      "reflection": "清掉删除标记不等于数字符合原句。回填必须看种类数是否为整数、低和高是否落在两侧分布允许的位置、倍数示例是否被中位数之比替换。",
-      "next": "提交第 4 条修正给监督员核查。通过后再推进第 1 条解析失败分流，以及条目级真 P2 对背景判定。"
-    },
-    {
-      "time": "2026-12-16 01:07",
-      "version": "统计骨架 v3 r12",
-      "kind": "修正",
-      "title": "第 4 条按单位和「极高」「占优」含义再修正回填",
-      "summary": "r11 被打回后，回填增加单位后缀和原句含义检查。NC显著升高去掉 ×10^9/L，0.5 改为两侧 NC_SMRN 的 95% 分位 9.6；NC读数极高从 4.5 改为 95% 分位 13.0；显著占优从两侧中点 64.76% 改为 90% 分位 97.83%。相对 r11 只变这 3 处。",
-      "code": [
-        "code/stats_skeleton_v3.py"
-      ],
-      "outputs": [
-        "results/skeleton_v3_r12/",
-        "交付_优化4_统计骨架与文字分离_v5.md"
-      ],
-      "results": "删除标记仍为 0。正文 10^9 为 0。未接入推断，无预测层面折外对比。API 0。",
-      "api_calls": 0,
-      "reflection": "落在两侧中位数之间，不等于这个数还表示原句的单位和「极高」「占优」。",
-      "bad_cases": "N-A-4fc06745ca 曾把阴性对照序列数写成 ×10^9/L；N-R-e34c464dd8 曾把显著占优写成 64.76%。",
-      "next": "提交 r12 给监督员核查，同时把条目级真 P2 与背景的分级判定落到预测代码。"
-    },
-    {
-      "time": "2026-12-16 01:13",
-      "version": "条目级 P2 分级 r1",
-      "kind": "新结果",
-      "title": "同一病例多个已报 P2 的对侧折物种分级",
-      "summary": "对 E1 已报 P2 做 true_P2 / background / insufficient 分级。同一病例多个 P2 时，用对侧折物种经验和相对 p_any 去掉判为背景的较弱条目。参数只在对侧折选择。",
-      "code": [
-        "code/graded_p2_v3.py"
-      ],
-      "outputs": [
-        "results/graded_p2_r1/",
-        "交付_优化678_条目级P2分级_r1.md"
-      ],
-      "results": "训练集折外：4 类 612/1000 不变，整份菌名一致 436/1000 到 442/1000，P2 F1 0.4811 到 0.4773。严格与别名相同。API 0。",
-      "api_calls": 0,
-      "reflection": "去掉较弱的共报 P2 能减少多余报告，但也会去掉一部分真 P2，P2 F1 下降。",
-      "bad_cases": "去掉的 80 条中背景 57、金标准 P2 21、金标准 P1 被报成 P2 的 2。藤黄微球菌和奥斯陆莫拉菌的背景与真 P2 仍会一起被去掉。",
-      "next": "第 1 条还需把重试和失败单独记录接到推断，不能停在调用记录分流。"
-    },
-    {
-      "time": "2026-12-16 01:13",
-      "version": "解析状态分流 r1",
-      "kind": "核对",
-      "title": "第 1 条按调用记录分开按设计跳过与解析失败",
-      "summary": "v2 已保存预测 200 例。调用记录 139 例均解析成功。已调用但解析失败 0。路由前跳过 44。进入预测函数后未发请求却写成 PARSE_FAIL 的 17。按设计跳过合计 61。",
-      "code": [
-        "code/parse_status_v3.py"
-      ],
-      "outputs": [
-        "results/parse_status_r1/",
-        "交付_优化1_调用记录分流_r1.md"
-      ],
-      "results": "分流完成。重试一次和失败单独记录尚未接入推断。API 0。",
-      "api_calls": 0,
-      "reflection": "旧摘要里的 17 例 PARSE_FAIL 没有调用记录，不能当成已经调用后的解析失败。",
-      "next": "补上严格输出格式、失败重试一次、失败单独记录，并不再把未调用写成解析失败。"
-    },
-    {
-      "time": "2026-12-16 02:42",
-      "version": "条目级 P2 分级 r2",
-      "kind": "代码版本",
-      "title": "第 6、7、8 条 r2 代码已写入，尚未运行出结果",
-      "summary": "新增 code/graded_p2_v3_2.py（02:42 写入，语法检查通过）。按文件开头说明，相对 r1 有三处改动：物种经验表只用开发折，开发折打分时对本例留一，留出折不读留出折金标准；依据补上 SMRN/NC 比值、菌类型分层（细菌 G+/G-/其他、真菌、病毒、结核复合群等）和距检测最近一次的 CRP/PCT/IL-6；E1 整例判阴的病例中，弱 P2 候选也逐条判定，够证据时最多补报一条。drop/add 规则按菌类型分层，在开发折上坐标下降选择，并要求开发折病例级 4 类不低于 E1。",
-      "code": [
-        "code/graded_p2_v3_2.py"
-      ],
-      "outputs": [],
-      "results": "截至 2026-12-16 02:45（北京时间）没有该代码的产物目录，也没有交付文档，因此没有训练集折外前后对比数字。API 0。",
-      "api_calls": 0,
-      "reflection": "代码已落地但还没有运行结果，效果要等训练集折外产物出来后才能判断，这里不预估数字。",
-      "next": "运行 graded_p2_v3_2.py 生成新的产物目录，写出交付文档，再按训练集折外结果记录前后对比。"
-    },
-    {
-      "time": "2026-12-16 02:45",
-      "version": "条目级 P2 分级 r2b",
-      "kind": "代码版本",
-      "title": "r2 追加修改：炎症只取检测前读数，并记录全部选参过程",
-      "summary": "新增 code/graded_p2_v3_2b.py（02:45）。按文件开头说明，相对 r2：近窗炎症只取 diff_hours<=0（检测前或同时）中最接近检测的一次；把选参评估过的全部配置（含被 4 类地板拒绝的）写入 selection_trail.json；补报按金标准和菌类型分层计数；相对 E1 增加配对检验（4 类与整份一致用 McNemar，P2 F1 用按病例 bootstrap）。",
-      "code": [
-        "code/graded_p2_v3_2b.py"
-      ],
-      "outputs": [
-        "results/graded_p2_r2b_run.log"
-      ],
-      "results": "results/graded_p2_r2b_run.log 为空（0 字节），没有 r2b 的产物目录，因此没有运行结果数字。API 0。",
-      "api_calls": 0,
-      "reflection": "r2b 没有留下结果文件，随后出现的 r2c 在它基础上又加了医学合理性门控。",
-      "next": "以 r2c 的运行结果为准。"
-    },
-    {
-      "time": "2026-12-16 02:49",
-      "version": "条目级 P2 分级 r2c",
-      "kind": "新结果",
-      "title": "第 6、7、8 条 r2c 训练集折外结果：4 类与 P2 F1 下降",
-      "summary": "新增 code/graded_p2_v3_2c.py，在 r2b 基础上加医学合理性门控：结核复合群不作为背景清除；补报要求 SMRN/NC>=2，或 SMRN/NC>=1 且近窗炎症高。02:49 运行完成，产物在 results/graded_p2_r2c/。两折开发折上 4 类地板分别拒绝 49 和 55 个配置，医学门控各拒绝 198 个，记录的配置共 1550 个。",
-      "code": [
-        "code/graded_p2_v3_2c.py"
-      ],
-      "outputs": [
-        "results/graded_p2_r2c/",
-        "results/graded_p2_r2c_run.log"
-      ],
-      "results": "训练集折外，严格口径，相对 E1：4 类 612/1000 到 597/1000；整份菌名一致 436/1000 不变；P1 F1 0.7447 不变；P2 召回 299/703 到 264/703，P2 精确率 299/628 到 264/541，P2 F1 0.4811 到 0.4567。别名口径相同。去掉 97 条（背景 61、金标准 P2 36），补报 10 条（背景 9、金标准 P2 1）。配对检验：4 类新对旧错 19、旧对新错 34，McNemar p=0.0534；整份一致两侧各 25，p=1.0；P2 F1 差值 -0.0243，bootstrap 95% 区间 [-0.0416, -0.0083]。分级计数 insufficient 515、background 97、true_P2 26。API 0，未读测试集。尚无交付文档。",
-      "api_calls": 0,
-      "reflection": "开发折上的 4 类地板没有守住留出折：合并折外 4 类比 E1 少 15 例。去掉的条目里金标准 P2 占 36/97，补报的 10 条里 9 条是背景，两个方向都在伤害 P2。P2 F1 差值区间整体在 0 以下。",
-      "next": "写出 r2c 交付文档并提交监督员核查；在开发折内重新考虑去掉与补报规则，避免留出折 4 类下降。"
-    }
-  ]
+ "project": "mNGS 病原归因 DDx v3 优化",
+ "owner": "孙米子",
+ "entries": [
+  {
+   "time": "2026-12-10 19:14",
+   "version": "v3-优化 开工",
+   "kind": "开工与核对",
+   "title": "读取交接文档，核对文件清单",
+   "summary": "完整读完交接文档。用 文件清单_sha256.txt 核对：清单共 26923 行，除清单自身那一条（文件无法包含自己的哈希）外，其余 26922 个文件全部一致，没有缺失。",
+   "code": [],
+   "outputs": [],
+   "results": "文件无损耗。",
+   "api_calls": 0,
+   "reflection": "",
+   "next": "按交接文档第 4 节逐条落地 11 条优化。"
+  },
+  {
+   "time": "2026-12-10 19:20",
+   "version": "v3 代码第 1 版（第 3、4 条 v1 + 评测底座）",
+   "kind": "代码版本",
+   "title": "第 10 条评测底座、第 3 条事实门禁 v1、第 4 条统计骨架 v1",
+   "summary": "新建评测底座 eval_oof.py（训练集 2 折折外，三种口径）；第 3 条门禁 fact_gate.py；第 4 条骨架 stats_skeleton.py。",
+   "code": [
+    "code/eval_oof.py",
+    "code/fact_gate.py",
+    "code/stats_skeleton.py",
+    "code/replay_approx.py",
+    "code/run_batch_a34.py",
+    "config/terminology.json",
+    "config/definitions.json"
+   ],
+   "outputs": [
+    "results/eval_oof/e1_baseline_2fold.json",
+    "results/fact_gate/",
+    "results/skeleton/",
+    "results/replay_approx/replay_report.json",
+    "交付_评测底座_A.md",
+    "交付_优化3_事实核查门禁.md",
+    "交付_优化4_统计骨架与文字分离.md"
+   ],
+   "results": "E1 训练集折外（n=1000，严格口径=别名口径）：病例级 4 类 612/1000；整份菌名一致 436/1000；P1 F1 0.7447（召回 283/361，精确 283/487）；P2 F1 0.4811（召回 299/703，精确 299/628）。",
+   "api_calls": 0,
+   "reflection": "自查发现 v1 有问题，不能提交：（1）第 4 条骨架数字是从笔记自带字段抄来的，不是程序从训练集算的，结核笔记 N-C-a332f78db8 渲染成「P1侧中位SMRN=3.0（低值），P2侧=19.0（高值）」，与训练集方向相反；（2）按数值相等替换占位符，误伤了列表编号「2）」和名称 ESAT-6/CFP-10、IL-6、16S；（3）第 3 条术语检查把 N-A-f707ccbe21 误报（正则跨过了「）」和「。」）；（4）支持数检查把截断到 20 的 support_cases 当成可复算；（5）统计方向只硬查了结核笔记。",
+   "next": "修正以上 6 个问题。"
+  },
+  {
+   "time": "2026-12-10 19:44",
+   "version": "v3 代码第 2 版（第 3、4 条 v2）",
+   "kind": "代码版本",
+   "title": "第 3、4 条修正版：骨架改由程序从训练集计算，门禁扩展",
+   "summary": "新建 train_stats_skeleton.py 按鉴别对从训练集计算骨架；stats_skeleton_v2.py 模板只引用训练集字段，非统计数字原样保留；fact_gate_v2.py 修正术语误报、支持数从 errors.json 复算、方向检查覆盖所有笔记。",
+   "code": [
+    "code/train_stats_skeleton.py",
+    "code/stats_skeleton_v2.py",
+    "code/fact_gate_v2.py",
+    "code/compare_notes_v2.py",
+    "config/terminology_v2.json"
+   ],
+   "outputs": [
+    "results/train_skeleton_v2/train_skeleton_pool80.json",
+    "results/skeleton_v2_final3/",
+    "results/fact_gate_v2_final3/",
+    "results/compare_notes_v2/note_level_before_after.json",
+    "交付_优化3_事实核查门禁_v2.md",
+    "交付_优化4_统计骨架与文字分离_v2.md",
+    "落地跟踪表_11条_v2.md"
+   ],
+   "results": "笔记层面：第 3 条门禁池 80 条拒绝 22 条（术语 15、方向 6、支持数 1、定义 1）；原采纳 11 条中 6 条通过、5 条拒绝。第 4 条 80 条中 79 条可计算骨架；结核笔记渲染为「P1侧中位SMRN=82.0（高值），P2侧=5.0（低值）」；误伤从池 13 处列表编号 + 25 处名称降到 0。预测层面：尚无 v3 预测，门禁和骨架还没接进推理流程。",
+   "api_calls": 0,
+   "reflection": "仍有缺口：删掉无依据阈值后留下 199 处「[待核对数字已删除]」，部分规则残缺；结核笔记「若样本SMRN<…倾向P1侧（低载量）」的样本级规则方向仍与训练集相反，只记录未改写；方向检查依赖文字模式，52 条「无方向性统计声称」里可能有漏识别。",
+   "next": "用程序从训练集推导切点补回阈值，改写反向的样本级规则，然后提交监督员核查。"
+  },
+  {
+   "time": "2026-12-10 22:39",
+   "version": "复现核对",
+   "kind": "复现",
+   "title": "重跑第 3、4 条三个脚本",
+   "summary": "把 train_stats_skeleton.py、stats_skeleton_v2.py、fact_gate_v2.py 重跑到新目录 results/rerun_verify_2239/，输出与 *_final3 逐字节一致。监督员 22:38 也独立重跑并确认一致。",
+   "code": [],
+   "outputs": [
+    "results/rerun_verify_2239/",
+    "results/supervisor_rerun_2238/"
+   ],
+   "results": "结果可复现。",
+   "api_calls": 0,
+   "reflection": "",
+   "next": ""
+  },
+  {
+   "time": "2026-12-10 22:40",
+   "version": "监督核查（未通过）",
+   "kind": "监督意见（未正式提交，尚无正式结论）",
+   "title": "监督员指出第 3、4 条的缺口（尚未正式提交核查）",
+   "summary": "监督员确认代码存在、能跑、可复现、未调大模型、未读测试集；但指出第 4 条删掉阈值后没有用程序算出的阈值补上，门禁通过的笔记里也有 2 条出现残缺比较；结核笔记反向样本级规则仍在；门禁和骨架没有接进推理流程，没有预测层面前后对比。第 3、4 条尚未判通过。",
+   "code": [],
+   "outputs": [],
+   "results": "",
+   "api_calls": 0,
+   "reflection": "第 1 条的 17 例：监督员和 Coco 核对，v2 测试集送进 CDA 的 156 例里只有 139 例有调用记录，其余 17 例是按设计跳过、大模型没被调用，被误标成 CDAv2_PARSE_FAIL。按设计跳过 17 例，调用了但解析失败 0 例。判断依据应是有没有调用记录，不能只看 gray=0、B=0。",
+   "next": "修第 4 条两处缺口；第 1 条按调用记录把「按设计跳过」和「解析失败」分成两个标签。"
+  },
+  {
+   "time": "2026-12-11 16:28",
+   "version": "进度站上线",
+   "kind": "站点",
+   "title": "建立公开在线进度站并汇总旧看板",
+   "summary": "站点 https://nnnoxin.github.io/mngs-ddx-v3-progress/ ，六个页面：进度看板、版本时间线、运行结果、代码与路径、反思与 bad case、历史看板汇总。代码快照放在公开仓库 https://github.com/NNNoxin/mngs-ddx-v3-progress 。按监督员意见，把 12-10 22:40 那条从「未通过」改为「监督意见，尚未正式提交」。",
+   "code": [
+    "site/build_site.py",
+    "site/publish.sh"
+   ],
+   "outputs": [
+    "site/public/"
+   ],
+   "results": "",
+   "api_calls": 0,
+   "reflection": "",
+   "next": "每次出新版本或新结果时，追加 site_log.json 并运行 site/publish.sh 发布。"
+  },
+  {
+   "time": "2026-12-16 00:47",
+   "version": "v3 代码第 3 版（第 4 条骨架 v3）",
+   "kind": "代码版本",
+   "title": "第 4 条骨架 v3：按数字语义从训练集补回被删阈值，并改正结核方向",
+   "summary": "code/stats_skeleton_v3.py 产出 results/skeleton_v3_r8/。池 80 中 v2 删除的 199 处「[待核对数字已删除]」在 v3 渲染里剩 0。倍数按两侧中位数之比填写；轴 C 的 P1/P2 两侧比值保留定义性参照；示例值按较低侧或较高侧中位数填写。结核笔记 N-C-a332f78db8 的样本级规则改为 SMRN<5.0 倾向 P2、SMRN>82.0 倾向 P1，监督员指出的两处反向叙述一并改掉。补回阈值是修缺口，不算预测层面的新模块。",
+   "code": [
+    "code/stats_skeleton_v3.py"
+   ],
+   "outputs": [
+    "results/skeleton_v3_r8/notes_pool80_skeleton_v3.json",
+    "results/skeleton_v3_r8/fills_v3.json",
+    "results/skeleton_v3_r8/skeleton_v3_summary.json",
+    "交付_优化4_统计骨架与文字分离_v3.md"
+   ],
+   "results": "笔记文本层面：删除标记 199→0。预测层面未对比，因为骨架尚未接入推断。API 0，累计 2515/3600。未读测试集。",
+   "api_calls": 0,
+   "reflection": "r4 曾把绝对切点填进「倍」前面，并把 P1/P2 比值误当成 SMRN/NC。r8 按数字语义分开取数。倍数 100.69 来自两侧中位数之比，和原文举例的 2–3 倍差距很大，需要核查。",
+   "next": "提交第 3、4 条给监督员。下一轮用训练集折外逐例归因，再引入条目级真 P2 对背景的新判定，而不是继续改同一套阈值。"
+  },
+  {
+   "time": "2026-12-16 00:47",
+   "version": "训练集逐例归因 r1",
+   "kind": "归因",
+   "title": "E1 折外把金标准 P2_only 判成阴性的 124 例",
+   "summary": "训练集金标准 P2_only 398 例中，E1 折外判阴 124 例，与 errors.json 轴 E 的 124 条一致。被判阴条目 SMRN 中位 3.0、NC 中位 4.0、比值中位 1.0；判对的 P2_only 条目 SMRN 中位 5.5、NC 中位 1.0、比值中位 3.0。124 例中 83 例近窗 CRP 或 PCT 升高仍判阴。124 例的 E1 摘要都是 nP1=0 nP2=0。",
+   "code": [
+    "code/case_root_train_oof.py"
+   ],
+   "outputs": [
+    "results/case_root_train_oof_r1/summary.json",
+    "results/case_root_train_oof_r1/cases_gold_P2_only_e1_negative.json",
+    "交付_训练集逐例归因_P2判阴_r1.md"
+   ],
+   "results": "根源不只一种：有的金标准条目接近或低于阴性对照，有的载量不低但 p_any 低于报出阈值，有的炎症已升高。",
+   "api_calls": 0,
+   "reflection": "测试集上 36 例阴性轴压掉弱 P2 的汇总，不能直接当成训练集根源。训练集折外要逐例看候选、阴性对照和模型分数。",
+   "next": "引入条目级真 P2 对背景判定，并结合菌类型；外部知识核对规则前不自行消耗 API 额度。"
+  },
+  {
+   "time": "2026-12-16 01:10",
+   "version": "统计骨架 v3 r11",
+   "kind": "修正",
+   "title": "第 4 条按原句语义修正回填数字",
+   "summary": "监督员打回后，倍数示例回到原文，种类数取整，低侧与显著升高按两侧训练集中位数检查。点名四处：种类 22.5 改为 23，均低 615.0 改为 87.0，2-3 倍不再写成 100.69 倍，显著升高 0.15 改为 0.44，比值低 24.67 改为 1.5。相对 r8 有 43 处回填值变化。删除标记仍为 0。",
+   "code": [
+    "code/stats_skeleton_v3.py"
+   ],
+   "outputs": [
+    "results/skeleton_v3_r11/",
+    "交付_优化4_统计骨架与文字分离_v4.md"
+   ],
+   "results": "池 80 与采纳 11 的删除标记均为 0。未接入推断，无预测层面折外对比。API 0。",
+   "api_calls": 0,
+   "reflection": "清掉删除标记不等于数字符合原句。回填必须看种类数是否为整数、低和高是否落在两侧分布允许的位置、倍数示例是否被中位数之比替换。",
+   "next": "提交第 4 条修正给监督员核查。通过后再推进第 1 条解析失败分流，以及条目级真 P2 对背景判定。"
+  },
+  {
+   "time": "2026-12-16 01:07",
+   "version": "统计骨架 v3 r12",
+   "kind": "修正",
+   "title": "第 4 条按单位和「极高」「占优」含义再修正回填",
+   "summary": "r11 被打回后，回填增加单位后缀和原句含义检查。NC显著升高去掉 ×10^9/L，0.5 改为两侧 NC_SMRN 的 95% 分位 9.6；NC读数极高从 4.5 改为 95% 分位 13.0；显著占优从两侧中点 64.76% 改为 90% 分位 97.83%。相对 r11 只变这 3 处。",
+   "code": [
+    "code/stats_skeleton_v3.py"
+   ],
+   "outputs": [
+    "results/skeleton_v3_r12/",
+    "交付_优化4_统计骨架与文字分离_v5.md"
+   ],
+   "results": "删除标记仍为 0。正文 10^9 为 0。未接入推断，无预测层面折外对比。API 0。",
+   "api_calls": 0,
+   "reflection": "落在两侧中位数之间，不等于这个数还表示原句的单位和「极高」「占优」。",
+   "bad_cases": "N-A-4fc06745ca 曾把阴性对照序列数写成 ×10^9/L；N-R-e34c464dd8 曾把显著占优写成 64.76%。",
+   "next": "提交 r12 给监督员核查，同时把条目级真 P2 与背景的分级判定落到预测代码。"
+  },
+  {
+   "time": "2026-12-16 01:13",
+   "version": "条目级 P2 分级 r1",
+   "kind": "新结果",
+   "title": "同一病例多个已报 P2 的对侧折物种分级",
+   "summary": "对 E1 已报 P2 做 true_P2 / background / insufficient 分级。同一病例多个 P2 时，用对侧折物种经验和相对 p_any 去掉判为背景的较弱条目。参数只在对侧折选择。",
+   "code": [
+    "code/graded_p2_v3.py"
+   ],
+   "outputs": [
+    "results/graded_p2_r1/",
+    "交付_优化678_条目级P2分级_r1.md"
+   ],
+   "results": "训练集折外：4 类 612/1000 不变，整份菌名一致 436/1000 到 442/1000，P2 F1 0.4811 到 0.4773。严格与别名相同。API 0。",
+   "api_calls": 0,
+   "reflection": "去掉较弱的共报 P2 能减少多余报告，但也会去掉一部分真 P2，P2 F1 下降。",
+   "bad_cases": "去掉的 80 条中背景 57、金标准 P2 21、金标准 P1 被报成 P2 的 2。藤黄微球菌和奥斯陆莫拉菌的背景与真 P2 仍会一起被去掉。",
+   "next": "第 1 条还需把重试和失败单独记录接到推断，不能停在调用记录分流。"
+  },
+  {
+   "time": "2026-12-16 01:13",
+   "version": "解析状态分流 r1",
+   "kind": "核对",
+   "title": "第 1 条按调用记录分开按设计跳过与解析失败",
+   "summary": "v2 已保存预测 200 例。调用记录 139 例均解析成功。已调用但解析失败 0。路由前跳过 44。进入预测函数后未发请求却写成 PARSE_FAIL 的 17。按设计跳过合计 61。",
+   "code": [
+    "code/parse_status_v3.py"
+   ],
+   "outputs": [
+    "results/parse_status_r1/",
+    "交付_优化1_调用记录分流_r1.md"
+   ],
+   "results": "分流完成。重试一次和失败单独记录尚未接入推断。API 0。",
+   "api_calls": 0,
+   "reflection": "旧摘要里的 17 例 PARSE_FAIL 没有调用记录，不能当成已经调用后的解析失败。",
+   "next": "补上严格输出格式、失败重试一次、失败单独记录，并不再把未调用写成解析失败。"
+  },
+  {
+   "time": "2026-12-16 02:42",
+   "version": "条目级 P2 分级 r2",
+   "kind": "代码版本",
+   "title": "第 6、7、8 条 r2 代码已写入，尚未运行出结果",
+   "summary": "新增 code/graded_p2_v3_2.py（02:42 写入，语法检查通过）。按文件开头说明，相对 r1 有三处改动：物种经验表只用开发折，开发折打分时对本例留一，留出折不读留出折金标准；依据补上 SMRN/NC 比值、菌类型分层（细菌 G+/G-/其他、真菌、病毒、结核复合群等）和距检测最近一次的 CRP/PCT/IL-6；E1 整例判阴的病例中，弱 P2 候选也逐条判定，够证据时最多补报一条。drop/add 规则按菌类型分层，在开发折上坐标下降选择，并要求开发折病例级 4 类不低于 E1。",
+   "code": [
+    "code/graded_p2_v3_2.py"
+   ],
+   "outputs": [],
+   "results": "截至 2026-12-16 02:45（北京时间）没有该代码的产物目录，也没有交付文档，因此没有训练集折外前后对比数字。API 0。",
+   "api_calls": 0,
+   "reflection": "代码已落地但还没有运行结果，效果要等训练集折外产物出来后才能判断，这里不预估数字。",
+   "next": "运行 graded_p2_v3_2.py 生成新的产物目录，写出交付文档，再按训练集折外结果记录前后对比。"
+  },
+  {
+   "time": "2026-12-16 02:45",
+   "version": "条目级 P2 分级 r2b",
+   "kind": "代码版本",
+   "title": "r2 追加修改：炎症只取检测前读数，并记录全部选参过程",
+   "summary": "新增 code/graded_p2_v3_2b.py（02:45）。按文件开头说明，相对 r2：近窗炎症只取 diff_hours<=0（检测前或同时）中最接近检测的一次；把选参评估过的全部配置（含被 4 类地板拒绝的）写入 selection_trail.json；补报按金标准和菌类型分层计数；相对 E1 增加配对检验（4 类与整份一致用 McNemar，P2 F1 用按病例 bootstrap）。",
+   "code": [
+    "code/graded_p2_v3_2b.py"
+   ],
+   "outputs": [
+    "results/graded_p2_r2b_run.log"
+   ],
+   "results": "results/graded_p2_r2b_run.log 为空（0 字节），没有 r2b 的产物目录，因此没有运行结果数字。API 0。",
+   "api_calls": 0,
+   "reflection": "r2b 没有留下结果文件，随后出现的 r2c 在它基础上又加了医学合理性门控。",
+   "next": "以 r2c 的运行结果为准。"
+  },
+  {
+   "time": "2026-12-16 02:49",
+   "version": "条目级 P2 分级 r2c",
+   "kind": "新结果",
+   "title": "第 6、7、8 条 r2c 训练集折外结果：4 类与 P2 F1 下降",
+   "summary": "新增 code/graded_p2_v3_2c.py，在 r2b 基础上加医学合理性门控：结核复合群不作为背景清除；补报要求 SMRN/NC>=2，或 SMRN/NC>=1 且近窗炎症高。02:49 运行完成，产物在 results/graded_p2_r2c/。两折开发折上 4 类地板分别拒绝 49 和 55 个配置，医学门控各拒绝 198 个，记录的配置共 1550 个。",
+   "code": [
+    "code/graded_p2_v3_2c.py"
+   ],
+   "outputs": [
+    "results/graded_p2_r2c/",
+    "results/graded_p2_r2c_run.log"
+   ],
+   "results": "训练集折外，严格口径，相对 E1：4 类 612/1000 到 597/1000；整份菌名一致 436/1000 不变；P1 F1 0.7447 不变；P2 召回 299/703 到 264/703，P2 精确率 299/628 到 264/541，P2 F1 0.4811 到 0.4567。别名口径相同。去掉 97 条（背景 61、金标准 P2 36），补报 10 条（背景 9、金标准 P2 1）。配对检验：4 类新对旧错 19、旧对新错 34，McNemar p=0.0534；整份一致两侧各 25，p=1.0；P2 F1 差值 -0.0243，bootstrap 95% 区间 [-0.0416, -0.0083]。分级计数 insufficient 515、background 97、true_P2 26。API 0，未读测试集。尚无交付文档。",
+   "api_calls": 0,
+   "reflection": "开发折上的 4 类地板没有守住留出折：合并折外 4 类比 E1 少 15 例。去掉的条目里金标准 P2 占 36/97，补报的 10 条里 9 条是背景，两个方向都在伤害 P2。P2 F1 差值区间整体在 0 以下。",
+   "next": "写出 r2c 交付文档并提交监督员核查；在开发折内重新考虑去掉与补报规则，避免留出折 4 类下降。"
+  },
+  {
+   "time": "2026-12-16 02:57",
+   "version": "医学规则 med_r3_20261216（冻结）",
+   "kind": "规则冻结",
+   "title": "第 6、7、8 条 r3 前置：医学规则定稿落盘并冻结",
+   "summary": "新增 config/medical_rules.json（version med_r3_20261216，sha256 e7115b144e137558f42677ef330d652b42a42733c019879ab9d1ccf4ed131c24）。内容：不可删类型（结核复合群/NTM/寄生虫/病毒）与高危病原名单（只不删、不升级）；结核单独规则（≥1 条序列不删，NC>0 标疑似污染待复核，不用炎症）；常驻菌/试剂污染菌名单只禁止补报、不据此删除；补报仅限三类细菌层，需 (SMRN+1)/(NC+1)>=2、原始 SMRN>=5、NC<SMRN、近窗炎症支持，标签 P2_待结合临床；炎症窗口 [-24h,0]，PCT>=0.5 或三项中至少两项；缺失=未知。每条附出处，无法确认者写待补文献。r3 折外运行在此之后，跑完不再改规则。",
+   "code": [
+    "config/medical_rules.json",
+    "site/publish_v3.sh"
+   ],
+   "outputs": [],
+   "results": "仅规则冻结，尚无运行结果。",
+   "api_calls": 0,
+   "reflection": "r1/r2c 的医学问题来自规则由训练集反推；本轮改为先由医学定稿规则再跑。",
+   "next": "按冻结规则跑 r3 训练集折外。"
+  }
+ ]
 }
