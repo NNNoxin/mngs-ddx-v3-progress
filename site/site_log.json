@@ -319,6 +319,26 @@
    "api_calls": 0,
    "reflection": "r12 的取数方向没有按『检测当时医生能看到什么』处理，属于时序倒置；这次不是调阈值，是改数据可见性规则。『↑』标记不等于医学上炎症支持感染（本院 PCT 从 0.11 起标↑），以后凡涉炎症一律同时报医学阈值口径。",
    "next": "等监督员复核 r13；24h/48h 窗口请医学审核定稿；r3 的炎症取数沿用同一窗口规则。"
+  },
+  {
+   "time": "2026-12-16 03:10",
+   "version": "医学规则 med_r3b（冻结，零调参）",
+   "kind": "规则冻结",
+   "title": "第 6、7、8 条 r3：冻结前审计完成，规则 med_r3b 冻结",
+   "summary": "冻结前审计（code/audit_r3_prefreeze.py → results/graded_p2_r3/prefreeze/）：r2c 误删金标 P2 36 条逐例拆解（misdrop_36_audit.tsv），全部是皮肤/口咽常驻菌与近平滑念珠菌，SMRN/NC 与背景删除几乎不分；25 条是该例唯一或最强 P2。金标 P2_only 而 E1 判阴 124 例（141 条金标 P2）逐例归因（p2only_124_attribution.tsv），其中 115 条是常驻/试剂菌名单内的菌。据此写成 config/medical_rules_med_r3b_final.json（sha256 ）：删除需同时满足非最强 P2、SMRN<NC、炎症已知不支持、非 never_drop、非念珠菌等真菌；补报仅限排名第 1 的命名细菌、非名单、ratio>=2、SMRN>=5、NC<SMRN，炎症只作次要否决。零调参，规则冻结后再跑 r3 折外。med_r3（203232a）保留未改。",
+   "code": [
+    "config/medical_rules_med_r3b_final.json",
+    "code/medical_rules_r3.py",
+    "code/audit_r3_prefreeze.py",
+    "code/graded_p2_v3_3.py"
+   ],
+   "outputs": [
+    "results/graded_p2_r3/prefreeze/"
+   ],
+   "results": "规则设计依据（非评估）：该规则在 124 例上理论最多找回 2 条（FDMS0000649 鲍曼不动杆菌、FDMS0000862 嗜麦芽窄食单胞菌）；对 r2c 36 条误删可拦住 34 条。",
+   "api_calls": 0,
+   "reflection": "医生把大量常驻菌标为 P2，医学规则禁止补报这些菌，所以 P2 召回的上限被医学约束卡住，这是有意为之。",
+   "next": "运行 graded_p2_v3_3.py 训练集折外一次，跑完不改规则。"
   }
  ]
 }
