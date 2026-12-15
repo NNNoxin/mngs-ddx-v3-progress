@@ -480,6 +480,25 @@
    "api_calls": 0,
    "reflection": "results/e1_floor_guard_r2/ 在改代码失败的一次运行中被 r1 代码写出，不是 r2 结果，原样保留并在交付文说明；真正 r2 产物在 e1_floor_guard_r2_noinflam。去掉炎症后，A层仅靠 SMRN<NC 放行了18条金标P2，这类条目级误删要靠B层整体地板挡。",
    "next": "请监督员和医学审核判断是否补一条不依赖炎症的条目级证据；按排期在第5条之后交群核查。"
+  },
+  {
+   "time": "2026-12-16 03:19",
+   "version": "第5条确定性对照 r2 + 骨架 r15 按折拟合",
+   "kind": "新结果",
+   "title": "第5条 r2：按折切点的确定性笔记对照已落盘，仍不能作为笔记采纳依据",
+   "summary": "results/notes_contrast_r2/ 在 03:16 发布之后写出，03:18 的站点文件清单已列出这些文件，但进度记录尚未写明结果。code/notes_contrast_oof_v2.py 用 results/skeleton_v3_r15_perfold/ 的按折 fills：折0拟合（501例）只用于折1，高侧比值切点4.5、N-E低侧SMRN 3.1；折1拟合（499例）只用于折0，高侧比值3.5、低侧SMRN 2.0。去掉写死的 hi=4.5 / lo=3.0 回退。r15 两折 fills 分别为201条和200条。训练集两折折外：A（不给笔记）4类612/1000、exact 436/1000、P2 F1 0.4811；B（门禁6条）614/1000、exact 438/1000、P2 F1 0.4835，相对E1的4类 McNemar 新对2、E1对0，p=0.5，P2 F1 差值0.0024，bootstrap 95% CI [0.0, 0.0062]；C（门禁6条+NA）614/1000、exact 437/1000、P2 F1 0.4844，4类同样新对2、E1对0，p=0.5；仅NA 612/1000、exact 435/1000、P2 F1 0.4819。B 改动2例，C 改动4例。日志 R_noop=5000，N-E 标本类型规则跳过379。summary 的 caveat：确定性层，5/6条轴R笔记 noop，N-E标本类型规则跳过，不能作为笔记采纳依据。",
+   "code": [
+    "code/notes_contrast_oof_v2.py",
+    "code/stats_skeleton_v3_r15_perfold.py"
+   ],
+   "outputs": [
+    "results/notes_contrast_r2/summary.json",
+    "results/skeleton_v3_r15_perfold/"
+   ],
+   "results": "B 相对 E1：4类 612/1000→614/1000，exact 436/1000→438/1000，P2 F1 0.4811→0.4835，McNemar p=0.5。仍是确定性规则层，不作采纳依据。api_calls=0，未读测试集。API 累计 2515/3600。",
+   "api_calls": 0,
+   "reflection": "按折拟合修正了 r14 全量拟合的切点问题，但笔记多数仍未被执行，所以这次对照不能说明笔记本身有没有用。",
+   "next": "第5条改为逐条笔记在大模型推理层做给与不给的消融；先报调用数，孙米子批准前不调用。"
   }
  ]
 }
