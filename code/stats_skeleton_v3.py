@@ -438,7 +438,7 @@ def process_note(n2: dict, orig: dict, td) -> dict:
                                口径=_kou(mm, axis))
             records.append(rec)
 
-    semantic_changes = semantic_audit(records, {note['note_id']: texts})
+    semantic_changes = semantic_audit(records, {note['note_id']: texts}, note, td)
 
     # 重新渲染：按字段把 v2 的 MARK 依序替换
     by_field = collections.defaultdict(list)
@@ -462,6 +462,9 @@ def process_note(n2: dict, orig: dict, td) -> dict:
         if folds:
             ul = "；".join(sorted({f"「{r['uln_item']}」正常上限={fmt(r['train_uln'])}" for r in folds}))
             rendered[field] = rendered[field] + f"（训练集检验正常上限：{ul}；正常上限取该项目 status=正常 的最大值）"
+    for field, rs in by_field.items():
+        if any(r.get("unit_suffix_drop") for r in rs):
+            rendered[field] = re.sub(r"(×10\^9/L|x10\^9/L)", "", rendered[field])
     # 无法推导处若前面是比较符，改写成不残缺的描述
     for field, text in list(rendered.items()):
         rendered[field] = re.sub(r"\s*[<>≤≥]\s*\[训练集无法推导\]", "达到训练集可推导的水平[训练集无法推导：轴L两侧无一声金标准定义]", text)
@@ -494,7 +497,7 @@ def _num(x):
         return None
 
 
-def semantic_audit(records, texts_by_note):
+def semantic_audit(records, texts_by_note, note=None, td=None):
     """按原句语义检查每个程序回填值。只改 fill_train_derived。
     1) 倍数示例：保留原文举例倍数，不换成两侧中位数之比。
     2) 种类数（n_units）保持整数。
@@ -635,7 +638,41 @@ def semantic_audit(records, texts_by_note):
                 r["method"] = (r.get("method") or "") + f"；语义修正：原文高、低两侧是同一个分界，统一为 {target}"
                 changes.append({"note_id": nid, "field": r["field"], "raw": r["raw"],
                                 "before": before, "after": target, "rule": "同一分界保持一致"})
+    # 单位与「极高 / 显著占优」：不能只看是否落在两侧中位数之间。
+    sides = side_cases(note, td) if note is not None and td is not None else None
+    for r in records:
+        if r.get("action") != "fill_train_derived":
+            continue
+        ctx = r.get("context") or ""
+        if r.get("metric") == "cand_nc" and ("极高" in ctx or "显著升高" in ctx):
+            vals = metric_values(note, td, sides, "cand_nc") if sides is not None else None
+            pool = []
+            if vals:
+                pool = list(vals.get("side_A") or []) + list(vals.get("side_B") or [])
+            if not pool and td is not None:
+                pool = [v[1] for v in td.cand.values()]
+            q = quantile(pool, 0.95) if pool else None
+            if q is not None:
+                before = r["value"]
+                r["value"] = fmt(round(q, 2))
+                r["unit_suffix_drop"] = "×10^9/L"
+                r["method"] = (r.get("method") or "") + f"；语义修正：「极高/显著升高」的 NC 取本条两侧阴性对照序列数 NC_SMRN 的 95% 分位 {r['value']}，不是分离切点，并去掉血细胞计数单位 ×10^9/L"
+                changes.append({"note_id": r["note_id"], "field": r["field"], "raw": r["raw"],
+                                "before": before, "after": r["value"], "rule": "NC极高取高分位并核对单位"})
+        if r.get("metric") == "top_share" and "占优" in ctx:
+            vals = metric_values(note, td, sides, "top_share") if sides is not None else None
+            pool = []
+            if vals:
+                pool = list(vals.get("side_A") or []) + list(vals.get("side_B") or [])
+            q = quantile(pool, 0.90) if pool else None
+            if q is not None:
+                before = r["value"]
+                r["value"] = fmt(round(q, 2))
+                r["method"] = (r.get("method") or "") + f"；语义修正：「显著占优」取本条两侧最大单位占比的 90% 分位 {r['value']}%，不用两侧中位数的中点"
+                changes.append({"note_id": r["note_id"], "field": r["field"], "raw": r["raw"],
+                                "before": before, "after": r["value"], "rule": "显著占优取高分位"})
     return changes
+
 
 def rewrite_tb_rules(note, rendered, sides, td):
     """样本级规则方向与训练集相反时改写。只处理轴 C。"""
