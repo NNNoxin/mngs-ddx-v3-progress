@@ -1,0 +1,1001 @@
+study_id	TestHours	text_empty	umbilical_catheter	umbilical_catheter_hits	umbilical_catheter_negated	central_line_picc	central_line_picc_hits	central_line_picc_negated	preterm_lbw	preterm_lbw_hits	preterm_lbw_negated	mechanical_ventilation	mechanical_ventilation_hits	mechanical_ventilation_negated	parenteral_nutrition	parenteral_nutrition_hits	parenteral_nutrition_negated	late_onset_age	any_keyword	risk_positive
+FDMS0000002	74.5494444444445	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			True	True	True
+FDMS0000003	82.4747222222222	False	False			False			False			False			False			True	False	True
+FDMS0000004	30.1602777777778	False	False			False			False			False			False			False	False	False
+FDMS0000005	33.2208333333333	False	False			False			False			False			False			False	False	False
+FDMS0000007	28.4905555555556	False	False			False			False			False			False			False	False	False
+FDMS0000008	23.38	False	False			False			False			False			False			False	False	False
+FDMS0000009	12.7375	False	False			False			False			False			False			False	False	False
+FDMS0000012	68.7194444444445	False	False			False			False			False			False			False	False	False
+FDMS0000013	80.8016666666667	False	False			False			False			False			False			True	False	True
+FDMS0000015	27.5797222222222	False	False			False			False			False			False			False	False	False
+FDMS0000016	23.9702777777778	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0000018	46.6572222222222	False	False			False			True	入院诊断-病程录:低体重儿		False			False			False	True	True
+FDMS0000019	15.0986111111111	False	False			False			False			False			False			False	False	False
+FDMS0000020	97.2536111111111	False	False			False			False			False			False			True	False	True
+FDMS0000025	27.7427777777778	False	False			False			False			False			False			False	False	False
+FDMS0000027	30.5727777777778	False	False			False			False			False			False			False	False	False
+FDMS0000032	24.4533333333333	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000034	29.7847222222222	False	False			False			False			False			False			False	False	False
+FDMS0000035	55.2422222222222	False	False			False			False			False			False			False	False	False
+FDMS0000036	50.7822222222222	False	False			False			False			False			False			False	False	False
+FDMS0000038	25.0544444444445	False	False			False			False			False			False			False	False	False
+FDMS0000041	73.3147222222222	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			True	True	True
+FDMS0000042	23.1888888888889	False	False			False			False			False			False			False	False	False
+FDMS0000046	66.0391666666667	False	False			False			False			False			False			False	False	False
+FDMS0000047	27.8475	False	False			False			False			False			False			False	False	False
+FDMS0000054	22.9163888888889	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000055	17.6452777777778	False	False			False			False			False			False			False	False	False
+FDMS0000060	25.0758333333333	False	False			False			False			False			False			False	False	False
+FDMS0000062	97.9944444444445	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			True	True	True
+FDMS0000065	26.0322222222222	False	False			False			False			False			False			False	False	False
+FDMS0000068	16.8133333333333	False	False			False			False			False			False			False	False	False
+FDMS0000069	20.4858333333333	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0000073	45.84	False	False			False			False			False			False			False	False	False
+FDMS0000074	71.3505555555556	False	False			False			False			False			False			False	False	False
+FDMS0000075	73.5563888888889	False	False			False			False			False			False			True	False	True
+FDMS0000076	55.7097222222222	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000077	56.4266666666667	False	False			False			False			False			False			False	False	False
+FDMS0000080	23.5413888888889	False	False			False			True	入院诊断-病程录:低出生体重		False			False			False	True	True
+FDMS0000081	26.9344444444444	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000083	24.14	False	False			False			False			False			False			False	False	False
+FDMS0000084	19.6858333333333	False	False			False			False			False			False			False	False	False
+FDMS0000086	65.2380555555556	False	False			False			False			False			False			False	False	False
+FDMS0000088	10.1144444444444	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000090	53.3833333333333	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000091	18.5961111111111	False	False			False			False			False			False			False	False	False
+FDMS0000092	23.9108333333333	False	False			False			False			False			False			False	False	False
+FDMS0000095	21.1602777777778	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000096	40.6966666666667	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000097	22.6880555555556	False	False			False			False			False			False			False	False	False
+FDMS0000099	38.8558333333333	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000100	17.1313888888889	False	False			False			False			False			False			False	False	False
+FDMS0000101	18.0391666666667	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000104	27.3258333333333	False	False			False			False			False			False			False	False	False
+FDMS0000105	26.8133333333333	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0000108	55.7647222222222	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000113	20.7194444444444	False	False			False			False			False			False			False	False	False
+FDMS0000114	50.1966666666667	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000115	28.2144444444445	False	False			False			False			False			False			False	False	False
+FDMS0000118	59.6005555555556	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000121	74.6152777777778	False	False			False			True	入院诊断-病程录:早产		False			False			True	True	True
+FDMS0000123	27.8194444444444	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000127	101.2725	False	False			False			False			False			False			True	False	True
+FDMS0000128	23.7452777777778	False	False			False			False			False			False			False	False	False
+FDMS0000131	26.7147222222222	False	False			False			False			False			False			False	False	False
+FDMS0000132	21.1883333333333	False	False			False			False			False			False			False	False	False
+FDMS0000133	98.7475	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			True	True	True
+FDMS0000139	20.5719444444444	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000140	94.0625	False	False			False			False			False			False			True	False	True
+FDMS0000141	46.9966666666667	False	False			False			False			False			False			False	False	False
+FDMS0000142	20.6147222222222	False	False			False			False			False			False			False	False	False
+FDMS0000144	45.0725	False	False			False			False			False			False			False	False	False
+FDMS0000145	23.3419444444444	False	False			False			False			False			False			False	False	False
+FDMS0000146	13.1180555555556	False	False			False			False			False			False			False	False	False
+FDMS0000147	17.8880555555556	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000148	30.4483333333333	False	False			False			False			False			False			False	False	False
+FDMS0000149	40.0055555555556	False	False			False			True	主诉:早产;入院诊断-病程录:低体重儿;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000151	24.3608333333333	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000154	95.0238888888889	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			True	True	True
+FDMS0000155	50.8727777777778	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000156	22.6394444444444	False	False			False			False			False			False			False	False	False
+FDMS0000159	27.0408333333333	False	False			False			False			False			False			False	False	False
+FDMS0000162	123.0425	False	False			False			False			False			False			True	False	True
+FDMS0000164	16.4280555555556	False	False			False			False			False			False			False	False	False
+FDMS0000166	95.8886111111111	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			True	True	True
+FDMS0000168	76.9772222222222	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			True	True	True
+FDMS0000169	83.1983333333333	False	False			False			True	主诉:早产;入院诊断-病程录:早产		False			False			True	True	True
+FDMS0000170	30.9413888888889	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000172	23.7775	False	False			False			False			False			False			False	False	False
+FDMS0000174	15.8705555555556	False	False			False			False			False			False			False	False	False
+FDMS0000176	71.5083333333334	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0000177	73.775	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			True	True	True
+FDMS0000178	41.5172222222222	False	False			False			False			False			False			False	False	False
+FDMS0000179	11.3508333333333	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000181	20.5083333333333	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000182	28.7975	False	False			False			False			False			False			False	False	False
+FDMS0000183	36.0316666666667	False	False			False			False			False			False			False	False	False
+FDMS0000188	21.4561111111111	False	False			False			False			False			False			False	False	False
+FDMS0000189	29.5755555555556	False	False			False			False			False			False			False	False	False
+FDMS0000192	57.7975	False	False			False			False			False			False			False	False	False
+FDMS0000194	38.5708333333333	False	False			False			False			False			False			False	False	False
+FDMS0000196	31.7044444444444	False	False			False			False			False			False			False	False	False
+FDMS0000197	15.0541666666667	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000203	74.6088888888889	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			True	True	True
+FDMS0000207	31.0675	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0000209	21.1402777777778	False	False			False			False			False			False			False	False	False
+FDMS0000213	24.7086111111111	False	False			False			False			False			False			False	False	False
+FDMS0000216	27.4555555555556	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重		False			False			False	True	True
+FDMS0000217	50.0997222222222	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000218	24.2186111111111	False	False			False			False			False			False			False	False	False
+FDMS0000221	97.4063888888889	False	False			False			False			False			False			True	False	True
+FDMS0000223	70.015	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000224	125.87	False	False			False			False			False			False			True	False	True
+FDMS0000225	26.9975	False	False			False			False			False			False			False	False	False
+FDMS0000227	26.8297222222222	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000229	96.3652777777778	False	False			False			False			False			False			True	False	True
+FDMS0000231	24.9386111111111	False	False			False			False			False			False			False	False	False
+FDMS0000232	76.65	False	False			False			False			False			False			True	False	True
+FDMS0000233	72.7436111111111	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			True	True	True
+FDMS0000239	22.4277777777778	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000240	9.82722222222222	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000242	26.1297222222222	False	False			False			False			False			False			False	False	False
+FDMS0000243	21.74	False	False			False			False			False			False			False	False	False
+FDMS0000245	39.8877777777778	False	False			False			False			False			False			False	False	False
+FDMS0000246	21.7219444444444	False	False			False			False			False			False			False	False	False
+FDMS0000248	12.2183333333333	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000249	47.5813888888889	False	False			False			False			False			False			False	False	False
+FDMS0000250	30.1497222222222	False	False			False			False			False			False			False	False	False
+FDMS0000251	20.435	False	False			False			False			False			False			False	False	False
+FDMS0000252	25.7413888888889	False	False			False			False			False			False			False	False	False
+FDMS0000254	118.278055555556	False	False			False			False			False			False			True	False	True
+FDMS0000255	26.5861111111111	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000256	12.7880555555556	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000258	38.3244444444445	False	False			False			False			False			False			False	False	False
+FDMS0000259	70.6525	False	False			False			False			False			False			False	False	False
+FDMS0000260	20.4630555555556	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000261	55.8958333333333	False	False			False			False			False			False			False	False	False
+FDMS0000262	22.8063888888889	False	False			False			False			False			False			False	False	False
+FDMS0000263	25.8772222222222	False	False			False			False			False			False			False	False	False
+FDMS0000264	21.1	False	False			False			False			False			False			False	False	False
+FDMS0000268	23.1519444444445	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000272	44.7455555555556	False	False			False			False			False			False			False	False	False
+FDMS0000273	80.6022222222222	False	False			False			False			False			False			True	False	True
+FDMS0000274	22.6586111111111	False	False			False			False			False			False			False	False	False
+FDMS0000275	20.4625	False	False			False			False			False			False			False	False	False
+FDMS0000277	29.2261111111111	False	False			False			False			False			False			False	False	False
+FDMS0000278	27.1791666666667	False	False			False			False			False			False			False	False	False
+FDMS0000279	15.1138888888889	False	False			False			False			False			False			False	False	False
+FDMS0000280	35.0983333333333	False	False			False			False			False			False			False	False	False
+FDMS0000281	13.9266666666667	False	False			False			False			False			False			False	False	False
+FDMS0000282	27.8041666666667	False	False			False			False			False			False			False	False	False
+FDMS0000283	18.8802777777778	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000284	29.845	False	False			False			False			False			False			False	False	False
+FDMS0000287	12.9888888888889	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000289	22.0880555555556	False	False			False			False			False			False			False	False	False
+FDMS0000290	38.4369444444444	False	False			False			False			False			False			False	False	False
+FDMS0000291	21.8755555555556	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000293	91.9983333333333	False	False			False			False			False			False			True	False	True
+FDMS0000295	53.2413888888889	False	False			False			False			False			False			False	False	False
+FDMS0000296	9.66944444444444	False	False			False			False			False			False			False	False	False
+FDMS0000297	8.5975	False	False			False			True	主诉:早产;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000298	11.1441666666667	False	False			False			False			False			False			False	False	False
+FDMS0000301	28.0988888888889	True	False			False			False			False			False			False	False	False
+FDMS0000302	54.9680555555556	False	False			False			False			False			False			False	False	False
+FDMS0000304	18.43	False	False			False			False			False			False			False	False	False
+FDMS0000309	21.3472222222222	False	False			False			False			False			False			False	False	False
+FDMS0000313	47.3811111111111	False	False			False			False			False			False			False	False	False
+FDMS0000316	46.2266666666667	False	False			False			False			False			False			False	False	False
+FDMS0000318	66.95	False	False			False			False			False			False			False	False	False
+FDMS0000319	34.7494444444444	False	False			False			False			False			False			False	False	False
+FDMS0000320	46.6727777777778	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000322	9.91444444444445	False	False			False			True	主诉:早产;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000325	21.9547222222222	False	False			False			False			False			False			False	False	False
+FDMS0000329	25.0405555555556	False	False			False			False			False			False			False	False	False
+FDMS0000330	16.1541666666667	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000332	57.9933333333333	False	False			False			False			False			False			False	False	False
+FDMS0000334	32.0788888888889	False	False			False			False			False			False			False	False	False
+FDMS0000335	21.6513888888889	False	False			False			False			False			False			False	False	False
+FDMS0000337	105.621944444444	False	False			False			False			False			False			True	False	True
+FDMS0000340	28.7188888888889	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000343	56.3244444444445	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000344	23.8666666666667	False	False			False			False			False			False			False	False	False
+FDMS0000346	22.0302777777778	False	False			False			False			False			False			False	False	False
+FDMS0000348	23.8288888888889	False	False			False			False			False			False			False	False	False
+FDMS0000350	25.1466666666667	False	False			False			False			False			False			False	False	False
+FDMS0000351	11.1472222222222	False	False			False			False			False			False			False	False	False
+FDMS0000352	164.666944444445	False	False			False			False			False			False			True	False	True
+FDMS0000354	9.45361111111111	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000356	16.1461111111111	False	False			False			False			False			False			False	False	False
+FDMS0000359	16.5863888888889	False	False			False			False			False			False			False	False	False
+FDMS0000360	18.5988888888889	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000361	29.5477777777778	False	False			False			False			False			False			False	False	False
+FDMS0000362	19.515	False	False			False			False			False			False			False	False	False
+FDMS0000363	21.5869444444444	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0000365	27.4425	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000366	95.2919444444444	False	False			False			True	主诉:早产;入院诊断-病程录:早产		False			False			True	True	True
+FDMS0000370	32.3508333333333	False	False			False			False			False			False			False	False	False
+FDMS0000371	9.27305555555555	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0000372	28.6808333333333	False	False			False			False			False			False			False	False	False
+FDMS0000373	14.4238888888889	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0000374	14.3847222222222	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000375	11.1544444444444	False	False			False			False			False			False			False	False	False
+FDMS0000378	21.3758333333333	False	False			False			False			False			False			False	False	False
+FDMS0000382	17.9847222222222	False	False			False			False			False			False			False	False	False
+FDMS0000383	22.6891666666667	False	False			False			False			False			False			False	False	False
+FDMS0000384	22.0775	False	False			False			False			False			False			False	False	False
+FDMS0000385	31.5255555555556	False	False			False			False			False			False			False	False	False
+FDMS0000387	27.2797222222222	False	False			False			False			False			False			False	False	False
+FDMS0000390	22.9741666666667	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000391	22.9911111111111	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000394	80.5486111111111	False	False			False			False			False			False			True	False	True
+FDMS0000395	78.2580555555556	False	False			False			False			False			False			True	False	True
+FDMS0000396	33.5816666666667	False	False			False			False			False			False			False	False	False
+FDMS0000397	21.0336111111111	False	False			False			False			False			False			False	False	False
+FDMS0000398	62.0222222222222	False	False			False			False			False			False			False	False	False
+FDMS0000399	34.1561111111111	False	False			False			False			False			False			False	False	False
+FDMS0000400	20.5494444444444	False	False			False			False			False			False			False	False	False
+FDMS0000405	13.1766666666667	False	False			False			False			False			False			False	False	False
+FDMS0000407	21.6377777777778	False	False			False			False			False			False			False	False	False
+FDMS0000409	13.7238888888889	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000410	79.3875	False	False			False			False			False			False			True	False	True
+FDMS0000413	35.0225	False	False			False			False			False			False			False	False	False
+FDMS0000414	126.003888888889	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			True	True	True
+FDMS0000416	40.9433333333333	False	False			False			False			False			False			False	False	False
+FDMS0000419	24.7155555555556	False	False			False			False			False			False			False	False	False
+FDMS0000421	27.4244444444444	False	False			False			True	主诉:早产;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000422	22.845	False	False			False			False			False			False			False	False	False
+FDMS0000423	47.8388888888889	False	False			False			False			False			False			False	False	False
+FDMS0000424	23.5527777777778	False	False			False			False			False			False			False	False	False
+FDMS0000425	24.6269444444444	False	False			False			False			False			False			False	False	False
+FDMS0000426	15.8016666666667	False	False			False			False			False			False			False	False	False
+FDMS0000429	24.3369444444444	False	False			False			False			False			False			False	False	False
+FDMS0000430	13.3980555555556	False	False			False			False			False			False			False	False	False
+FDMS0000431	12.9852777777778	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000433	19.7669444444444	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000434	17.9277777777778	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000436	17.9944444444444	False	False			False			False			False			False			False	False	False
+FDMS0000437	21.495	False	False			False			False			False			False			False	False	False
+FDMS0000438	17.9630555555556	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000439	16.1866666666667	False	False			False			False			False			False			False	False	False
+FDMS0000440	26.1747222222222	False	False			False			False			False			False			False	False	False
+FDMS0000441	33.6561111111111	False	False			False			False			False			False			False	False	False
+FDMS0000442	49.2122222222222	False	False			False			False			False			False			False	False	False
+FDMS0000443	20.0644444444444	False	False			False			False			False			False			False	False	False
+FDMS0000445	23.5697222222222	False	False			False			False			False			False			False	False	False
+FDMS0000446	68.9633333333334	False	False			False			False			False			False			False	False	False
+FDMS0000447	26.975	False	False			False			False			False			False			False	False	False
+FDMS0000448	31.0136111111111	False	False			False			False			False			False			False	False	False
+FDMS0000451	98.5938888888889	False	False			False			False			False			False			True	False	True
+FDMS0000452	11.0883333333333	False	False			False			True	入院诊断-病程录:低体重儿		False			False			False	True	True
+FDMS0000453	56.3383333333333	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000454	11.0436111111111	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000456	26.6141666666667	False	False			False			False			False			False			False	False	False
+FDMS0000457	23.4452777777778	False	False			False			False			False			False			False	False	False
+FDMS0000458	24.0538888888889	False	False			False			False			False			False			False	False	False
+FDMS0000459	31.4197222222222	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000461	28.3236111111111	False	False			False			False			False			False			False	False	False
+FDMS0000462	26.6861111111111	False	False			False			False			False			False			False	False	False
+FDMS0000463	22.8791666666667	False	False			False			False			True	主诉:气管插管		False			False	True	True
+FDMS0000465	14.5766666666667	False	False			False			False			False			False			False	False	False
+FDMS0000466	17.0011111111111	False	False			False			False			False			False			False	False	False
+FDMS0000467	29.7375	False	False			False			False			False			False			False	False	False
+FDMS0000469	14.3658333333333	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000471	100.634444444444	False	False			False			True	主诉:早产;入院诊断-病程录:早产		False			False			True	True	True
+FDMS0000474	27.7627777777778	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000476	28.7886111111111	False	False			False			False			False			False			False	False	False
+FDMS0000477	27.4397222222222	False	False			False			False			False			False			False	False	False
+FDMS0000478	13.7913888888889	False	False			False			False			False			False			False	False	False
+FDMS0000479	32.7197222222222	False	False			False			False			False			False			False	False	False
+FDMS0000480	27.9402777777778	False	False			False			True	主诉:早产;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000481	10.8919444444444	False	False			False			False			False			False			False	False	False
+FDMS0000482	80.0333333333333	False	False			False			False			False			False			True	False	True
+FDMS0000483	53.5886111111111	False	False			False			False			False			False			False	False	False
+FDMS0000484	22.9791666666667	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000485	11.8338888888889	False	False			False			False			False			False			False	False	False
+FDMS0000488	9.40666666666667	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000490	9.47444444444444	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000491	9.55777777777778	False	False			False			False			False			False			False	False	False
+FDMS0000492	10.8522222222222	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000494	10.0944444444444	False	False			False			False			False			False			False	False	False
+FDMS0000495	10.51	False	False			False			False			False			False			False	False	False
+FDMS0000496	30.6138888888889	False	False			False			False			False			False			False	False	False
+FDMS0000499	35.7727777777778	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000500	24.5447222222222	False	False			False			False			False			False			False	False	False
+FDMS0000501	21.6477777777778	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000502	17.8955555555556	False	False			False			False			False			False			False	False	False
+FDMS0000504	25.8430555555556	False	False			False			False			False			False			False	False	False
+FDMS0000508	22.5036111111111	False	False			False			False			False			False			False	False	False
+FDMS0000509	31.3830555555556	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0000512	35.8794444444445	False	False			False			False			False			False			False	False	False
+FDMS0000513	22.0647222222222	False	False			False			False			False			False			False	False	False
+FDMS0000514	23.1177777777778	False	False			False			False			False			False			False	False	False
+FDMS0000515	18.66	False	False			False			False			False			False			False	False	False
+FDMS0000517	10.7869444444444	False	False			False			False			False			False			False	False	False
+FDMS0000518	17.1002777777778	False	False			False			False			False			False			False	False	False
+FDMS0000519	15.9286111111111	False	False			False			False			False			False			False	False	False
+FDMS0000520	15.0672222222222	False	False			False			False			False			False			False	False	False
+FDMS0000521	23.8369444444444	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000522	14.8766666666667	False	False			False			False			False			False			False	False	False
+FDMS0000523	11.9313888888889	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000524	49.6313888888889	False	False			False			False			False			False			False	False	False
+FDMS0000526	12.4869444444445	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000527	53.5911111111111	False	False			False			False			False			False			False	False	False
+FDMS0000528	9.50666666666667	False	False			False			False			False			False			False	False	False
+FDMS0000530	147.230555555556	False	False			False			False			False			False			True	False	True
+FDMS0000531	10.4708333333333	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		True	主诉:呼吸机		False			False	True	True
+FDMS0000536	21.5155555555556	False	False			False			False			False			False			False	False	False
+FDMS0000537	16.1405555555556	False	False			False			False			False			False			False	False	False
+FDMS0000538	14.0652777777778	False	False			False			False			False			False			False	False	False
+FDMS0000539	15.5922222222222	False	False			False			False			False			False			False	False	False
+FDMS0000542	11.8811111111111	False	False			False			False			False			False			False	False	False
+FDMS0000543	44.7261111111111	False	False			False			False			False			False			False	False	False
+FDMS0000546	21.4972222222222	False	False			False			False			False			False			False	False	False
+FDMS0000549	23.2172222222222	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0000550	44.3636111111111	False	False			False			False			False			False			False	False	False
+FDMS0000551	19.3888888888889	False	False			False			False			False			False			False	False	False
+FDMS0000552	23.8638888888889	False	False			False			False			False			False			False	False	False
+FDMS0000553	9.75472222222222	False	False			False			False			False			False			False	False	False
+FDMS0000554	24.2463888888889	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000556	24.9875	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000557	24.4580555555556	False	False			False			False			False			False			False	False	False
+FDMS0000558	120.889722222222	False	False			False			False			False			False			True	False	True
+FDMS0000559	21.1577777777778	False	False			False			False			False			False			False	False	False
+FDMS0000560	10.3	False	False			False			False			False			False			False	False	False
+FDMS0000562	77.6288888888889	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			True	True	True
+FDMS0000563	10.6677777777778	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		True	主诉:呼吸机		False			False	True	True
+FDMS0000565	10.1936111111111	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000567	13.8711111111111	False	False			False			False			False			False			False	False	False
+FDMS0000569	47.9619444444445	False	False			False			False			False			False			False	False	False
+FDMS0000570	13.0133333333333	False	False			False			False			False			False			False	False	False
+FDMS0000572	61.4008333333333	False	False			False			False			False			False			False	False	False
+FDMS0000573	42.9652777777778	False	False			False			False			False			False			False	False	False
+FDMS0000574	45.3036111111111	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000575	48.0441666666667	False	False			False			False			False			False			False	False	False
+FDMS0000577	18.8411111111111	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000578	19.0694444444444	False	False			False			False			False			False			False	False	False
+FDMS0000580	22.1808333333333	False	False			False			False			False			False			False	False	False
+FDMS0000583	27.3941666666667	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0000584	25.1722222222222	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000585	14.6361111111111	False	False			False			False			False			False			False	False	False
+FDMS0000588	25.8097222222222	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000589	22.8997222222222	False	False			False			False			False			False			False	False	False
+FDMS0000590	23.2586111111111	False	False			False			False			False			False			False	False	False
+FDMS0000591	18.2038888888889	False	False			False			False			False			False			False	False	False
+FDMS0000592	32.8052777777778	False	False			False			False			False			False			False	False	False
+FDMS0000593	12.0827777777778	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000594	23.9144444444445	False	False			False			False			False			False			False	False	False
+FDMS0000596	24.0752777777778	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000597	10.8002777777778	False	False			False			False			False			False			False	False	False
+FDMS0000598	15.0361111111111	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000599	15.9352777777778	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000600	22.4813888888889	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000601	15.5672222222222	False	False			False			False			False			False			False	False	False
+FDMS0000602	20.6027777777778	False	False			False			True	入院诊断-病程录:低体重儿		False			False			False	True	True
+FDMS0000603	21.7319444444444	False	False			False			False			False			False			False	False	False
+FDMS0000604	24.1622222222222	False	False			False			False			False			False			False	False	False
+FDMS0000605	22.2961111111111	False	False			False			False			False			False			False	False	False
+FDMS0000610	9.36638888888889	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000611	16.1955555555556	False	False			False			False			False			False			False	False	False
+FDMS0000613	18.8722222222222	False	False			False			False			False			False			False	False	False
+FDMS0000615	9.92611111111111	False	False			False			False			False			False			False	False	False
+FDMS0000616	15.1494444444444	False	False			False			False			False			False			False	False	False
+FDMS0000617	17.4277777777778	False	False			False			False			False			False			False	False	False
+FDMS0000618	12.8377777777778	False	False			False			False			False			False			False	False	False
+FDMS0000620	92.2502777777778	False	False			False			False			False			False			True	False	True
+FDMS0000622	12.6330555555556	False	False			False			False			False			False			False	False	False
+FDMS0000624	25.1788888888889	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000625	14.1697222222222	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000627	9.92194444444444	False	False			False			False			False			False			False	False	False
+FDMS0000628	24.6969444444444	False	False			False			False			False			False			False	False	False
+FDMS0000632	145.715	False	False			False			False			False			False			True	False	True
+FDMS0000633	23.1769444444444	False	False			False			False			False			False			False	False	False
+FDMS0000634	25.0130555555556	False	False			False			False			False			False			False	False	False
+FDMS0000635	30.9788888888889	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000636	22.1075	False	False			False			False			False			False			False	False	False
+FDMS0000639	41.7411111111111	False	False			False			False			False			False			False	False	False
+FDMS0000641	10.6238888888889	False	False			False			False			False			False			False	False	False
+FDMS0000642	18.8677777777778	False	False			False			False			False			False			False	False	False
+FDMS0000644	24.8291666666667	False	False			False			False			False			False			False	False	False
+FDMS0000646	12.5497222222222	False	False			False			False			False			False			False	False	False
+FDMS0000648	32.2288888888889	False	False			False			False			False			False			False	False	False
+FDMS0000649	10.2677777777778	False	False			False			False			False			False			False	False	False
+FDMS0000652	51.4052777777778	False	False			False			False			False			False			False	False	False
+FDMS0000656	27.7155555555556	False	False			False			False			False			False			False	False	False
+FDMS0000657	31.2088888888889	False	False			False			False			False			False			False	False	False
+FDMS0000661	31.9469444444444	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000663	46.9447222222222	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000666	22.7694444444445	False	False			False			False			False			False			False	False	False
+FDMS0000667	26.4875	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000669	30.2013888888889	False	False			False			False			False			False			False	False	False
+FDMS0000673	45.6152777777778	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000674	11.0136111111111	False	False			False			False			False			False			False	False	False
+FDMS0000676	29.6877777777778	False	False			False			False			False			False			False	False	False
+FDMS0000678	22.7180555555556	False	False			False			False			False			False			False	False	False
+FDMS0000679	89.7311111111111	False	False			False			True	入院诊断-病程录:早产		False			False			True	True	True
+FDMS0000680	12.4313888888889	False	False			False			False			False			False			False	False	False
+FDMS0000685	16.1583333333333	False	False			False			False			False			False			False	False	False
+FDMS0000686	21.8844444444444	False	False			False			False			False			False			False	False	False
+FDMS0000687	71.0355555555556	False	False			False			False			False			False			False	False	False
+FDMS0000688	29.4319444444444	False	False			False			False			False			False			False	False	False
+FDMS0000689	8.64444444444444	False	False			False			False			False			False			False	False	False
+FDMS0000690	28.0966666666667	False	False			False			False			False			False			False	False	False
+FDMS0000692	18.5713888888889	False	False			False			False			False			False			False	False	False
+FDMS0000693	26.3	False	False			False			False			False			False			False	False	False
+FDMS0000694	21.8536111111111	False	False			False			False			False			False			False	False	False
+FDMS0000695	31.9711111111111	False	False			False			False			False			False			False	False	False
+FDMS0000696	18.0527777777778	False	False			False			False			False			False			False	False	False
+FDMS0000697	10.5472222222222	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000698	24.2044444444444	False	False			False			False			False			False			False	False	False
+FDMS0000700	148.727777777778	False	False			False			True	入院诊断-病程录:低体重儿		False			False			True	True	True
+FDMS0000702	10.1488888888889	False	False			False			False			False			False			False	False	False
+FDMS0000703	68.1736111111111	False	False			False			False			False			False			False	False	False
+FDMS0000705	119.458055555556	False	False			False			False			False			False			True	False	True
+FDMS0000708	15.3155555555556	False	False			False			False			False			False			False	False	False
+FDMS0000711	16.5672222222222	False	False			False			False			False			False			False	False	False
+FDMS0000712	21.8669444444445	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000713	21.8877777777778	False	False			False			False			False			False			False	False	False
+FDMS0000714	29.7094444444444	False	False			False			False			False			False			False	False	False
+FDMS0000715	24.2736111111111	False	False			False			False			False			False			False	False	False
+FDMS0000716	24.0152777777778	False	False			False			False			False			False			False	False	False
+FDMS0000720	14.7027777777778	False	False			False			False			False			False			False	False	False
+FDMS0000725	17.3419444444444	False	False			False			False			False			False			False	False	False
+FDMS0000729	23.6777777777778	False	False			False			False			False			False			False	False	False
+FDMS0000731	10.8366666666667	False	False			False			False			False			False			False	False	False
+FDMS0000732	18.5061111111111	False	False			False			False			False			False			False	False	False
+FDMS0000736	24.1469444444444	False	False			False			False			False			False			False	False	False
+FDMS0000738	9.55888888888889	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000739	16.8841666666667	False	False			False			False			False			False			False	False	False
+FDMS0000743	13.1513888888889	False	False			False			False			False			False			False	False	False
+FDMS0000744	13.3661111111111	False	False			False			False			False			False			False	False	False
+FDMS0000745	22.7475	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000746	27.9980555555556	False	False			False			True	主诉:早产;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000747	21.1713888888889	False	False			False			False			False			False			False	False	False
+FDMS0000748	18.9963888888889	False	False			False			False			False			False			False	False	False
+FDMS0000749	19.0886111111111	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000751	40.7347222222222	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000752	10.6861111111111	False	False			False			False			False			False			False	False	False
+FDMS0000755	25.6030555555556	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000761	74.3091666666667	False	False			False			False			False			False			True	False	True
+FDMS0000762	15.6644444444445	False	False			False			False			False			False			False	False	False
+FDMS0000764	25.3058333333333	False	False			False			False			False			False			False	False	False
+FDMS0000765	11.0775	False	False			False			False			False			False			False	False	False
+FDMS0000767	12.6547222222222	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000771	23.1527777777778	False	False			False			False			False			False			False	False	False
+FDMS0000772	32.1841666666667	False	False			False			False			False			False			False	False	False
+FDMS0000773	83.2491666666667	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			True	True	True
+FDMS0000775	25.6441666666667	False	False			False			False			False			False			False	False	False
+FDMS0000776	51.1333333333333	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000778	11.3216666666667	False	False			False			False			False			False			False	False	False
+FDMS0000779	23.595	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0000780	26.5702777777778	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0000781	18.2227777777778	False	False			False			False			False			False			False	False	False
+FDMS0000782	21.3658333333333	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000783	13.3975	False	False			False			True	主诉:早产;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000784	12.8491666666667	False	False			False			False			False			False			False	False	False
+FDMS0000785	57.2066666666667	False	False			False			False			False			False			False	False	False
+FDMS0000787	36.5608333333333	False	False			False			False			False			False			False	False	False
+FDMS0000788	95.5772222222222	False	False			False			False			False			False			True	False	True
+FDMS0000789	95.5786111111111	False	False			False			False			False			False			True	False	True
+FDMS0000791	23.2469444444444	False	False			False			False			False			False			False	False	False
+FDMS0000792	11.545	False	False			False			False			False			False			False	False	False
+FDMS0000794	20.1336111111111	False	False			False			False			False			False			False	False	False
+FDMS0000797	21.5413888888889	False	False			False			False			False			False			False	False	False
+FDMS0000798	9.42527777777778	False	False			False			False			False			False			False	False	False
+FDMS0000799	10.3563888888889	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000807	77.4111111111111	False	False			False			False			False			False			True	False	True
+FDMS0000810	22.7488888888889	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000814	13.4408333333333	False	False			False			False			False			False			False	False	False
+FDMS0000816	54.8252777777778	False	False			False			False			False			False			False	False	False
+FDMS0000817	143.228888888889	False	False			False			False			False			False			True	False	True
+FDMS0000820	145.467222222222	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			True	True	True
+FDMS0000822	24.6766666666667	False	False			False			False			False			False			False	False	False
+FDMS0000824	57.2066666666667	False	False			False			False			False			False			False	False	False
+FDMS0000825	30.6919444444445	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000828	18.7886111111111	False	False			False			False			False			False			False	False	False
+FDMS0000830	22.5508333333333	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000832	76.6522222222222	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:极低出生体重		False			False			True	True	True
+FDMS0000835	10.5158333333333	False	False			False			False			False			False			False	False	False
+FDMS0000836	22.0708333333333	False	False			False			False			False			False			False	False	False
+FDMS0000838	31.215	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000840	22.4686111111111	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000841	33.2444444444445	False	False			False			False			False			False			False	False	False
+FDMS0000842	22.5675	False	False			False			False			False			False			False	False	False
+FDMS0000843	23.8155555555556	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0000844	51.2033333333333	False	False			False			False			False			False			False	False	False
+FDMS0000846	73.6230555555556	False	False			False			False			False			False			True	False	True
+FDMS0000847	26.0247222222222	False	False			False			False			False			False			False	False	False
+FDMS0000850	24.7444444444444	False	False			False			False			False			False			False	False	False
+FDMS0000851	25.0941666666667	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000852	26.9136111111111	False	False			False			False			False			False			False	False	False
+FDMS0000853	106.809444444444	False	False			False			False			False			False			True	False	True
+FDMS0000854	11.6794444444444	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000855	26.4936111111111	False	False			False			False			False			False			False	False	False
+FDMS0000857	53.2961111111111	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000859	25.2447222222222	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0000860	165.826388888889	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			True	True	True
+FDMS0000862	29.3552777777778	False	False			False			False			False			False			False	False	False
+FDMS0000864	24.5530555555556	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000869	12.1319444444444	False	False			False			False			False			False			False	False	False
+FDMS0000872	37.0	False	False			False			False			False			False			False	False	False
+FDMS0000873	22.7813888888889	False	False			False			False			False			False			False	False	False
+FDMS0000877	26.0275	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000878	18.5427777777778	False	False			False			False			False			False			False	False	False
+FDMS0000879	21.7519444444444	False	False			False			False			False			False			False	False	False
+FDMS0000881	9.21638888888889	False	False			False			False			False			False			False	False	False
+FDMS0000884	10.0777777777778	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000887	11.2327777777778	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000889	25.9655555555556	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000890	21.1244444444445	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000892	14.6352777777778	False	False			False			False			False			False			False	False	False
+FDMS0000893	17.9155555555556	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000894	27.5902777777778	False	False			False			False			False			False			False	False	False
+FDMS0000895	22.2705555555556	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000896	26.0816666666667	False	False			False			False			False			False			False	False	False
+FDMS0000897	22.7791666666667	False	False			False			False			False			False			False	False	False
+FDMS0000903	45.2	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000904	18.66	False	False			False			False			False			False			False	False	False
+FDMS0000907	18.1388888888889	False	False			False			False			False			False			False	False	False
+FDMS0000908	16.7016666666667	False	False			False			False			False			False			False	False	False
+FDMS0000909	82.0536111111111	False	False			False			False			False			False			True	False	True
+FDMS0000911	20.4219444444445	False	False			False			False			False			False			False	False	False
+FDMS0000913	19.9969444444444	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0000915	52.4013888888889	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000916	50.1108333333333	False	False			False			True	入院诊断-病程录:低体重儿		False			False			False	True	True
+FDMS0000917	12.5991666666667	False	False			False			False			False			False			False	False	False
+FDMS0000918	70.8794444444445	False	False			False			False			False			False			False	False	False
+FDMS0000919	10.5022222222222	False	False			False			True	主诉:早产;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000921	38.9525	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000923	25.2030555555556	False	False			False			False			False			False			False	False	False
+FDMS0000925	22.2188888888889	False	False			False			False			False			False			False	False	False
+FDMS0000926	10.3133333333333	False	False			False			False			False			False			False	False	False
+FDMS0000927	10.7525	False	False			False			False			False			False			False	False	False
+FDMS0000928	24.28	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000929	24.3252777777778	False	False			False			False			False			False			False	False	False
+FDMS0000930	23.8080555555556	False	False			False			False			False			False			False	False	False
+FDMS0000931	28.0916666666667	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000932	20.6191666666667	False	False			False			False			False			False			False	False	False
+FDMS0000934	54.0138888888889	False	False			False			False			False			False			False	False	False
+FDMS0000936	24.5875	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0000937	24.3577777777778	False	False			False			False			False			False			False	False	False
+FDMS0000941	11.6469444444445	False	False			False			True	主诉:早产;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000942	12.3008333333333	False	False			False			False			False			False			False	False	False
+FDMS0000943	79.0636111111111	False	False			False			False			False			False			True	False	True
+FDMS0000944	24.1619444444444	False	False			False			False			False			False			False	False	False
+FDMS0000945	21.6622222222222	False	False			False			False			False			False			False	False	False
+FDMS0000946	20.3802777777778	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000949	49.3108333333333	False	False			False			False			False			False			False	False	False
+FDMS0000954	25.2388888888889	False	False			False			False			False			False			False	False	False
+FDMS0000955	20.0830555555556	False	False			False			False			False			False			False	False	False
+FDMS0000956	18.3980555555556	False	False			False			False			False			False			False	False	False
+FDMS0000957	54.9325	False	False			False			False			False			False			False	False	False
+FDMS0000958	12.0152777777778	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0000959	54.9688888888889	False	False			False			False			False			False			False	False	False
+FDMS0000960	21.9366666666667	False	False			False			False			False			False			False	False	False
+FDMS0000962	96.0930555555556	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			True	True	True
+FDMS0000963	12.7763888888889	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0000965	30.8341666666667	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000966	23.6794444444445	False	False			False			True	入院诊断-病程录:低体重儿		False			False			False	True	True
+FDMS0000967	16.2991666666667	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000969	11.7705555555556	False	False			False			False			False			False			False	False	False
+FDMS0000970	9.51805555555556	False	False			False			False			False			False			False	False	False
+FDMS0001032	19.8291666666667	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0001034	27.2875	False	False			False			False			False			False			False	False	False
+FDMS0001036	29.2030555555556	False	False			False			False			False			False			False	False	False
+FDMS0001037	35.3380555555556	False	False			False			False			False			False			False	False	False
+FDMS0001040	30.6052777777778	False	False			False			False			False			False			False	False	False
+FDMS0001041	122.089166666667	False	False			False			False			False			False			True	False	True
+FDMS0001043	151.336666666667	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			True	True	True
+FDMS0001044	24.3733333333333	False	False			False			False			False			False			False	False	False
+FDMS0001045	24.4994444444445	False	False			False			False			False			False			False	False	False
+FDMS0001046	9.47861111111111	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001049	9.14777777777778	False	False			False			False			False			False			False	False	False
+FDMS0001051	50.4508333333333	False	False			False			False			True	主诉:呼吸机		False			False	True	True
+FDMS0001052	21.9555555555556	False	False			False			False			False			False			False	False	False
+FDMS0001055	21.5105555555556	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001059	91.2486111111111	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			True	True	True
+FDMS0001062	23.6097222222222	False	False			False			False			False			False			False	False	False
+FDMS0001064	24.9897222222222	False	False			False			False			False			False			False	False	False
+FDMS0001066	25.3127777777778	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001070	92.4616666666667	False	False			False			False			False			False			True	False	True
+FDMS0001072	12.805	False	False			False			False			False			False			False	False	False
+FDMS0001073	22.2991666666667	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001074	21.7333333333333	False	False			False			True	主诉:早产;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001075	25.5444444444444	False	False			False			True	入院诊断-病程录:低体重儿		False			False			False	True	True
+FDMS0001077	14.9180555555556	False	False			False			False			False			False			False	False	False
+FDMS0001079	20.8508333333333	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0001084	48.7816666666667	False	False			False			False			False			False			False	False	False
+FDMS0001085	9.70805555555556	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0001086	29.7877777777778	False	False			False			False			False			False			False	False	False
+FDMS0001087	123.736111111111	False	False			False			False			False			False			True	False	True
+FDMS0001088	15.4544444444444	False	False			False			False			False			False			False	False	False
+FDMS0001089	9.28222222222222	False	False			False			False			False			False			False	False	False
+FDMS0001091	24.1008333333333	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001092	33.2519444444445	False	False			False			False			False			False			False	False	False
+FDMS0001093	22.9158333333333	False	False			False			False			False			False			False	False	False
+FDMS0001097	23.1097222222222	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001098	20.2272222222222	False	False			False			False			False			False			False	False	False
+FDMS0001099	33.4769444444444	False	False			False			False			False			False			False	False	False
+FDMS0001100	19.5922222222222	False	False			False			False			False			False			False	False	False
+FDMS0001102	11.8352777777778	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001103	90.0791666666667	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			True	True	True
+FDMS0001105	44.3383333333333	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0001108	25.2080555555556	False	False			False			False			False			False			False	False	False
+FDMS0001109	25.5655555555556	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001111	27.5052777777778	False	False			False			False			False			False			False	False	False
+FDMS0001113	21.7591666666667	False	False			False			False			False			False			False	False	False
+FDMS0001114	25.4075	False	False			False			True	入院诊断-病程录:低体重儿		False			False			False	True	True
+FDMS0001117	21.0066666666667	False	False			False			False			False			False			False	False	False
+FDMS0001118	43.5011111111111	False	False			False			False			False			False			False	False	False
+FDMS0001120	16.9791666666667	False	False			False			False			False			False			False	False	False
+FDMS0001121	10.8761111111111	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001122	22.8308333333333	False	False			False			False			False			False			False	False	False
+FDMS0001123	72.7133333333334	False	False			False			False			False			False			True	False	True
+FDMS0001124	12.1244444444444	False	False			False			False			False			False			False	False	False
+FDMS0001125	104.865833333333	False	False			False			False			False			False			True	False	True
+FDMS0001126	23.2997222222222	False	False			False			False			False			False			False	False	False
+FDMS0001127	17.6938888888889	False	False			False			False			False			False			False	False	False
+FDMS0001128	16.6633333333333	False	False			False			False			False			False			False	False	False
+FDMS0001129	11.7994444444445	False	False			False			False			False			False			False	False	False
+FDMS0001132	23.6763888888889	False	False			False			False			False			False			False	False	False
+FDMS0001134	20.9258333333333	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001138	23.1241666666667	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001139	23.1991666666667	False	False			False			False			False			False			False	False	False
+FDMS0001140	77.1427777777778	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			True	True	True
+FDMS0001143	74.0269444444444	False	False			False			False			False			False			True	False	True
+FDMS0001144	28.3925	False	False			False			False			False			False			False	False	False
+FDMS0001145	22.0336111111111	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001146	18.9152777777778	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001147	97.0738888888889	False	False			False			False			False			False			True	False	True
+FDMS0001148	97.0766666666667	False	False			False			False			False			False			True	False	True
+FDMS0001149	20.5830555555556	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001150	33.4952777777778	False	False			False			False			False			False			False	False	False
+FDMS0001155	22.1105555555556	False	False			False			False			False			False			False	False	False
+FDMS0001157	19.8475	False	False			False			True	主诉:早产;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001159	48.8644444444444	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001160	12.1966666666667	False	False			False			False			False			False			False	False	False
+FDMS0001161	23.0994444444444	False	False			False			False			False			False			False	False	False
+FDMS0001162	20.4469444444444	False	False			False			True	主诉:低出生体重;主诉:早产;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001163	26.5911111111111	False	False			False			False			False			False			False	False	False
+FDMS0001164	24.3227777777778	False	False			False			False			False			False			False	False	False
+FDMS0001165	10.8219444444444	False	False			False			False			False			False			False	False	False
+FDMS0001166	26.9122222222222	False	False			False			False			False			False			False	False	False
+FDMS0001167	25.1944444444444	False	False			False			False			False			False			False	False	False
+FDMS0001168	49.5311111111111	False	False			False			False			False			False			False	False	False
+FDMS0001169	22.2044444444444	False	False			False			False			False			False			False	False	False
+FDMS0001170	29.0208333333333	False	False			False			False			False			False			False	False	False
+FDMS0001171	31.0005555555556	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001174	25.2377777777778	False	False			False			False			False			False			False	False	False
+FDMS0001175	10.9805555555556	False	False			False			False			False			False			False	False	False
+FDMS0001176	8.87	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001177	9.32916666666667	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001178	27.5536111111111	False	False			False			False			False			False			False	False	False
+FDMS0001179	18.2011111111111	False	False			False			False			False			False			False	False	False
+FDMS0001181	22.5330555555556	False	False			False			False			False			False			False	False	False
+FDMS0001182	103.773333333333	False	False			False			False			False			False			True	False	True
+FDMS0001183	15.0041666666667	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001184	18.7083333333333	False	False			False			False			False			False			False	False	False
+FDMS0001186	9.44527777777778	False	False			False			False			False			False			False	False	False
+FDMS0001187	124.000833333333	False	False			False			False			False			False			True	False	True
+FDMS0001189	28.7686111111111	False	False			False			False			False			False			False	False	False
+FDMS0001190	12.56	False	False			False			False			False			False			False	False	False
+FDMS0001191	13.1833333333333	False	False			False			False			False			False			False	False	False
+FDMS0001193	45.9922222222222	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001197	26.4975	False	False			False			False			False			False			False	False	False
+FDMS0001198	25.7783333333333	False	False			False			False			False			False			False	False	False
+FDMS0001199	25.6386111111111	False	False			False			False			False			False			False	False	False
+FDMS0001200	39.9380555555556	False	False			False			False			False			False			False	False	False
+FDMS0001201	71.8158333333333	False	False			False			True	入院诊断-病程录:低体重儿		False			False			False	True	True
+FDMS0001203	31.6672222222222	False	False			False			False			False			False			False	False	False
+FDMS0001205	21.6894444444444	False	False			False			False			False			False			False	False	False
+FDMS0001207	24.6311111111111	False	False			False			False			False			False			False	False	False
+FDMS0001208	12.1041666666667	False	False			False			False			False			False			False	False	False
+FDMS0001209	58.1366666666667	False	False			False			False			False			False			False	False	False
+FDMS0001210	45.4044444444444	False	False			False			False			False			False			False	False	False
+FDMS0001212	23.86	False	False			False			False			False			False			False	False	False
+FDMS0001213	22.9811111111111	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001214	9.7925	False	False			False			False			False			False			False	False	False
+FDMS0001215	82.2075	False	False			False			False			False			False			True	False	True
+FDMS0001216	12.1566666666667	False	False			False			False			False			False			False	False	False
+FDMS0001217	18.9619444444444	False	False			False			False			False			False			False	False	False
+FDMS0001218	23.3175	False	False			False			False			False			False			False	False	False
+FDMS0001219	35.9333333333333	False	False			False			False			False			False			False	False	False
+FDMS0001221	149.866944444444	False	False			False			False			False			False			True	False	True
+FDMS0001223	20.0186111111111	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0001224	28.2586111111111	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001225	33.2072222222222	False	False			False			False			False			False			False	False	False
+FDMS0001229	25.0666666666667	False	False			False			False			False			False			False	False	False
+FDMS0001231	26.0691666666667	False	False			False			False			False			False			False	False	False
+FDMS0001232	26.8141666666667	False	False			False			False			False			False			False	False	False
+FDMS0001233	20.6072222222222	False	False			False			False			False			False			False	False	False
+FDMS0001235	25.1825	False	False			False			False			False			False			False	False	False
+FDMS0001236	17.1280555555556	False	False			False			False			False			False			False	False	False
+FDMS0001237	18.6711111111111	False	False			False			False			False			False			False	False	False
+FDMS0001238	20.1313888888889	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001239	24.9688888888889	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001241	27.6263888888889	False	False			False			False			False			False			False	False	False
+FDMS0001244	48.7308333333333	False	False			False			False			False			False			False	False	False
+FDMS0001247	13.4097222222222	False	False			False			False			False			False			False	False	False
+FDMS0001249	22.8188888888889	False	False			False			False			False			False			False	False	False
+FDMS0001250	22.8411111111111	False	False			False			False			False			False			False	False	False
+FDMS0001252	10.3272222222222	False	False			False			False			False			False			False	False	False
+FDMS0001253	153.050277777778	False	False			False			False			False			False			True	False	True
+FDMS0001256	11.1566666666667	False	False			False			False			False			False			False	False	False
+FDMS0001257	52.5452777777778	False	False			False			False			False			False			False	False	False
+FDMS0001258	22.8430555555556	False	False			False			True	入院诊断-病程录:低体重儿		False			False			False	True	True
+FDMS0001259	25.9513888888889	False	False			False			False			False			False			False	False	False
+FDMS0001261	11.4705555555556	False	False			False			False			False			False			False	False	False
+FDMS0001262	98.2419444444444	False	False			False			False			False			False			True	False	True
+FDMS0001263	9.56055555555556	False	False			False			False			False			False			False	False	False
+FDMS0001265	16.5819444444445	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001267	17.2422222222222	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001269	67.0955555555556	False	False			False			False			False			False			False	False	False
+FDMS0001271	11.6025	False	False			False			False			False			False			False	False	False
+FDMS0001272	11.4669444444444	False	False			False			False			False			False			False	False	False
+FDMS0001273	20.3341666666667	False	False			False			True	主诉:早产;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001274	13.2744444444444	False	False			False			False			False			False			False	False	False
+FDMS0001278	34.4230555555556	False	False			False			False			False			False			False	False	False
+FDMS0001280	24.8830555555556	False	False			False			False			False			False			False	False	False
+FDMS0001281	24.3008333333333	False	False			False			False			False			False			False	False	False
+FDMS0001282	16.3016666666667	False	False			False			False			False			False			False	False	False
+FDMS0001284	124.169166666667	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			True	True	True
+FDMS0001288	14.3155555555556	False	False			False			False			False			False			False	False	False
+FDMS0001290	14.4161111111111	False	False			False			False			False			False			False	False	False
+FDMS0001291	28.0152777777778	False	False			False			False			False			False			False	False	False
+FDMS0001292	35.7016666666667	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001294	26.0025	False	False			False			False			False			False			False	False	False
+FDMS0001295	17.0811111111111	False	False			False			False			False			False			False	False	False
+FDMS0001296	59.3580555555556	False	False			False			False			False			False			False	False	False
+FDMS0001298	13.5908333333333	False	False			False			False			False			False			False	False	False
+FDMS0001299	24.3097222222222	False	False			False			False			False			False			False	False	False
+FDMS0001300	32.075	False	False			False			False			False			False			False	False	False
+FDMS0001304	11.5238888888889	False	False			False			False			False			False			False	False	False
+FDMS0001306	14.4294444444444	False	False			False			False			False			False			False	False	False
+FDMS0001307	24.0619444444445	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001309	34.0013888888889	False	False			False			False			False			False			False	False	False
+FDMS0001312	21.8413888888889	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001315	10.9522222222222	False	False			False			False			False			False			False	False	False
+FDMS0001317	23.2027777777778	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001320	93.9925	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			True	True	True
+FDMS0001321	122.976666666667	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			True	True	True
+FDMS0001322	31.0383333333333	False	False			False			False			False			False			False	False	False
+FDMS0001324	20.7588888888889	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001327	47.0366666666667	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001329	9.10222222222222	False	False			False			True	主诉:早产;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001331	23.9102777777778	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001334	23.0661111111111	False	False			False			False			False			False			False	False	False
+FDMS0001338	17.6397222222222	False	False			False			False			False			False			False	False	False
+FDMS0001339	12.1027777777778	False	False			False			False			False			False			False	False	False
+FDMS0001340	12.0161111111111	False	False			False			False			False			False			False	False	False
+FDMS0001342	18.8611111111111	False	False			False			False			False			False			False	False	False
+FDMS0001343	73.6655555555556	False	False			False			False			False			False			True	False	True
+FDMS0001345	33.2988888888889	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001347	49.8452777777778	False	False			False			False			False			False			False	False	False
+FDMS0001349	10.5861111111111	False	False			False			False			False			False			False	False	False
+FDMS0001350	129.330833333333	False	False			False			False			False			False			True	False	True
+FDMS0001351	25.5255555555556	False	False			False			False			False			False			False	False	False
+FDMS0001352	11.07	False	False			False			False			False			False			False	False	False
+FDMS0001353	35.0444444444444	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001355	24.0197222222222	False	False			False			False			False			False			False	False	False
+FDMS0001356	24.5227777777778	False	False			False			False			False			False			False	False	False
+FDMS0001357	23.8055555555556	False	False			False			False			False			False			False	False	False
+FDMS0001360	105.571666666667	False	False			False			False			False			False			True	False	True
+FDMS0001361	25.3083333333333	False	False			False			False			False			False			False	False	False
+FDMS0001362	13.2838888888889	False	False			False			False			False			False			False	False	False
+FDMS0001363	31.0566666666667	False	False			False			False			False			False			False	False	False
+FDMS0001365	12.8961111111111	False	False			False			False			False			False			False	False	False
+FDMS0001366	13.0758333333333	False	False			False			False			False			False			False	False	False
+FDMS0001368	9.67222222222222	False	False			False			False			False			False			False	False	False
+FDMS0001370	21.69	False	False			False			False			False			False			False	False	False
+FDMS0001371	29.1477777777778	False	False			False			False			False			False			False	False	False
+FDMS0001373	10.8441666666667	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0001374	13.51	False	False			False			False			False			False			False	False	False
+FDMS0001375	27.7963888888889	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001378	24.4675	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0001379	23.2711111111111	False	False			False			False			False			False			False	False	False
+FDMS0001380	26.9716666666667	False	False			False			False			False			False			False	False	False
+FDMS0001381	11.2780555555556	False	False			False			False			False			False			False	False	False
+FDMS0001384	22.2177777777778	False	False			False			False			False			False			False	False	False
+FDMS0001385	24.1238888888889	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001387	11.1188888888889	False	False			False			False			False			False			False	False	False
+FDMS0001390	14.7233333333333	False	False			False			False			False			False			False	False	False
+FDMS0001391	24.5536111111111	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001392	25.6675	False	False			False			True	主诉:早产;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001394	26.5330555555556	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001396	23.0927777777778	False	False			False			False			False			False			False	False	False
+FDMS0001397	20.44	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001398	18.2475	False	False			False			False			False			False			False	False	False
+FDMS0001400	23.6875	False	False			False			False			False			False			False	False	False
+FDMS0001401	24.1111111111111	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001403	34.1838888888889	False	False			False			False			False			False			False	False	False
+FDMS0001406	10.2172222222222	False	False			False			False			False			False			False	False	False
+FDMS0001409	19.3372222222222	False	False			False			False			False			False			False	False	False
+FDMS0001411	23.8236111111111	False	False			False			False			False			False			False	False	False
+FDMS0001412	26.67	False	False			False			False			False			False			False	False	False
+FDMS0001413	46.2119444444444	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001415	30.2302777777778	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001416	41.1463888888889	False	False			False			False			False			False			False	False	False
+FDMS0001418	17.1988888888889	False	False			False			False			False			False			False	False	False
+FDMS0001419	10.5111111111111	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001422	19.9822222222222	False	False			False			False			False			False			False	False	False
+FDMS0001423	16.7583333333333	False	False			False			False			False			False			False	False	False
+FDMS0001425	14.6577777777778	False	False			False			False			False			False			False	False	False
+FDMS0001428	15.2355555555556	False	False			False			False			False			False			False	False	False
+FDMS0001430	27.7819444444444	False	False			False			False			False			False			False	False	False
+FDMS0001431	23.5208333333333	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0001432	24.7094444444444	False	False			False			False			False			False			False	False	False
+FDMS0001433	23.4388888888889	False	False			False			False			False			False			False	False	False
+FDMS0001434	166.886944444445	False	False			False			False			False			False			True	False	True
+FDMS0001435	22.6683333333333	False	False			False			False			False			False			False	False	False
+FDMS0001436	145.529166666667	False	False			False			False			False			False			True	False	True
+FDMS0001437	23.8108333333333	False	False			False			False			False			False			False	False	False
+FDMS0001438	30.1497222222222	False	False			False			False			False			False			False	False	False
+FDMS0001440	41.9525	False	False			False			False			False			False			False	False	False
+FDMS0001443	167.0675	False	False			False			False			False			False			True	False	True
+FDMS0001448	18.0880555555556	False	False			False			False			False			False			False	False	False
+FDMS0001449	105.226111111111	False	False			False			False			False			False			True	False	True
+FDMS0001454	23.5286111111111	False	False			False			False			False			False			False	False	False
+FDMS0001456	20.0463888888889	False	False			False			False			False			False			False	False	False
+FDMS0001459	13.8277777777778	False	False			False			False			False			False			False	False	False
+FDMS0001460	27.7780555555556	False	False			False			False			False			False			False	False	False
+FDMS0001461	12.5266666666667	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001462	26.2769444444445	False	False			False			False			False			False			False	False	False
+FDMS0001463	10.5963888888889	False	False			False			False			False			False			False	False	False
+FDMS0001464	13.5838888888889	False	False			False			False			False			False			False	False	False
+FDMS0001465	29.7375	False	False			False			False			False			False			False	False	False
+FDMS0001467	14.1288888888889	False	False			False			False			False			False			False	False	False
+FDMS0001471	11.1988888888889	False	False			False			False			False			False			False	False	False
+FDMS0001474	21.5019444444444	False	False			False			False			False			False			False	False	False
+FDMS0001476	23.4880555555556	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001479	22.4788888888889	False	False			False			False			False			False			False	False	False
+FDMS0001480	142.853888888889	False	False			False			False			False			False			True	False	True
+FDMS0001482	23.3441666666667	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0001485	18.1844444444444	False	False			False			False			False			False			False	False	False
+FDMS0001494	23.2686111111111	False	False			False			False			False			False			False	False	False
+FDMS0001496	10.3211111111111	False	False			False			False			False			False			False	False	False
+FDMS0001498	23.6361111111111	False	False			False			False			False			False			False	False	False
+FDMS0001500	26.54	False	False			False			False			False			False			False	False	False
+FDMS0001501	15.8447222222222	False	False			False			False			False			False			False	False	False
+FDMS0001502	105.996666666667	False	False			False			False			False			False			True	False	True
+FDMS0001503	10.1391666666667	False	False			False			False			False			False			False	False	False
+FDMS0001505	17.0508333333333	False	False			False			False			False			False			False	False	False
+FDMS0001506	10.3111111111111	False	False			False			False			False			False			False	False	False
+FDMS0001513	11.3419444444444	False	False			False			False			False			False			False	False	False
+FDMS0001516	15.3227777777778	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0001519	73.0344444444445	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			True	True	True
+FDMS0001520	50.8141666666667	False	False			False			False			False			False			False	False	False
+FDMS0001525	33.5525	False	False			False			False			False			False			False	False	False
+FDMS0001527	27.5097222222222	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001528	22.0052777777778	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001529	22.0208333333333	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0001530	28.8869444444445	False	False			False			False			False			False			False	False	False
+FDMS0001532	10.6588888888889	False	False			False			False			False			False			False	False	False
+FDMS0001533	9.87055555555555	False	False			False			False			False			False			False	False	False
+FDMS0001534	54.0463888888889	False	False			False			False			False			False			False	False	False
+FDMS0001536	24.6275	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001538	151.1025	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			True	True	True
+FDMS0001544	12.4477777777778	False	False			False			False			False			False			False	False	False
+FDMS0001546	36.845	False	False			False			False			False			False			False	False	False
+FDMS0001547	11.6811111111111	False	False			False			False			False			False			False	False	False
+FDMS0001549	13.4586111111111	False	False			False			False			False			False			False	False	False
+FDMS0001550	23.4580555555556	False	False			False			False			False			False			False	False	False
+FDMS0001555	18.0211111111111	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001556	140.8375	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			True	True	True
+FDMS0001558	21.0561111111111	False	False			False			False			False			False			False	False	False
+FDMS0001562	23.04	False	False			False			False			False			False			False	False	False
+FDMS0001563	28.1966666666667	False	False			False			False			False			False			False	False	False
+FDMS0001564	20.6255555555556	False	False			False			False			False			False			False	False	False
+FDMS0001567	10.2927777777778	False	False			False			False			False			False			False	False	False
+FDMS0001569	20.9422222222222	False	False			False			False			False			False			False	False	False
+FDMS0001570	40.2369444444444	False	False			False			False			False			False			False	False	False
+FDMS0001574	10.8886111111111	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001576	56.1038888888889	False	False			False			False			False			False			False	False	False
+FDMS0001579	24.1169444444445	False	False			False			False			False			False			False	False	False
+FDMS0001581	28.74	False	False			False			False			False			False			False	False	False
+FDMS0001582	15.7338888888889	False	False			False			False			False			False			False	False	False
+FDMS0001583	22.2141666666667	False	False			False			False			False			False			False	False	False
+FDMS0001584	69.1341666666667	False	False			False			False			False			False			False	False	False
+FDMS0001585	34.6416666666667	False	False			False			False			False			False			False	False	False
+FDMS0001586	13.9255555555556	False	False			False			False			False			False			False	False	False
+FDMS0001587	33.7380555555556	False	False			False			False			False			False			False	False	False
+FDMS0001588	32.22	False	False			False			False			False			False			False	False	False
+FDMS0001589	37.4769444444444	False	False			False			False			False			False			False	False	False
+FDMS0001590	22.0097222222222	False	False			False			False			False			False			False	False	False
+FDMS0001591	14.2905555555555	False	False			False			False			False			False			False	False	False
+FDMS0001592	31.0433333333333	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001594	24.8516666666667	False	False			False			True	入院诊断-病程录:低体重儿		False			False			False	True	True
+FDMS0001595	12.1883333333333	False	False			False			False			False			False			False	False	False
+FDMS0001596	48.7261111111111	False	False			False			False			False			False			False	False	False
+FDMS0001598	20.0547222222222	False	False			False			True	主诉:早产		False			False			False	True	True
+FDMS0001601	18.1377777777778	False	False			False			False			False			False			False	False	False
+FDMS0001602	12.1177777777778	False	False			False			False			False			False			False	False	False
+FDMS0001603	11.5525	False	False			False			False			False			False			False	False	False
+FDMS0001604	8.76722222222222	False	False			False			False			False			False			False	False	False
+FDMS0001606	20.3	False	False			False			False			False			False			False	False	False
+FDMS0001607	20.4925	False	False			False			False			False			False			False	False	False
+FDMS0001608	99.0222222222222	False	False			False			False			False			False			True	False	True
+FDMS0001612	166.321388888889	False	False			False			False			False			False			True	False	True
+FDMS0001613	9.93083333333333	False	False			False			False			False			False			False	False	False
+FDMS0001614	41.2183333333333	False	False			False			False			False			False			False	False	False
+FDMS0001617	28.3075	False	False			False			False			False			False			False	False	False
+FDMS0001622	19.8541666666667	False	False			False			False			False			False			False	False	False
+FDMS0001623	11.0663888888889	False	False			False			False			False			False			False	False	False
+FDMS0001625	11.9497222222222	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001628	21.605	False	False			False			False			False			False			False	False	False
+FDMS0001629	23.6047222222222	False	False			False			False			False			False			False	False	False
+FDMS0001631	49.2338888888889	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001632	17.295	False	False			False			False			False			False			False	False	False
+FDMS0001636	24.9261111111111	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001639	12.1655555555556	False	False			False			False			False			False			False	False	False
+FDMS0001640	10.1622222222222	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001642	29.7225	False	False			False			False			False			False			False	False	False
+FDMS0001643	30.8275	False	False			False			True	入院诊断-病程录:低体重儿		False			False			False	True	True
+FDMS0001644	9.23194444444444	False	False			False			False			False			False			False	False	False
+FDMS0001645	30.9880555555556	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001647	11.0997222222222	False	False			False			False			False			False			False	False	False
+FDMS0001648	16.4338888888889	False	False			False			False			False			False			False	False	False
+FDMS0001649	11.1269444444444	False	False			False			False			False			False			False	False	False
+FDMS0001650	27.0619444444445	False	False			False			False			False			False			False	False	False
+FDMS0001654	9.83027777777778	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001656	18.5027777777778	False	False			False			False			False			False			False	False	False
+FDMS0001657	15.9261111111111	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001660	15.1788888888889	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001661	23.9352777777778	False	False			False			True	主诉:早产;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001662	23.0541666666667	False	False			False			False			False			False			False	False	False
+FDMS0001663	21.7605555555556	False	False			False			False			False			False			False	False	False
+FDMS0001668	53.0263888888889	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001670	12.1422222222222	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001671	18.8172222222222	False	False			False			False			False			False			False	False	False
+FDMS0001672	16.2605555555556	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001673	15.9141666666667	False	False			False			False			False			False			False	False	False
+FDMS0001675	9.70416666666667	False	False			False			True	主诉:早产;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001676	24.0736111111111	False	False			False			False			False			False			False	False	False
+FDMS0001677	24.7311111111111	False	False			False			False			False			False			False	False	False
+FDMS0001679	21.5383333333333	False	False			False			False			False			False			False	False	False
+FDMS0001680	18.7008333333333	False	False			False			False			False			False			False	False	False
+FDMS0001684	129.468888888889	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			True	True	True
+FDMS0001688	23.755	False	False			False			False			False			False			False	False	False
+FDMS0001689	25.7444444444444	False	False			False			False			False			False			False	False	False
+FDMS0001692	163.598333333333	False	False			False			False			False			False			True	False	True
+FDMS0001695	15.1944444444444	False	False			False			False			False			False			False	False	False
+FDMS0001696	10.59	False	False			False			False			False			False			False	False	False
+FDMS0001699	9.95416666666667	False	False			False			False			False			False			False	False	False
+FDMS0001704	10.9683333333333	False	False			False			True	入院诊断-病程录:低出生体重		False			False			False	True	True
+FDMS0001705	12.4447222222222	False	False			False			False			False			False			False	False	False
+FDMS0001706	10.8277777777778	False	False			False			False			False			False			False	False	False
+FDMS0001707	64.4472222222222	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001708	106.095	False	False			False			False			False			False			True	False	True
+FDMS0001710	25.2686111111111	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001715	37.0638888888889	False	False			False			False			False			False			False	False	False
+FDMS0001716	23.835	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001717	20.3211111111111	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001718	16.0097222222222	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001723	20.5183333333333	False	False			False			False			False			False			False	False	False
+FDMS0001725	10.3286111111111	False	False			False			False			False			False			False	False	False
+FDMS0001731	14.8016666666667	False	False			False			False			False			False			False	False	False
+FDMS0001732	10.4897222222222	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001733	19.6455555555556	False	False			False			False			False			False			False	False	False
+FDMS0001734	17.1	False	False			False			False			False			False			False	False	False
+FDMS0001737	22.3172222222222	False	False			False			False			False			False			False	False	False
+FDMS0001739	25.2697222222222	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0001740	24.3983333333333	False	False			False			False			False			False			False	False	False
+FDMS0001743	12.89	False	False			False			False			False			False			False	False	False
+FDMS0001745	30.2113888888889	False	False			False			False			False			False			False	False	False
+FDMS0001746	23.7797222222222	False	False			False			False			False			False			False	False	False
+FDMS0001752	25.7213888888889	False	False			False			False			False			False			False	False	False
+FDMS0001753	12.6430555555556	False	False			False			False			False			False			False	False	False
+FDMS0001757	20.6083333333333	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0001764	10.3872222222222	False	False			False			False			False			False			False	False	False
+FDMS0001766	14.8830555555556	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001772	19.2475	False	False			False			False			False			False			False	False	False
+FDMS0001773	18.3016666666667	False	False			False			False			False			False			False	False	False
+FDMS0001776	21.9155555555556	False	False			False			False			False			False			False	False	False
+FDMS0001777	26.2233333333333	False	False			False			False			False			False			False	False	False
+FDMS0001781	13.7705555555556	False	False			False			False			False			False			False	False	False
+FDMS0001783	17.705	False	False			False			False			False			False			False	False	False
+FDMS0001785	32.2322222222222	False	False			False			False			False			False			False	False	False
+FDMS0001788	126.944722222222	False	False			False			False			False			False			True	False	True
+FDMS0001790	25.2241666666667	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001791	27.7394444444444	False	False			False			False			False			False			False	False	False
+FDMS0001792	22.3644444444444	False	False			False			False			False			False			False	False	False
+FDMS0001793	23.9352777777778	False	False			False			True	入院诊断-病程录:低体重儿		False			False			False	True	True
+FDMS0001801	17.7638888888889	False	False			False			False			False			False			False	False	False
+FDMS0001802	29.1316666666667	False	False			False			False			False			False			False	False	False
+FDMS0001803	27.9761111111111	False	False			False			False			False			False			False	False	False
+FDMS0001804	34.0616666666667	False	False			False			False			False			False			False	False	False
+FDMS0001810	11.0997222222222	False	False			False			False			False			False			False	False	False
+FDMS0001811	20.9725	False	False			False			False			False			False			False	False	False
+FDMS0001812	24.9916666666667	False	False			False			False			False			False			False	False	False
+FDMS0001813	23.6063888888889	False	False			False			False			False			False			False	False	False
+FDMS0001814	13.1258333333333	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001815	52.0069444444444	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001818	9.75166666666667	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001819	22.2316666666667	False	False			False			False			False			False			False	False	False
+FDMS0001826	152.184444444444	False	False			False			True	入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			True	True	True
+FDMS0001828	12.995	False	False			False			False			False			False			False	False	False
+FDMS0001830	34.655	False	False			False			False			False			False			False	False	False
+FDMS0001831	10.7327777777778	False	False			False			False			False			False			False	False	False
+FDMS0001832	10.1788888888889	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001833	14.4969444444444	False	False			False			True	主诉:早产;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001836	149.892777777778	False	False			False			False			False			False			True	False	True
+FDMS0001838	20.9719444444444	False	False			False			False			False			False			False	False	False

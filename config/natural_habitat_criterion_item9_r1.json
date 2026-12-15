@@ -1,0 +1,18 @@
+{
+  "version": "natural_habitat_criterion_item9_r1_20261216",
+  "source": "mac_inputs2/kg_output/KG_Introduction.md 第 181 行：栖息地指微生物天然生态位，而非样本采集来源；肠道菌或土壤菌出现在血液样本中时，可帮助推断感染来源（如肠道屏障破坏、环境污染）。第 107 行：NATURAL_HABITAT 5,427 条。第 146 行：证据类型 rule_based，低，启发式规则，非实测数据。第 184 行 13 种标签：hospital_environment, soil, water, respiratory, gut, blood, skin, oral, plant, vaginal, urogenital, animal, unknown",
+  "data_availability_check": "交接清单 文件清单_sha256.txt 第 18399–18404 行 kg_output 下只有 KG_Introduction.md、kg_detailed_stats.json、kg_stats.txt（及 ._ 附属文件）；KG_Introduction.md 第 389 行列出的 mngs_kg.graphml、mngs_kg.pkl 不在交接清单中",
+  "grouping_predeclared": {
+    "host_associated": ["gut", "skin", "oral", "respiratory", "vaginal", "urogenital", "blood"],
+    "environment_associated": ["soil", "water", "plant", "hospital_environment", "animal"],
+    "unknown": ["unknown"],
+    "multi_label_rule": "一个物种有多个生态位时，只要含任一 host_associated 标签即归 host_associated；否则含 environment_associated 归 environment_associated；否则 unknown"
+  },
+  "criterion_predeclared": {
+    "primary": "只用菌种属性、不碰金标做判定以外的用途：漏斗三组中，host_associated 比例若 漏选组 A 与已报对组 B 都比背景组 C 高至少 10 个百分点，且 A vs C、B vs C 的 Fisher 精确检验（双侧）p < 0.05，才算有区分力",
+    "if_negative": "照实按负结果结项，不调大模型",
+    "usage": "只作标注和描述，不删除、不补报、不改 P1/P2"
+  },
+  "gold_usage_note": "三组本身按金标和 E1 输出定义（与 6/7/8 漏斗相同），生态位标签本身不使用金标",
+  "api_calls": 0
+}

@@ -1,0 +1,247 @@
+{
+  "version": "pathogen_knowledge_item9_r3_20261216",
+  "based_on": {
+    "file": "config/medical_rules_med_r3f.json",
+    "sha256": "95387992d9c41a125339edf5b5f2509345b3e2e33a74e4461f43fc2fa3bb518f"
+  },
+  "medical_review": {
+    "file": "/workspace/mngs-takeover/医学审核/医学审核_优化9_10_11开工计划_20261216.md",
+    "sha256": "b763bb3a7a8b9b42125db28e2fb8d4a9f8dff72a3fbcdaad7cd65cb991dc5414"
+  },
+  "specimen": "据数据说明全部为新生儿血标本（mac_inputs2/README L1；kg_output/KG_Introduction.md L5/L107/L181）",
+  "priority": "A > B > C > D（A 先判，其次 B，再次 C，其余 D）",
+  "usage": "只作标注和描述，不删除、不补报、不改 P1/P2；不凭模型分或频数升级；不为提高命中扩大 A/B 名单",
+  "A": {
+    "level": "A_明确致病",
+    "never_drop_species_cn": [
+      "结核分枝杆菌复合群",
+      "隐球菌属",
+      "诺卡菌属",
+      "新生隐球菌",
+      "布鲁氏菌属",
+      "耶氏肺孢子菌",
+      "马尔尼菲篮状菌",
+      "荚膜组织胞浆菌",
+      "鼠疫耶尔森菌",
+      "腺病毒",
+      "甲型流感病毒",
+      "乙型流感病毒",
+      "嗜肺军团菌",
+      "军团菌属",
+      "鹦鹉热衣原体",
+      "肺炎衣原体",
+      "肺炎支原体",
+      "贝氏柯克斯体",
+      "恙虫病东方体",
+      "立克次体属",
+      "单核细胞增生李斯特菌",
+      "土拉弗朗西斯菌",
+      "炭疽芽孢杆菌",
+      "类鼻疽伯克霍尔德菌",
+      "鸟分枝杆菌",
+      "脓肿分枝杆菌",
+      "堪萨斯分枝杆菌",
+      "胞内分枝杆菌",
+      "嵌合分枝杆菌",
+      "马赛分枝杆菌",
+      "博莱分枝杆菌"
+    ],
+    "mtbc": "结核分枝杆菌复合群（含 paths_v3.MTBC_CN_MEMBERS）",
+    "source": "沿用 r3f never_drop_species_sources 与 sources.never_drop_types.mtbc 逐条出处",
+    "note": "never_drop 只是不删、不升级、不补报；此处仅作标注"
+  },
+  "B": {
+    "level": "B_条件致病",
+    "items": [
+      {
+        "name": "大肠埃希菌",
+        "match": "exact",
+        "source": "中华医学会儿科学分会新生儿学组, 中国医师协会新生儿科医师分会感染专业委员会. 新生儿败血症诊断及治疗专家共识（2019年版）. 中华儿科杂志 2019;57(4):252-257. DOI 10.3760/cma.j.issn.0578-1310.2019.04.005；「三、病原菌」：国内 EOS 以肠杆菌属为主（如大肠埃希菌）",
+        "source_status": "已核实原文"
+      },
+      {
+        "name": "无乳链球菌",
+        "match": "exact",
+        "source": "中华医学会儿科学分会新生儿学组, 中国医师协会新生儿科医师分会感染专业委员会. 新生儿败血症诊断及治疗专家共识（2019年版）. 中华儿科杂志 2019;57(4):252-257. DOI 10.3760/cma.j.issn.0578-1310.2019.04.005；「三、病原菌」：GBS（B 族链球菌），无乳链球菌即 GBS",
+        "source_status": "已核实原文；种名对应为分类学常识"
+      },
+      {
+        "name": "肺炎克雷伯菌",
+        "match": "exact",
+        "source": "中华医学会儿科学分会新生儿学组, 中国医师协会新生儿科医师分会感染专业委员会. 新生儿败血症诊断及治疗专家共识（2019年版）. 中华儿科杂志 2019;57(4):252-257. DOI 10.3760/cma.j.issn.0578-1310.2019.04.005；「三、病原菌」：气管插管机械通气患儿以 G- 菌如铜绿假单胞菌、肺炎克雷伯菌、沙雷菌等多见",
+        "source_status": "已核实原文"
+      },
+      {
+        "name": "金黄色葡萄球菌",
+        "match": "exact",
+        "source": "中华医学会儿科学分会新生儿学组, 中国医师协会新生儿科医师分会感染专业委员会. 新生儿败血症诊断及治疗专家共识（2019年版）. 中华儿科杂志 2019;57(4):252-257. DOI 10.3760/cma.j.issn.0578-1310.2019.04.005；「三、病原菌」：国内 LOS 除 CONS 外，金黄色葡萄球菌主要见于皮肤化脓性感染",
+        "source_status": "已核实原文"
+      },
+      {
+        "name": "凝固酶阴性葡萄球菌",
+        "match": "list:colonizer_or_reagent_cn.skin_CoNS",
+        "members_r3f": [
+          "表皮葡萄球菌",
+          "人葡萄球菌",
+          "头葡萄球菌",
+          "沃氏葡萄球菌",
+          "山羊葡萄球菌",
+          "解糖葡萄球菌"
+        ],
+        "source": "中华医学会儿科学分会新生儿学组, 中国医师协会新生儿科医师分会感染专业委员会. 新生儿败血症诊断及治疗专家共识（2019年版）. 中华儿科杂志 2019;57(4):252-257. DOI 10.3760/cma.j.issn.0578-1310.2019.04.005；「三、病原菌」：LOS 国外以 CONS 主要是表皮葡萄球菌为最多，多见于早产儿，尤其长期动脉或静脉置管者；国内 LOS 除 CONS 外……",
+        "source_status": "已核实原文（CONS 整体）；skin_CoNS 名单中除表皮葡萄球菌外各种归入 CONS 为分类学常识",
+        "note": "从 C 改列 B，注：依赖置管等临床信息（医学审核裁定）。名单外的其他凝固酶阴性葡萄球菌（如溶血葡萄球菌、科氏葡萄球菌、路邓葡萄球菌）本次不扩入，留 D，是否纳入交医学审核"
+      },
+      {
+        "name": "肠球菌属",
+        "match": "genus_suffix:肠球菌",
+        "source": "Kariniotaki C, Thomou C, Gkentzi D, et al. Neonatal Sepsis: A Comprehensive Review. Antibiotics (Basel) 2024;14(1):6（MDPI 页面 25 December 2024；卷期按页面与 URL 2079-6382/14/1/6，文章号 6）。原文：「Other Gram-positive bacteria associated with LOS are Staphylococcus aureus, Enterococcus spp., and G.B. Strep.」",
+        "source_status": "已核实（出版方页面）"
+      },
+      {
+        "name": "念珠菌属",
+        "match": "genus_suffix:念珠菌",
+        "source": "Kariniotaki C, et al. Antibiotics (Basel) 2024;14(1):6：「Candida spp. are the third most common cause of LOS in VLBW infants, with Candida parapsilosis emerging as a major pathogen in neonates with central venous catheters」；Dermitzaki N, Baltogianni M, et al. Invasive Candida Infections in Neonatal Intensive Care Units: Risk Factors and New Insights in Prevention. Pathogens 2024;13(8):660. DOI 10.3390/pathogens13080660：「Candida albicans is the most frequently isolated strain in neonatal invasive infections, followed by Candida parapsilosis」",
+        "source_status": "已核实（出版方页面 / PMC）"
+      },
+      {
+        "name": "糠枇马拉色菌",
+        "match": "exact",
+        "source": "Surmont I, Gavilanes A, Vandepitte J, et al. Malassezia furfur fungaemia in infants receiving intravenous lipid emulsions. A rarity or just underestimated? Eur J Pediatr 1989;148:435-438（出版方页面核对卷、页；期号未显示，不写）",
+        "source_status": "已核实（出版方页面）",
+        "note": "从 C（skin_fungi）改列 B；球形、限制性马拉色菌仍按皮肤背景留 C",
+        "match_note": "只限糠枇马拉色菌这一种，不泛化到马拉色菌属"
+      },
+      {
+        "name": "厚皮马拉色菌",
+        "match": "exact",
+        "latin": "Malassezia_pachydermatis",
+        "source": "Chang HJ, Miller HL, Watkins N, et al. An epidemic of Malassezia pachydermatis in an intensive care nursery associated with colonization of health care workers' pet dogs. N Engl J Med 1998;338(11):706-711（PubMed 9494146 核对卷期页一致）",
+        "source_status": "已核实（PubMed）",
+        "note": "species_names.tsv 中没有厚皮马拉色菌条目，漏斗三组中也没有该菌；列入只为完整记录，B 级只限表里列明的种",
+        "data_count": "species_names.tsv 中「厚皮」0 条、pachydermatis 0 条；漏斗三组 0 条。补入不影响任何数字"
+      }
+    ]
+  },
+  "C": {
+    "level": "C_常见污染或背景",
+    "lists": {
+      "skin_CoNS": [
+        "表皮葡萄球菌",
+        "人葡萄球菌",
+        "头葡萄球菌",
+        "沃氏葡萄球菌",
+        "山羊葡萄球菌",
+        "解糖葡萄球菌"
+      ],
+      "skin_other": [
+        "痤疮丙酸杆菌",
+        "痤疮皮肤杆菌",
+        "颗粒丙酸杆菌",
+        "颗粒皮肤杆菌",
+        "藤黄微球菌",
+        "微球菌属",
+        "奥斯陆莫拉菌",
+        "克氏棒状杆菌",
+        "结核硬脂酸棒状杆菌",
+        "拥挤棒状杆菌"
+      ],
+      "skin_fungi": [
+        "限制性马拉色菌",
+        "球形马拉色菌",
+        "合轴马拉色菌",
+        "马拉色菌属"
+      ],
+      "oral_commensal": [
+        "轻型链球菌",
+        "口腔链球菌",
+        "缓症链球菌",
+        "唾液链球菌",
+        "副血链球菌",
+        "罗氏菌属",
+        "韦荣球菌属"
+      ],
+      "reagent_environment": [
+        "皮氏罗尔斯通菌",
+        "罗尔斯通菌属",
+        "慢生根瘤菌属",
+        "鞘氨醇单胞菌属",
+        "甲基杆菌属",
+        "食酸代尔夫特菌",
+        "贪铜菌属",
+        "皮氏罗尔斯顿菌",
+        "罗尔斯顿菌属"
+      ]
+    },
+    "moved_to_B": {
+      "skin_CoNS": "全部改列 B",
+      "skin_fungi": "仅糠枇马拉色菌改列 B"
+    },
+    "source": "沿用 r3f sources.colonizer_or_reagent_cn",
+    "R22_applicability": "凡引用 R22（中华临床感染病杂志 2022;15(2):90-102，呼吸道标本共识）处，本项目为血标本，属间接引用"
+  },
+  "D": {
+    "level": "D_未定",
+    "rule": "其余全部归 D"
+  },
+  "supersedes": {
+    "file": "config/pathogen_knowledge_item9_r2.json",
+    "sha256": "71de485f7de1a53708d3cae75eb4111b6396233d5ed51a6afdfb54b93d11d82e"
+  },
+  "malassezia_review": {
+    "file": "/workspace/mngs-takeover/医学审核/医学审核_马拉色菌逐种分级_20261216.md",
+    "sha256": "8b1552ec0abad690cfe381f866ab3db44c2e5418ca673b88e6a1168739adfd43"
+  },
+  "C_species_overrides": [
+    {
+      "name": "球形马拉色菌",
+      "level": "C",
+      "reason": "人体皮肤优势真菌之一；医学审核未核到新生儿血流感染病例；FDMS0000459 SMRN 3 对 NC 122 支持污染",
+      "evidence_record": {
+        "numbers_file": "results/e1_floor_guard_r3c_allrestore/review_allowed_gold_P2_r2rule_v2_放行条件.tsv",
+        "lines": [
+          15,
+          33
+        ],
+        "sha256": "f753d4d7788e7a947cb0b1aced8eacfed27304df23fb03b51427c05e4032ebfe",
+        "cross_check": "results/plan_9_10_11/e1_gold_items_all_train.tsv 第 383 行 smrn=3.0 nc=122.0 gold P2 e1 pred_P2",
+        "train_membership": "split_train.tsv 第 256 行 = FDMS0000459"
+      },
+      "source": "Findley K, et al. Topographic diversity of fungal and bacterial communities in human skin. Nature 2013;498(7454):367-370（PubMed 23698366 核对卷期页一致）；RAHIMLOU25：Rahimlou S, Amend AS, James TY. Malassezia in environmental studies is derived from human inputs. mBio 2025;16(6):e0114225（r3f 已引用）"
+    },
+    {
+      "name": "限制性马拉色菌",
+      "level": "C",
+      "reason": "皮肤最常见的马拉色菌；医学审核未核到新生儿血流感染病例",
+      "evidence_record": {
+        "related_case": "FDMS0000481 限制性马拉色菌 SMRN 4 对 NC 23",
+        "numbers_file": "results/e1_floor_guard_r3c_allrestore/review_allowed_gold_P2_r2rule_v2_放行条件.tsv",
+        "lines": [
+          17,
+          35
+        ],
+        "cross_check": "results/plan_9_10_11/e1_gold_items_all_train.tsv 第 402 行 smrn=4.0 nc=23.0",
+        "train_membership": "split_train.tsv 第 271 行 = FDMS0000481"
+      },
+      "source": "Findley K, et al. Topographic diversity of fungal and bacterial communities in human skin. Nature 2013;498(7454):367-370（PubMed 23698366 核对卷期页一致）；RAHIMLOU25：Rahimlou S, Amend AS, James TY. Malassezia in environmental studies is derived from human inputs. mBio 2025;16(6):e0114225（r3f 已引用）"
+    },
+    {
+      "name": "合轴马拉色菌",
+      "level": "C",
+      "source": "沿用 r3f skin_fungi 名单"
+    },
+    {
+      "name": "马拉色菌属",
+      "level": "C",
+      "match": "genus",
+      "source": "沿用 r3f skin_fungi 名单（未定种）"
+    }
+  ],
+  "malassezia_notes": [
+    "C 级不等于删除：FDMS0000459 球形马拉色菌、FDMS0000481 限制性马拉色菌的金标仍是 P2，主口径仍是 A 层全部恢复；写入「金标口径问题」局限。",
+    "「本审核未核到」指没有找到新生儿血流感染的病例文献，不代表文献证明它从不致病；以后若核到可靠病例，再改为 B。",
+    "B 级只限表里列明的种，不许泛化到属级。"
+  ],
+  "B_pending_sources": [],
+  "B_genus_level_note": "肠球菌属、念珠菌属为医学审核举例时按属列出；马拉色菌的 B 级只限糠枇、厚皮两种，不泛化到属级"
+}

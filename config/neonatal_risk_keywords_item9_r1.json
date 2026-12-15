@@ -1,0 +1,53 @@
+{
+  "version": "neonatal_risk_keywords_item9_r1_20261216",
+  "written_without_looking_at_cases": true,
+  "specimen": "全部为新生儿血标本（mac_inputs2/README L1；kg_output/KG_Introduction.md L5/L107/L181）",
+  "primary_source": "中华医学会儿科学分会新生儿学组, 中国医师协会新生儿科医师分会感染专业委员会. 新生儿败血症诊断及治疗专家共识（2019年版）. 中华儿科杂志 2019;57(4):252-257. DOI 10.3760/cma.j.issn.0578-1310.2019.04.005（已读取全文网页版）",
+  "text_fields": ["主诉", "入院诊断-病程录"],
+  "negation": {"prefixes": ["无", "未", "否认", "不伴", "排除"], "window_chars": 3, "rule": "关键词前 3 个字符内出现否定前缀则记为否定，不计命中；否定写法在交付中单列"},
+  "categories": {
+    "umbilical_catheter": {
+      "label": "脐静脉/脐动脉置管",
+      "keywords": ["脐静脉置管", "脐动脉置管", "脐血管置管", "脐静脉导管", "脐动脉导管", "UVC", "UAC"],
+      "source": "2019 共识 二（二）LOS 2．有创诊疗措施：机械通气、中心静脉置管、脐动脉或静脉置管以及肠外营养等都是LOS明确的危险因素"
+    },
+    "central_line_picc": {
+      "label": "PICC 或中心静脉置管",
+      "keywords": ["PICC", "picc", "中心静脉置管", "中心静脉导管", "经外周静脉置入中心静脉", "CVC", "深静脉置管", "深静脉导管"],
+      "source": "2019 共识 二（二）LOS 2．有创诊疗措施（中心静脉置管）；三、病原菌：CONS……多见于早产儿，尤其长期动脉或静脉置管者。PICC 一词原文未出现，作为中心静脉导管的一种按同义写法列入【交医学审核】"
+    },
+    "preterm_lbw": {
+      "label": "早产、低出生体重",
+      "keywords": ["早产", "低出生体重", "极低出生体重", "超低出生体重", "低体重儿"],
+      "source": "2019 共识 二（一）EOS 1．早产和（或）低出生体重儿：早产和（或）低出生体重儿是EOS最重要的危险因素；二（二）LOS 1．早产和（或）低出生体重儿是LOS首要的危险因素",
+      "caveat": "「早产」可能出现在「早产儿配方」等非诊断语境，抽查时记录"
+    },
+    "mechanical_ventilation": {
+      "label": "机械通气",
+      "keywords": ["机械通气", "呼吸机", "气管插管", "有创通气", "辅助通气", "CPAP", "NCPAP"],
+      "source": "2019 共识 二（二）LOS 2．有创诊疗措施（机械通气）；三、病原菌：气管插管机械通气患儿以革兰阴性菌……多见"
+    },
+    "parenteral_nutrition": {
+      "label": "肠外营养",
+      "keywords": ["肠外营养", "静脉营养", "静脉高营养", "脂肪乳", "TPN"],
+      "source": "2019 共识 二（二）LOS 2．有创诊疗措施（肠外营养）；医学审核：糠秕马拉色菌可在接受静脉脂肪乳的新生儿中引起导管相关真菌血症"
+    },
+    "late_onset_age": {
+      "label": "晚发型日龄（>3 日龄）",
+      "keywords": [],
+      "method": "不用关键词，用 cases.parquet 的 TestHours（宏基因检测时日龄，小时）判断：TestHours > 72 记为晚发型日龄；TestHours 缺失记为未知",
+      "source": "2019 共识 一、定义：EOS一般发病时间≤3日龄，LOS一般>3日龄",
+      "caveat": "TestHours 是检测时日龄，不等于发病日龄，只作近似"
+    }
+  },
+  "case_positive_rule": "任一类关键词命中（非否定）或晚发型日龄成立，记为该例「新生儿高危因素阳性」；各类分别报告",
+  "target_items": "漏斗三组中属于 r3f colonizer_or_reagent_cn 的 skin_CoNS、skin_other、skin_fungi、oral_commensal 的条目（皮肤菌和口腔菌）；试剂/环境菌不算",
+  "criterion_predeclared": {
+    "primary": "皮肤菌和口腔菌条目中，所在病例高危因素阳性比例：漏选组 A 与已报对组 B 都比背景组 C 高至少 10 个百分点，且 A vs C、B vs C 的 Fisher 精确检验（双侧）p < 0.05，才算有区分力",
+    "secondary_descriptive": "各类高危因素分别的比例，只作描述",
+    "if_negative": "按负结果结项，不调大模型，不接按折规则",
+    "if_positive": "再申请接成按折规则（评折 k 只用折 1−k 拟合，与 r15 同口径）",
+    "usage": "只作标注和描述，不删除、不补报、不改 P1/P2"
+  },
+  "manual_check": "固定 seed=20261216 从训练集中抽 20 例（不看抽取结果），人工逐例核对抽取是否正确，报准确率"
+}

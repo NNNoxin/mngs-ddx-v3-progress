@@ -1,0 +1,893 @@
+group	species	kb_level	kb_match	n	smrn_median	nc_median	smrn_lt_nc
+A_missed_141	痤疮丙酸杆菌	C	skin_other:痤疮丙酸杆菌	55	4.0	16.0	44
+A_missed_141	奥斯陆莫拉菌	C	skin_other:奥斯陆莫拉菌	18	2.0	1.5	5
+A_missed_141	限制性马拉色菌	C	马拉色菌逐种裁定:限制性马拉色菌	13	3.0	11.0	9
+A_missed_141	表皮葡萄球菌	B	凝固酶阴性葡萄球菌	7	1.0	0.0	2
+A_missed_141	轻型链球菌	C	oral_commensal:轻型链球菌	6	1.0	0.0	1
+A_missed_141	近平滑念珠菌	B	念珠菌属	6	2.0	0.5	0
+A_missed_141	结核分枝杆菌复合群	A	never_drop种名单或MTBC	5	1.5	0.0	0
+A_missed_141	头葡萄球菌	B	凝固酶阴性葡萄球菌	4	1.0	0.5	1
+A_missed_141	藤黄微球菌	C	skin_other:微球菌属	4	1.5	3.5	3
+A_missed_141	人葡萄球菌	B	凝固酶阴性葡萄球菌	3	1.0	0.0	0
+A_missed_141	溶血葡萄球菌	D		2	1.0	5.0	1
+A_missed_141	球形马拉色菌	C	马拉色菌逐种裁定:球形马拉色菌	2	1.0	2.5	1
+A_missed_141	粘金黄棒状杆菌	D		2	1.5	0.5	0
+A_missed_141	肺炎克雷伯菌	B	肺炎克雷伯菌	2	6.5	0.0	0
+A_missed_141	副血链球菌	C	oral_commensal:副血链球菌	1	5.0	0.0	0
+A_missed_141	唾液乳杆菌	D		1	7.0	0.0	0
+A_missed_141	嗜麦芽窄食单胞菌	D		1	150.0	24.0	0
+A_missed_141	奇异变形杆菌	D		1	17.0	0.0	0
+A_missed_141	白色念珠菌	B	念珠菌属	1	1.0	0.0	0
+A_missed_141	科氏葡萄球菌	D		1	3.0	0.0	0
+A_missed_141	糠枇马拉色菌	B	糠枇马拉色菌	1	1.0	0.0	0
+A_missed_141	纹带棒状杆菌	D		1	3.0	0.0	0
+A_missed_141	血链球菌	D		1	1.0	0.0	0
+A_missed_141	路邓葡萄球菌	D		1	3.0	0.0	0
+A_missed_141	颗粒丙酸杆菌	C	skin_other:颗粒丙酸杆菌	1	3.0	2.0	0
+A_missed_141	鲍曼不动杆菌	D		1	33.0	8.0	0
+B_e1_correct_P2only_257	痤疮丙酸杆菌	C	skin_other:痤疮丙酸杆菌	54	8.0	15.5	33
+B_e1_correct_P2only_257	奥斯陆莫拉菌	C	skin_other:奥斯陆莫拉菌	29	6.0	2.0	7
+B_e1_correct_P2only_257	藤黄微球菌	C	skin_other:微球菌属	24	5.0	1.0	4
+B_e1_correct_P2only_257	表皮葡萄球菌	B	凝固酶阴性葡萄球菌	23	4.0	1.0	0
+B_e1_correct_P2only_257	近平滑念珠菌	B	念珠菌属	22	5.5	0.0	0
+B_e1_correct_P2only_257	人葡萄球菌	B	凝固酶阴性葡萄球菌	15	4.0	0.0	0
+B_e1_correct_P2only_257	限制性马拉色菌	C	马拉色菌逐种裁定:限制性马拉色菌	15	5.0	2.0	3
+B_e1_correct_P2only_257	头葡萄球菌	B	凝固酶阴性葡萄球菌	12	4.0	0.0	0
+B_e1_correct_P2only_257	结核分枝杆菌复合群	A	never_drop种名单或MTBC	9	1.0	0.0	0
+B_e1_correct_P2only_257	轻型链球菌	C	oral_commensal:轻型链球菌	9	5.0	1.0	0
+B_e1_correct_P2only_257	口腔链球菌	C	oral_commensal:口腔链球菌	4	13.0	0.0	0
+B_e1_correct_P2only_257	溶血葡萄球菌	D		4	7.0	0.0	0
+B_e1_correct_P2only_257	球形马拉色菌	C	马拉色菌逐种裁定:球形马拉色菌	4	4.0	1.0	1
+B_e1_correct_P2only_257	糠枇马拉色菌	B	糠枇马拉色菌	4	2.5	0.0	0
+B_e1_correct_P2only_257	非发酵棒状杆菌	D		4	4.0	0.0	0
+B_e1_correct_P2only_257	久坐皮肤球菌	D		3	4.0	0.0	0
+B_e1_correct_P2only_257	缓症链球菌	C	oral_commensal:缓症链球菌	3	8.0	6.0	2
+B_e1_correct_P2only_257	鲍曼不动杆菌	D		3	52.0	0.0	0
+B_e1_correct_P2only_257	科氏葡萄球菌	D		2	36.0	0.5	0
+B_e1_correct_P2only_257	颗粒丙酸杆菌	C	skin_other:颗粒丙酸杆菌	2	3.0	0.0	0
+B_e1_correct_P2only_257	亚特兰大莫拉菌	D		1	8.0	0.0	0
+B_e1_correct_P2only_257	副流感嗜血杆菌	D		1	42.0	0.0	0
+B_e1_correct_P2only_257	医院不动杆菌	D		1	103.0	5.0	0
+B_e1_correct_P2only_257	单形拟杆菌	D		1	37.0	0.0	0
+B_e1_correct_P2only_257	嗜麦芽窄食单胞菌	D		1	2381.0	21.0	0
+B_e1_correct_P2only_257	屎肠球菌	B	肠球菌属	1	6.0	0.0	0
+B_e1_correct_P2only_257	快速解脲棒杆菌	D		1	15.0	0.0	0
+B_e1_correct_P2only_257	新生隐球菌	A	never_drop种名单或MTBC	1	1.0	0.0	0
+B_e1_correct_P2only_257	日本马拉色菌	C	skin_fungi:马拉色菌属	1	6.0	0.0	0
+B_e1_correct_P2only_257	沃氏葡萄球菌	B	凝固酶阴性葡萄球菌	1	10.0	0.0	0
+B_e1_correct_P2only_257	血链球菌	D		1	6.0	0.0	0
+B_e1_correct_P2only_257	金黄色葡萄球菌	B	金黄色葡萄球菌	1	147.0	5.0	0
+C_background_e1neg	铜绿假单胞菌	D		307	9.0	57.0	241
+C_background_e1neg	强壮芽孢杆菌	D		289	4.0	3.0	94
+C_background_e1neg	-	D		266	3.0	0.0	63
+C_background_e1neg	嗜麦芽窄食单胞菌	D		232	3.0	17.5	205
+C_background_e1neg	柔嫩艾美耳球虫	D		227	2.0	1.0	33
+C_background_e1neg	粘质沙雷菌	D		226	3.0	6.0	148
+C_background_e1neg	停乳链球菌	D		179	3.0	0.0	1
+C_background_e1neg	痤疮丙酸杆菌	C	skin_other:痤疮丙酸杆菌	159	2.0	21.0	149
+C_background_e1neg	鲍曼不动杆菌	D		137	3.0	4.0	69
+C_background_e1neg	宫崎氏并殖吸虫	D		127	1.0	0.0	11
+C_background_e1neg	噬油假单胞菌	D		114	1.0	3.0	69
+C_background_e1neg	奥斯陆莫拉菌	C	skin_other:奥斯陆莫拉菌	107	2.0	12.0	86
+C_background_e1neg	琼氏不动杆菌	D		105	2.0	4.0	63
+C_background_e1neg	神仙鱼分枝杆菌	D		94	1.0	0.0	2
+C_background_e1neg	大肠埃希菌	B	大肠埃希菌	88	1.0	0.0	20
+C_background_e1neg	限制性马拉色菌	C	马拉色菌逐种裁定:限制性马拉色菌	87	1.0	5.0	62
+C_background_e1neg	金黄色葡萄球菌	B	金黄色葡萄球菌	84	2.0	4.0	42
+C_background_e1neg	多主棒孢霉菌	D		82	1.0	0.0	0
+C_background_e1neg	野油菜黄单胞菌	D		82	1.0	5.5	54
+C_background_e1neg	皮氏罗尔斯顿菌	C	reagent_environment:罗尔斯顿菌属	76	1.0	2.0	38
+C_background_e1neg	阿萨西毛孢子菌	D		70	1.0	0.0	0
+C_background_e1neg	约氏不动杆菌	D		66	1.0	2.0	34
+C_background_e1neg	日本慢生根瘤菌	C	reagent_environment:慢生根瘤菌属	64	1.0	6.0	46
+C_background_e1neg	吉洛不动杆菌	D		63	2.0	3.0	33
+C_background_e1neg	粪产碱杆菌	D		59	1.0	2.0	30
+C_background_e1neg	毛首鞭形线虫	D		56	1.0	0.0	0
+C_background_e1neg	藤黄微球菌	C	skin_other:微球菌属	56	1.0	3.0	32
+C_background_e1neg	肺炎克雷伯菌	B	肺炎克雷伯菌	55	1.0	1.0	18
+C_background_e1neg	中间苍白杆菌	D		54	1.0	3.0	26
+C_background_e1neg	棘阿米巴*	D		53	1.0	0.0	19
+C_background_e1neg	荧光假单胞菌	D		53	1.0	1.0	13
+C_background_e1neg	人苍白杆菌	D		51	1.0	2.0	26
+C_background_e1neg	斯氏假单胞菌	D		51	1.0	1.0	16
+C_background_e1neg	食酸代尔夫特菌	C	reagent_environment:食酸代尔夫特菌	51	1.0	1.0	13
+C_background_e1neg	矢野口鞘脂菌	D		47	1.0	4.0	27
+C_background_e1neg	阿氏肠杆菌	D		47	1.0	0.0	16
+C_background_e1neg	副流感嗜血杆菌	D		46	1.0	0.0	11
+C_background_e1neg	摩氏摩根菌	D		43	15.0	74.0	30
+C_background_e1neg	耐辐射甲基杆菌	C	reagent_environment:甲基杆菌属	43	1.0	3.0	22
+C_background_e1neg	污染伯克霍尔德菌	D		41	1.0	2.0	19
+C_background_e1neg	近平滑念珠菌	B	念珠菌属	41	1.0	0.0	11
+C_background_e1neg	少动鞘氨醇单胞菌	C	reagent_environment:鞘氨醇单胞菌属	40	1.0	1.0	17
+C_background_e1neg	支气管脓毒鲍特菌	D		40	1.0	0.0	0
+C_background_e1neg	洛菲不动杆菌	D		38	1.0	1.5	13
+C_background_e1neg	间日疟原虫	D		36	1.0	0.0	0
+C_background_e1neg	日勾维多源杆菌	D		35	1.0	1.0	10
+C_background_e1neg	水生丛毛单胞菌	D		35	1.0	7.0	18
+C_background_e1neg	缺陷短波单胞菌	D		34	1.0	1.5	16
+C_background_e1neg	表皮葡萄球菌	B	凝固酶阴性葡萄球菌	34	1.0	1.0	10
+C_background_e1neg	布氏诺卡菌	A	never_drop种名单或MTBC	33	1.0	0.0	0
+C_background_e1neg	栖稻假单胞菌	D		33	1.0	1.0	8
+C_background_e1neg	沼泽库克菌	D		32	1.0	0.5	12
+C_background_e1neg	睾丸酮丛毛单胞菌	D		32	1.0	2.0	13
+C_background_e1neg	产气克雷伯菌	D		31	1.0	0.0	8
+C_background_e1neg	多刺形鞘氨醇单胞菌	C	reagent_environment:鞘氨醇单胞菌属	31	1.0	1.0	12
+C_background_e1neg	耐金属贪铜菌	C	reagent_environment:贪铜菌属	31	1.0	3.0	17
+C_background_e1neg	甜瓜鞘氨醇单胞菌	C	reagent_environment:鞘氨醇单胞菌属	30	1.0	1.5	13
+C_background_e1neg	皮特不动杆菌	D		30	1.0	1.0	8
+C_background_e1neg	医院不动杆菌	D		29	1.0	0.0	2
+C_background_e1neg	法老嗜盐碱单孢菌	D		29	1.0	2.0	16
+C_background_e1neg	红城红球菌	D		29	2.0	5.0	17
+C_background_e1neg	弗劳地柠檬酸杆菌	D		28	1.0	1.0	11
+C_background_e1neg	泡囊短波单胞菌	D		28	1.0	2.5	14
+C_background_e1neg	脓肿分枝杆菌	A	never_drop种名单或MTBC	28	1.0	0.0	2
+C_background_e1neg	螺纹氢噬胞菌	D		28	1.0	1.0	9
+C_background_e1neg	丙酸杆菌*	D		27	1.0	2.0	14
+C_background_e1neg	密歇根克雷伯菌	D		27	1.0	0.0	7
+C_background_e1neg	织片草螺菌	D		27	1.0	1.0	8
+C_background_e1neg	抗辐射不动杆菌	D		26	1.0	0.0	2
+C_background_e1neg	洋葱伯克霍尔德菌	D		26	1.0	0.0	6
+C_background_e1neg	颗粒丙酸杆菌	C	skin_other:颗粒丙酸杆菌	25	1.0	1.0	9
+C_background_e1neg	马来布鲁线虫	D		25	1.0	0.0	0
+C_background_e1neg	别列津不动杆菌	D		24	1.0	1.0	7
+C_background_e1neg	燕麦食酸菌	D		24	1.0	0.0	5
+C_background_e1neg	球形马拉色菌	C	马拉色菌逐种裁定:球形马拉色菌	24	1.0	0.5	9
+C_background_e1neg	稳定伯克霍尔德菌	D		24	1.0	0.0	5
+C_background_e1neg	龟分枝杆菌	D		24	1.0	2.0	13
+C_background_e1neg	产碱假单胞菌	D		23	1.0	0.0	6
+C_background_e1neg	寡养慢生根瘤菌	C	reagent_environment:慢生根瘤菌属	22	1.0	1.0	6
+C_background_e1neg	神户肠杆菌	D		22	1.0	0.0	3
+C_background_e1neg	肺炎支原体	A	never_drop种名单或MTBC	22	1.0	0.0	2
+C_background_e1neg	迪斯帕内阿米巴	D		22	1.0	0.0	1
+C_background_e1neg	人葡萄球菌	B	凝固酶阴性葡萄球菌	21	1.0	0.0	5
+C_background_e1neg	分枝甲基杆菌	C	reagent_environment:甲基杆菌属	21	1.0	0.0	4
+C_background_e1neg	普通裂褶菌	D		21	1.0	0.0	0
+C_background_e1neg	食酸菌*	D		21	1.0	3.0	10
+C_background_e1neg	分枝杆菌*	D		20	1.0	0.0	2
+C_background_e1neg	沼泽红假单胞菌	D		20	1.0	0.0	1
+C_background_e1neg	蒂莫内马赛菌	D		20	1.0	0.0	5
+C_background_e1neg	争论贪噬菌	D		19	1.0	1.0	6
+C_background_e1neg	假单胞菌*	D		19	1.0	2.0	9
+C_background_e1neg	好热黄厌氧芽孢杆菌	D		19	1.0	0.0	0
+C_background_e1neg	水管致黑栖热菌	D		19	1.0	0.0	6
+C_background_e1neg	粪肠球菌	B	肠球菌属	19	1.0	0.0	0
+C_background_e1neg	棒状杆菌*	D		18	1.0	0.0	1
+C_background_e1neg	维龙假单胞菌	D		18	1.0	0.0	3
+C_background_e1neg	霍氏肠杆菌	D		18	1.0	1.5	7
+C_background_e1neg	乌尔新不动杆菌	D		17	1.0	5.0	8
+C_background_e1neg	新型冠状病毒	D		17	1.0	0.0	1
+C_background_e1neg	口腔链球菌	C	oral_commensal:口腔链球菌	16	1.0	0.0	0
+C_background_e1neg	土壤杆菌*	D		16	1.0	0.0	3
+C_background_e1neg	拥挤棒状杆菌	C	skin_other:拥挤棒状杆菌	16	1.0	0.5	2
+C_background_e1neg	日本血吸虫	D		16	1.0	0.0	0
+C_background_e1neg	烟曲霉	D		16	1.0	0.0	0
+C_background_e1neg	非脱羧勒克菌	D		16	1.0	0.0	2
+C_background_e1neg	嗜热脂肪地芽孢杆菌	D		15	1.0	0.0	0
+C_background_e1neg	小肠肠球菌	B	肠球菌属	15	1.0	0.0	0
+C_background_e1neg	屎肠球菌	B	肠球菌属	15	1.0	0.0	0
+C_background_e1neg	接近棒状杆菌	D		15	1.0	0.0	2
+C_background_e1neg	摩氏假单胞菌	D		15	1.0	0.0	3
+C_background_e1neg	解甘露醇罗尔斯顿菌	C	reagent_environment:罗尔斯顿菌属	15	1.0	0.0	0
+C_background_e1neg	豆科根瘤菌	D		15	1.0	0.0	6
+C_background_e1neg	路德维希肠杆菌	D		15	1.0	0.0	3
+C_background_e1neg	轻型链球菌	C	oral_commensal:轻型链球菌	15	1.0	0.0	3
+C_background_e1neg	嗜根库克菌	D		14	1.0	0.5	4
+C_background_e1neg	类少动鞘氨醇单胞菌	C	reagent_environment:鞘氨醇单胞菌属	14	1.0	0.0	1
+C_background_e1neg	缓症链球菌	C	oral_commensal:缓症链球菌	14	1.0	0.0	1
+C_background_e1neg	门多萨假单胞菌	D		14	1.0	0.0	2
+C_background_e1neg	阴沟肠杆菌	D		14	1.0	0.0	2
+C_background_e1neg	危害罗尔斯顿菌	C	reagent_environment:罗尔斯顿菌属	13	1.0	0.0	3
+C_background_e1neg	头葡萄球菌	B	凝固酶阴性葡萄球菌	13	1.0	0.0	0
+C_background_e1neg	蒙氏假单胞菌	D		13	1.0	0.0	1
+C_background_e1neg	黏液罗氏菌	C	oral_commensal:罗氏菌属	13	1.0	0.0	1
+C_background_e1neg	人呼吸道病毒3型（人副流感病毒3型）	D		12	2.0	0.0	2
+C_background_e1neg	伊朗分枝杆菌	D		12	1.0	0.0	2
+C_background_e1neg	偶发分枝杆菌	D		12	1.0	0.0	0
+C_background_e1neg	卡他莫拉菌	D		12	1.0	0.0	1
+C_background_e1neg	口腔放线菌	D		12	1.0	0.0	0
+C_background_e1neg	恶臭假单胞菌	D		12	1.0	0.5	3
+C_background_e1neg	斑头雁不动杆菌	D		12	1.0	0.0	3
+C_background_e1neg	极库克菌	D		12	1.0	0.5	1
+C_background_e1neg	森林亚栖热菌	D		12	1.0	0.0	0
+C_background_e1neg	生信模拟阳性对照	D		12	1.0	1.0	0
+C_background_e1neg	鞭毛甲基芽孢杆菌	D		12	1.0	0.0	1
+C_background_e1neg	不动杆菌*	D		11	1.0	0.0	0
+C_background_e1neg	乳明串珠菌	D		11	1.0	0.0	0
+C_background_e1neg	人类疱疹病毒5型(CMV)	D		11	1.0	0.0	0
+C_background_e1neg	动物双歧杆菌	D		11	1.0	1.0	3
+C_background_e1neg	土微球菌	C	skin_other:微球菌属	11	1.0	0.0	1
+C_background_e1neg	大芬戈尔德菌	D		11	1.0	0.0	1
+C_background_e1neg	木糖氧化无色杆菌	D		11	1.0	0.0	3
+C_background_e1neg	束红球菌	D		11	1.0	0.0	0
+C_background_e1neg	溶血不动杆菌	D		11	1.0	0.0	1
+C_background_e1neg	粘金黄棒状杆菌	D		11	1.0	1.0	5
+C_background_e1neg	细小不动杆菌	D		11	1.0	1.0	4
+C_background_e1neg	自养黄色杆菌	D		11	1.0	0.0	2
+C_background_e1neg	锡兰钩口线虫	D		11	1.0	0.0	0
+C_background_e1neg	黄褐假单胞菌	D		11	1.0	0.0	1
+C_background_e1neg	产左聚糖微杆菌	D		10	1.0	0.0	0
+C_background_e1neg	人芽囊原虫	D		10	1.0	0.0	0
+C_background_e1neg	单不动杆菌	D		10	1.0	0.5	3
+C_background_e1neg	单独棒状杆菌	D		10	1.0	0.0	1
+C_background_e1neg	卵形毛孢子菌	D		10	1.0	0.0	0
+C_background_e1neg	巨大芽孢杆菌	D		10	1.0	0.0	0
+C_background_e1neg	快速解脲棒杆菌	D		10	1.0	0.0	1
+C_background_e1neg	柠檬两面神菌	D		10	1.0	0.0	0
+C_background_e1neg	根癌土壤杆菌	D		10	1.0	0.0	1
+C_background_e1neg	溶血葡萄球菌	D		10	1.0	0.0	2
+C_background_e1neg	球形枝孢霉	D		10	1.0	0.0	1
+C_background_e1neg	类氧化微杆菌	D		10	1.0	1.5	5
+C_background_e1neg	糠枇马拉色菌	B	糠枇马拉色菌	10	1.0	0.0	0
+C_background_e1neg	细环病毒	D		10	1.5	0.0	3
+C_background_e1neg	脱硫化曲菌*	D		10	1.0	0.0	0
+C_background_e1neg	香坊肠杆菌	D		10	1.0	0.0	0
+C_background_e1neg	久坐皮肤球菌	D		9	1.0	0.0	1
+C_background_e1neg	乳酪短杆菌	D		9	1.0	0.0	2
+C_background_e1neg	假肺炎链球菌	D		9	1.0	0.0	0
+C_background_e1neg	柄杆菌*	D		9	1.0	1.0	3
+C_background_e1neg	沃氏葡萄球菌	B	凝固酶阴性葡萄球菌	9	1.0	0.0	1
+C_background_e1neg	淋病奈瑟球菌	D		9	1.0	0.0	0
+C_background_e1neg	离中不粘柄菌	D		9	1.0	3.0	5
+C_background_e1neg	类肺炎克雷伯菌	D		9	1.0	0.0	1
+C_background_e1neg	绿针假单胞菌	D		9	1.0	0.0	0
+C_background_e1neg	肝片吸虫	D		9	1.0	0.0	0
+C_background_e1neg	不适无色杆菌	D		8	2.0	0.0	2
+C_background_e1neg	人类疱疹病毒4型(EBV)	D		8	1.0	3.0	4
+C_background_e1neg	人金黄杆菌	D		8	1.5	0.0	1
+C_background_e1neg	伊氏副球菌	D		8	1.0	0.0	0
+C_background_e1neg	卫氏并殖吸虫	D		8	1.0	0.0	0
+C_background_e1neg	卷曲乳杆菌	D		8	1.0	0.0	1
+C_background_e1neg	嗜热双歧杆菌	D		8	2.0	0.0	0
+C_background_e1neg	奇异变形杆菌	D		8	1.0	0.0	0
+C_background_e1neg	少见贪铜菌	C	reagent_environment:贪铜菌属	8	1.0	0.0	1
+C_background_e1neg	水居菌*	D		8	1.0	0.0	1
+C_background_e1neg	生癌肠杆菌	D		8	1.0	0.0	0
+C_background_e1neg	盐单胞菌*	D		8	1.5	0.0	1
+C_background_e1neg	红色亚栖热菌	D		8	1.0	0.0	0
+C_background_e1neg	细粒棘球绦虫	D		8	1.0	0.0	0
+C_background_e1neg	血链球菌	D		8	1.0	0.0	2
+C_background_e1neg	赤红球菌	D		8	1.0	0.5	1
+C_background_e1neg	阴道加德纳菌	D		8	1.0	0.0	2
+C_background_e1neg	中度嗜热异常球菌	D		7	1.0	0.0	0
+C_background_e1neg	人类免疫缺陷病毒1型	D		7	3.0	0.0	1
+C_background_e1neg	代尔夫特菌*	D		7	1.0	0.0	2
+C_background_e1neg	假黄单胞菌*	D		7	1.0	0.0	1
+C_background_e1neg	克柔念珠菌	B	念珠菌属	7	1.0	0.0	0
+C_background_e1neg	克罗彭施泰特棒状杆菌	D		7	1.0	0.0	2
+C_background_e1neg	副戈登分枝杆菌	D		7	1.0	0.0	0
+C_background_e1neg	婴儿链球菌	D		7	1.0	0.0	0
+C_background_e1neg	广州管圆线虫	D		7	1.0	0.0	0
+C_background_e1neg	懒惰狡诈菌	D		7	1.0	0.0	0
+C_background_e1neg	水稻固氮螺菌	D		7	1.0	0.0	1
+C_background_e1neg	猫阿菲波菌	D		7	1.0	0.0	0
+C_background_e1neg	玫瑰单胞菌	D		7	1.0	1.0	1
+C_background_e1neg	粘连鞘氨醇单胞菌	C	reagent_environment:鞘氨醇单胞菌属	7	1.0	0.0	0
+C_background_e1neg	结核硬脂酸棒状杆菌	C	skin_other:结核硬脂酸棒状杆菌	7	1.0	0.0	2
+C_background_e1neg	聚多曲霉	D		7	1.0	0.0	0
+C_background_e1neg	胶状红长命菌	D		7	1.0	1.0	1
+C_background_e1neg	菲特烈堡分枝杆菌	D		7	1.0	0.0	0
+C_background_e1neg	葡萄牙棒孢酵母	D		7	2.0	0.0	0
+C_background_e1neg	解脂耶氏酵母	D		7	1.0	0.0	1
+C_background_e1neg	金黄微杆菌	D		7	1.0	0.0	0
+C_background_e1neg	马姆斯伯里分枝杆菌	D		7	1.0	0.0	0
+C_background_e1neg	鲁兰无色杆菌	D		7	1.0	0.0	2
+C_background_e1neg	鼠短状杆菌	D		7	1.0	0.0	0
+C_background_e1neg	中慢生型百脉根根瘤菌	D		6	1.0	0.0	0
+C_background_e1neg	人类细小病毒B19	D		6	1.5	0.0	0
+C_background_e1neg	似蚓蛔线虫	D		6	1.0	0.0	0
+C_background_e1neg	假生殖器棒杆菌	D		6	1.0	0.0	1
+C_background_e1neg	十二指肠钩口线虫	D		6	1.0	0.0	0
+C_background_e1neg	印度毛霉	D		6	1.0	0.0	0
+C_background_e1neg	土生拉乌尔菌	D		6	1.0	0.0	0
+C_background_e1neg	安科纳分枝杆菌	D		6	1.0	0.0	0
+C_background_e1neg	异栖克雷伯菌	D		6	1.0	0.0	1
+C_background_e1neg	微黄奈瑟球菌	D		6	1.0	0.0	0
+C_background_e1neg	惰性乳杆菌	D		6	1.5	0.0	0
+C_background_e1neg	意外布鲁菌	A	never_drop种名单或MTBC	6	1.0	0.0	2
+C_background_e1neg	扭脱甲基杆菌	C	reagent_environment:甲基杆菌属	6	1.0	0.0	0
+C_background_e1neg	无丙二酸柠檬酸杆菌	D		6	1.0	0.0	1
+C_background_e1neg	杨氏柠檬酸杆菌	D		6	1.0	0.0	2
+C_background_e1neg	津巴布韦旋毛虫	D		6	1.0	0.0	0
+C_background_e1neg	申氏不动杆菌	D		6	1.0	0.0	0
+C_background_e1neg	盲肠肠球菌	B	肠球菌属	6	1.0	0.0	0
+C_background_e1neg	砷果菌*	D		6	1.0	0.0	1
+C_background_e1neg	罕见无色杆菌	D		6	1.0	0.0	0
+C_background_e1neg	肺炎链球菌	D		6	1.0	0.5	0
+C_background_e1neg	茎瘤固氮根瘤菌	D		6	1.0	0.0	1
+C_background_e1neg	西宫皮生球菌	D		6	1.5	0.0	0
+C_background_e1neg	达卡气单胞菌	D		6	1.0	0.0	0
+C_background_e1neg	铁还原地杆菌	D		6	1.5	0.0	1
+C_background_e1neg	阴沟肠杆菌复合群	D		6	1.0	0.0	1
+C_background_e1neg	马赛菌*	D		6	1.0	0.0	0
+C_background_e1neg	鹰嘴豆中间根瘤菌	D		6	1.0	0.5	2
+C_background_e1neg	乳酸乳球菌	D		5	1.0	0.0	1
+C_background_e1neg	人呼吸道合胞病毒B型	D		5	1.0	0.0	1
+C_background_e1neg	克利夫兰劳森菌	D		5	1.0	0.0	0
+C_background_e1neg	克洛德纤毛菌	D		5	1.0	0.0	0
+C_background_e1neg	凝固芽孢杆菌	D		5	1.0	0.0	0
+C_background_e1neg	创伤弧菌	D		5	1.0	0.0	0
+C_background_e1neg	噬异物鞘脂菌	D		5	1.0	0.0	1
+C_background_e1neg	多噬伯克霍尔德菌	D		5	1.0	0.0	0
+C_background_e1neg	奇异劳特罗普菌	D		5	1.0	0.0	1
+C_background_e1neg	干燥棒状杆菌	D		5	1.0	0.0	0
+C_background_e1neg	恶臭马赛菌	D		5	1.0	0.0	0
+C_background_e1neg	新诺卡菌	A	never_drop种名单或MTBC	5	1.0	0.0	0
+C_background_e1neg	日本马拉色菌	C	skin_fungi:马拉色菌属	5	1.0	0.0	0
+C_background_e1neg	曼氏血吸虫	D		5	1.0	0.0	0
+C_background_e1neg	气罗氏菌	C	oral_commensal:罗氏菌属	5	1.0	0.0	0
+C_background_e1neg	深海微杆菌	D		5	1.0	0.0	0
+C_background_e1neg	狒狒巴拉姆希阿米巴	D		5	1.0	0.0	0
+C_background_e1neg	猪尾猴疟原虫	D		5	1.0	0.0	0
+C_background_e1neg	猴葡萄球菌	D		5	1.0	0.0	0
+C_background_e1neg	班氏吴策线虫	D		5	1.0	0.0	0
+C_background_e1neg	甲基杆菌*	D		5	1.0	1.0	0
+C_background_e1neg	白喉棒状杆菌	D		5	1.0	0.0	0
+C_background_e1neg	白色念珠菌	B	念珠菌属	5	1.0	0.0	0
+C_background_e1neg	类球红细菌	D		5	1.0	0.0	0
+C_background_e1neg	粘着剑菌	D		5	1.0	2.0	1
+C_background_e1neg	色球藻*	D		5	1.0	0.0	1
+C_background_e1neg	艾美耳球虫*	D		5	1.0	0.0	0
+C_background_e1neg	草分枝杆菌	D		5	1.0	0.0	0
+C_background_e1neg	萘降解极单胞菌	D		5	1.0	0.0	1
+C_background_e1neg	里拉微球菌	C	skin_other:微球菌属	5	1.0	0.0	0
+C_background_e1neg	食清洁剂细小棒菌	D		5	1.0	0.0	0
+C_background_e1neg	黄色弗莱德门菌	D		5	1.0	0.0	1
+C_background_e1neg	鼻病毒A型	D		5	1.0	0.0	0
+C_background_e1neg	齿放线菌	D		5	2.0	0.0	0
+C_background_e1neg	丁酸梭菌	D		4	4.0	0.0	0
+C_background_e1neg	丛毛单胞菌*	D		4	1.0	0.0	1
+C_background_e1neg	产吲哚金黄杆菌	D		4	1.0	0.0	0
+C_background_e1neg	产黑色普雷沃菌	D		4	1.0	0.0	0
+C_background_e1neg	人多瘤病毒1型(BK多瘤病毒）	D		4	2.0	4.0	3
+C_background_e1neg	人类偏肺病毒	D		4	1.0	0.0	0
+C_background_e1neg	人类疱疹病毒1型(HSV1)	D		4	1.0	0.0	0
+C_background_e1neg	人类腺病毒3型	D		4	1.0	3.0	2
+C_background_e1neg	克氏钩端螺旋体	D		4	1.0	0.0	0
+C_background_e1neg	副血链球菌	C	oral_commensal:副血链球菌	4	1.0	0.0	0
+C_background_e1neg	变异棒状杆菌	D		4	2.0	0.0	0
+C_background_e1neg	和平空间站伊丽莎白菌	D		4	1.0	0.0	1
+C_background_e1neg	咽峡炎链球菌	D		4	1.0	0.0	1
+C_background_e1neg	嗜氨基氨基杆菌	D		4	1.0	0.0	0
+C_background_e1neg	嗜热链球菌	D		4	1.0	0.0	0
+C_background_e1neg	嗜酸乳杆菌	D		4	1.0	0.5	1
+C_background_e1neg	奥布分枝杆菌	D		4	2.0	0.0	0
+C_background_e1neg	支气管戈登菌	D		4	1.5	0.0	0
+C_background_e1neg	无乳链球菌	B	无乳链球菌	4	1.0	0.0	0
+C_background_e1neg	无枝菌酸棒状杆菌	D		4	1.0	0.0	0
+C_background_e1neg	棒形盐美丽菌	D		4	1.0	0.5	1
+C_background_e1neg	植生拉乌尔菌	D		4	1.0	1.0	0
+C_background_e1neg	气囊栖水菌	D		4	1.0	0.0	0
+C_background_e1neg	水生甲基杆菌	C	reagent_environment:甲基杆菌属	4	1.0	1.0	2
+C_background_e1neg	沃克曼柠檬酸杆菌	D		4	1.0	0.0	1
+C_background_e1neg	波罗的海希瓦菌	D		4	1.0	0.5	1
+C_background_e1neg	泪嗜胨菌	D		4	1.0	0.0	0
+C_background_e1neg	清酒乳杆菌	D		4	1.5	2.0	2
+C_background_e1neg	溶血嗜血杆菌	D		4	1.0	0.0	0
+C_background_e1neg	猪链球菌	D		4	1.0	0.0	0
+C_background_e1neg	痢疾志贺菌	D		4	1.0	0.0	0
+C_background_e1neg	碱湖迪茨菌	D		4	1.0	0.0	0
+C_background_e1neg	科氏葡萄球菌	D		4	1.0	0.0	0
+C_background_e1neg	纹带棒状杆菌	D		4	1.0	0.5	0
+C_background_e1neg	考恩氏小浴氏菌	D		4	1.0	0.0	0
+C_background_e1neg	肝炎GB病毒C型	D		4	1.0	0.0	0
+C_background_e1neg	芽球菌*	D		4	1.0	0.0	1
+C_background_e1neg	芽生球菌*	D		4	1.0	0.0	0
+C_background_e1neg	葡萄牙柠檬酸杆菌	D		4	1.0	0.0	0
+C_background_e1neg	豚鼠气单胞菌	D		4	1.5	0.0	0
+C_background_e1neg	钩虫贪铜菌	C	reagent_environment:贪铜菌属	4	1.0	0.0	0
+C_background_e1neg	非发酵棒状杆菌	D		4	1.0	0.0	0
+C_background_e1neg	食树脂假单胞菌	D		4	1.0	0.0	0
+C_background_e1neg	食物短状杆菌	D		4	1.0	0.0	0
+C_background_e1neg	黄曲霉	D		4	1.0	0.0	0
+C_background_e1neg	SEN病毒	D		3	1.0	0.0	0
+C_background_e1neg	上野卟啉单胞菌	D		3	1.0	0.0	0
+C_background_e1neg	丙酸丙酸杆菌	D		3	1.0	0.0	0
+C_background_e1neg	中间普雷沃菌	D		3	1.0	0.0	1
+C_background_e1neg	中间气单胞菌	D		3	1.0	0.0	0
+C_background_e1neg	人多瘤病毒5型	D		3	1.0	0.0	0
+C_background_e1neg	伤口鲍特菌	D		3	1.0	0.0	0
+C_background_e1neg	佩腾科夫葡萄球菌	D		3	1.0	0.0	0
+C_background_e1neg	内氏放线菌	D		3	1.0	0.0	0
+C_background_e1neg	出芽短梗霉	D		3	1.0	0.0	0
+C_background_e1neg	半透明黄单胞菌	D		3	1.0	0.0	0
+C_background_e1neg	双歧杆菌*	D		3	2.0	0.0	0
+C_background_e1neg	吉拉尔迪贪铜菌	C	reagent_environment:贪铜菌属	3	2.0	0.0	1
+C_background_e1neg	唾液链球菌	C	oral_commensal:唾液链球菌	3	1.0	1.0	1
+C_background_e1neg	嗜中温甲基杆菌	C	reagent_environment:甲基杆菌属	3	1.0	0.0	0
+C_background_e1neg	嗜冷气弓形菌	D		3	1.0	0.0	0
+C_background_e1neg	嗜热栖热菌	D		3	1.0	1.0	0
+C_background_e1neg	嗜酸性喜温硫杆菌	D		3	1.0	0.0	0
+C_background_e1neg	土地戈登菌	D		3	1.0	0.0	0
+C_background_e1neg	塞弗特不动杆菌	D		3	1.0	0.0	0
+C_background_e1neg	墨西哥假黄单胞菌	D		3	1.0	0.0	0
+C_background_e1neg	小韦荣球菌	C	oral_commensal:韦荣球菌属	3	1.0	0.0	0
+C_background_e1neg	布氏柠檬酸杆菌	D		3	1.0	0.0	0
+C_background_e1neg	希瓦菌*	D		3	2.0	7.0	2
+C_background_e1neg	异孢耳霉菌	D		3	1.0	0.0	0
+C_background_e1neg	微杆菌*	D		3	1.0	0.0	1
+C_background_e1neg	戈登菌*	D		3	1.0	0.0	1
+C_background_e1neg	拜氏不动杆菌	D		3	1.0	0.0	0
+C_background_e1neg	按蚊伊丽莎白菌	D		3	2.0	0.0	0
+C_background_e1neg	提蒙普雷沃菌	D		3	1.0	0.0	0
+C_background_e1neg	早熟艾美耳球虫	D		3	1.0	0.0	0
+C_background_e1neg	曼氏迭宫绦虫	D		3	1.0	0.0	0
+C_background_e1neg	杀鲑气单胞菌	D		3	1.0	0.0	0
+C_background_e1neg	杆状奈瑟菌	D		3	1.0	0.0	0
+C_background_e1neg	极小短小杆菌	D		3	1.0	0.0	0
+C_background_e1neg	梅氏血吸虫	D		3	1.0	0.0	0
+C_background_e1neg	橙黄绿弯菌	D		3	1.0	0.0	0
+C_background_e1neg	毗邻颗粒链菌	D		3	1.0	0.0	0
+C_background_e1neg	水单胞菌*	D		3	1.0	0.0	0
+C_background_e1neg	派替鲍特菌	D		3	1.0	0.0	0
+C_background_e1neg	浅绿气球菌	D		3	1.0	0.0	0
+C_background_e1neg	浅黄假单胞菌	D		3	1.0	0.0	0
+C_background_e1neg	牙龈二氧化碳嗜纤维菌	D		3	1.0	0.0	1
+C_background_e1neg	牛病毒性腹泻病毒1型	D		3	1.0	0.0	0
+C_background_e1neg	类短状杆菌	D		3	2.0	0.0	0
+C_background_e1neg	类鼻疽伯克霍尔德菌	A	never_drop种名单或MTBC	3	1.0	0.0	0
+C_background_e1neg	结核分枝杆菌复合群	A	never_drop种名单或MTBC	3	1.0	0.0	0
+C_background_e1neg	美州板口线虫	D		3	1.0	0.0	0
+C_background_e1neg	耐受微杆菌	D		3	1.0	0.0	0
+C_background_e1neg	肉桂色迪茨菌	D		3	1.0	0.0	0
+C_background_e1neg	肠道沙门菌	D		3	1.0	0.0	0
+C_background_e1neg	脱硝化无色杆菌	D		3	1.0	0.0	0
+C_background_e1neg	苯基杆菌*	D		3	1.0	0.0	0
+C_background_e1neg	荚膜甲基球菌	D		3	1.0	0.0	0
+C_background_e1neg	解脲弯曲菌	D		3	1.0	0.0	0
+C_background_e1neg	谷氨酸棒状杆菌	D		3	1.0	0.0	0
+C_background_e1neg	费氏中华根瘤菌	D		3	1.0	0.0	0
+C_background_e1neg	青枯罗尔斯顿菌	C	reagent_environment:罗尔斯顿菌属	3	1.0	0.0	0
+C_background_e1neg	马氏贫养杆菌	D		3	1.0	0.0	0
+C_background_e1neg	驹形杆菌*	D		3	1.0	0.0	0
+C_background_e1neg	黄分枝杆菌	D		3	1.0	0.0	0
+C_background_e1neg	龋齿罗氏菌	C	oral_commensal:罗氏菌属	3	1.0	0.0	0
+C_background_e1neg	中慢生根瘤菌*	D		2	1.0	1.0	0
+C_background_e1neg	中间假丝酵母	D		2	1.0	0.0	0
+C_background_e1neg	中间型链球菌	D		2	1.0	2.0	1
+C_background_e1neg	中间硫单胞菌	D		2	1.0	0.5	0
+C_background_e1neg	乙型肝炎病毒	D		2	1.0	0.0	0
+C_background_e1neg	乳酪棒状杆菌	D		2	1.0	0.0	0
+C_background_e1neg	产丙酸丙酸杆菌	D		2	1.0	0.0	0
+C_background_e1neg	产黄青霉	D		2	1.5	0.0	0
+C_background_e1neg	人呼吸道合胞病毒A型	D		2	5475.0	13125.5	1
+C_background_e1neg	人类冠状病毒OC43	D		2	1.0	3.0	1
+C_background_e1neg	人类博卡病毒1型	D		2	1.0	20.5	2
+C_background_e1neg	伤口埃希菌	D		2	1.0	1.0	1
+C_background_e1neg	保护假单胞菌	D		2	1.0	0.0	0
+C_background_e1neg	假白喉棒状杆菌	D		2	1.0	0.0	0
+C_background_e1neg	假肠膜样明串珠菌	D		2	1.0	0.0	0
+C_background_e1neg	假链状双歧杆菌	D		2	1.5	0.0	0
+C_background_e1neg	光滑念珠菌	B	念珠菌属	2	1.0	0.0	0
+C_background_e1neg	克氏库克菌	D		2	2.0	0.0	0
+C_background_e1neg	克氏柠檬酸杆菌	D		2	1.0	0.0	0
+C_background_e1neg	凯斯特丛毛单胞菌	D		2	1.0	0.0	0
+C_background_e1neg	利塞拉斯钩端螺旋体	D		2	1.0	0.0	0
+C_background_e1neg	加氏乳杆菌	D		2	1.0	0.0	0
+C_background_e1neg	华支睾吸虫	D		2	1.0	0.0	0
+C_background_e1neg	卡氏棘阿米巴	D		2	1.0	0.0	0
+C_background_e1neg	变异库克菌	D		2	1.0	0.0	0
+C_background_e1neg	口普雷沃菌	D		2	1.5	0.0	0
+C_background_e1neg	台湾贪铜菌	C	reagent_environment:贪铜菌属	2	1.0	0.0	0
+C_background_e1neg	哥莫嗜盐棒菌	D		2	1.0	0.0	0
+C_background_e1neg	喜脂黄色棒杆菌	D		2	1.0	0.5	0
+C_background_e1neg	嗜水气单胞菌	D		2	4.0	13.0	1
+C_background_e1neg	嗜沫凝聚杆菌	D		2	1.0	0.0	0
+C_background_e1neg	坚硬棒杆菌	D		2	1.0	0.0	0
+C_background_e1neg	多嗜糖普雷沃菌	D		2	1.0	0.0	0
+C_background_e1neg	多瓣中村菌	D		2	1.0	5.5	1
+C_background_e1neg	巴西固氮螺菌	D		2	1.0	0.5	0
+C_background_e1neg	干燥奈瑟球菌	D		2	1.0	0.0	0
+C_background_e1neg	慕尼黑分枝杆菌	D		2	1.0	0.0	0
+C_background_e1neg	扩展短杆菌	D		2	1.5	0.0	0
+C_background_e1neg	扭链瘤胃球菌	D		2	1.0	0.0	0
+C_background_e1neg	抗坏血酸克吕沃菌	D		2	1.0	0.0	0
+C_background_e1neg	抗生素溶杆菌	D		2	1.0	0.0	0
+C_background_e1neg	拉兹分枝杆菌	D		2	1.0	0.0	0
+C_background_e1neg	摩押别尔纳普菌	D		2	1.0	0.0	0
+C_background_e1neg	放线胞菌*	D		2	14.5	0.0	0
+C_background_e1neg	新洋葱伯克霍尔德菌	D		2	1.0	0.0	0
+C_background_e1neg	新生隐球菌	A	never_drop种名单或MTBC	2	1.5	0.0	0
+C_background_e1neg	昏暗地嗜皮菌	D		2	1.5	1.5	1
+C_background_e1neg	有毒威克斯菌	D		2	1.0	0.0	0
+C_background_e1neg	木糖葡萄球菌	D		2	1.0	0.0	0
+C_background_e1neg	杂色曲霉	D		2	1.5	0.5	0
+C_background_e1neg	束村菌*	D		2	1.0	0.0	0
+C_background_e1neg	松鼠葡萄球菌	D		2	1.0	0.5	0
+C_background_e1neg	柠檬明串珠菌	D		2	1.0	0.0	0
+C_background_e1neg	柴油食碱菌	D		2	80.0	0.0	0
+C_background_e1neg	树状微杆菌	D		2	1.0	0.0	0
+C_background_e1neg	栖冷克吕沃菌	D		2	1.0	0.0	0
+C_background_e1neg	桔橙小单胞菌	D		2	1.0	0.0	0
+C_background_e1neg	棕色固氮菌	D		2	1.0	0.0	0
+C_background_e1neg	植物乳杆菌	D		2	2.0	0.0	0
+C_background_e1neg	模仿棒状杆菌	D		2	1.0	0.0	0
+C_background_e1neg	模仿葡萄球菌	D		2	1.0	0.0	0
+C_background_e1neg	橙单胞菌	D		2	1.0	0.0	0
+C_background_e1neg	橙色粘球菌	D		2	1.0	0.0	0
+C_background_e1neg	水生拉恩菌	D		2	2.5	0.0	0
+C_background_e1neg	汉氏硝化细菌	D		2	1.0	0.0	0
+C_background_e1neg	河流气单胞菌	D		2	1.0	0.0	0
+C_background_e1neg	深绿木霉	D		2	1.0	0.0	0
+C_background_e1neg	混淆魏斯菌	D		2	1.0	0.0	0
+C_background_e1neg	温和气单胞菌	D		2	1.0	0.0	0
+C_background_e1neg	溶纤维丁酸弧菌	D		2	1.0	0.0	0
+C_background_e1neg	溶血孪生球菌	D		2	1.0	0.0	0
+C_background_e1neg	热死环丝菌	D		2	2.0	0.0	0
+C_background_e1neg	热解糖热厌氧杆菌	D		2	1.0	0.0	0
+C_background_e1neg	牙普雷沃菌	D		2	1.0	0.0	0
+C_background_e1neg	牙髓卟啉单胞菌	D		2	1.0	0.0	0
+C_background_e1neg	牙龈卟啉单胞菌	D		2	1.0	0.0	0
+C_background_e1neg	犒氏棒状杆菌	D		2	1.0	0.0	0
+C_background_e1neg	生痰新月形单胞菌	D		2	1.5	0.0	0
+C_background_e1neg	疟原虫*	D		2	1.5	0.0	0
+C_background_e1neg	痰戈登菌	D		2	1.5	1.5	1
+C_background_e1neg	痰潘多拉菌	D		2	1.0	2.0	2
+C_background_e1neg	皮瘤毛孢子菌	D		2	1.0	0.0	0
+C_background_e1neg	短双岐杆菌	D		2	1.0	0.0	0
+C_background_e1neg	短杆菌*	D		2	1.0	0.0	0
+C_background_e1neg	砖红色微杆菌	D		2	1.0	0.5	0
+C_background_e1neg	简明弯曲菌	D		2	1.0	0.0	0
+C_background_e1neg	索氏卟啉单胞菌	D		2	1.0	0.0	0
+C_background_e1neg	红灯食烷菌	D		2	1.0	0.5	0
+C_background_e1neg	纳钱菌*	D		2	1.0	0.5	0
+C_background_e1neg	纽伦堡潘多拉菌	D		2	1.0	0.5	0
+C_background_e1neg	结膜吸允线虫	D		2	1.0	0.0	0
+C_background_e1neg	绳状蓝状菌	D		2	1.0	0.0	0
+C_background_e1neg	绿色绿芽菌	D		2	1.0	0.5	0
+C_background_e1neg	缩小膜壳绦虫	D		2	1.0	0.0	0
+C_background_e1neg	缺陷乏养菌	D		2	1.0	0.0	0
+C_background_e1neg	耐辐射异常球菌	D		2	1.0	0.0	0
+C_background_e1neg	耳炎苏黎世菌	D		2	1.0	0.0	0
+C_background_e1neg	耶氏肺孢子菌	A	never_drop种名单或MTBC	2	1.0	0.0	0
+C_background_e1neg	脆弱拟杆菌	D		2	1.0	0.0	0
+C_background_e1neg	艾伯特埃希菌	D		2	1.5	0.0	0
+C_background_e1neg	节杆菌*	D		2	1.0	0.0	0
+C_background_e1neg	苏云金芽孢杆菌	D		2	1.0	0.0	0
+C_background_e1neg	苛养木杆菌	D		2	1.0	0.0	0
+C_background_e1neg	莫氏细小杆菌	D		2	1.0	0.0	0
+C_background_e1neg	菩堤奇异球菌	D		2	1.0	0.5	0
+C_background_e1neg	薄层菌*	D		2	1.0	0.0	0
+C_background_e1neg	蜡样芽孢杆菌	D		2	1.5	0.0	0
+C_background_e1neg	螯台球菌*	D		2	6.5	0.5	0
+C_background_e1neg	蟾蜍分枝杆菌	D		2	1.0	0.0	0
+C_background_e1neg	血吸虫*	D		2	1.0	0.0	0
+C_background_e1neg	表皮短杆菌	D		2	1.0	0.0	0
+C_background_e1neg	褐色假黄单胞菌	D		2	1.0	0.0	0
+C_background_e1neg	西瓜食酸菌	D		2	1.0	0.0	0
+C_background_e1neg	解葡萄糖醛酸棒状杆菌	D		2	2.0	2.0	0
+C_background_e1neg	费氏丙酸杆菌	D		2	1.0	0.0	0
+C_background_e1neg	趾间毛癣菌	D		2	1.0	0.0	0
+C_background_e1neg	达松威尔拟诺卡菌	A	never_drop种名单或MTBC	2	1.5	0.0	0
+C_background_e1neg	运动替斯崔纳菌	D		2	1.0	0.0	0
+C_background_e1neg	运动正黄球菌	D		2	1.0	0.0	0
+C_background_e1neg	铁还原红育菌	D		2	1.0	0.5	0
+C_background_e1neg	链状带绦虫	D		2	1.0	0.0	0
+C_background_e1neg	长双歧杆菌	D		2	1.5	0.0	0
+C_background_e1neg	长奈瑟球菌	D		2	1.0	0.0	0
+C_background_e1neg	阴道陌生菌	D		2	2.0	0.0	0
+C_background_e1neg	阿罗普分枝杆菌	D		2	1.5	0.0	0
+C_background_e1neg	阿菲波菌*	D		2	1.0	1.0	1
+C_background_e1neg	非典型韦荣球菌	C	oral_commensal:韦荣球菌属	2	1.0	0.0	0
+C_background_e1neg	须芒草伯克霍尔德菌	D		2	1.0	0.0	0
+C_background_e1neg	颖枯壳针孢	D		2	1.5	0.0	0
+C_background_e1neg	飞氏蓝细菌*	D		2	1.0	0.0	0
+C_background_e1neg	食异戊二烯戈登菌	D		2	1.0	0.0	0
+C_background_e1neg	食羧假单胞菌	D		2	1.0	0.0	0
+C_background_e1neg	马氏棒杆菌	D		2	1.5	0.0	0
+C_background_e1neg	马氏血吸虫	D		2	1.0	0.0	0
+C_background_e1neg	马赛放线菌	D		2	1.0	6.0	1
+C_background_e1neg	麦地那龙线虫	D		2	1.0	0.0	0
+C_background_e1neg	麻疹孪生球菌	D		2	1.0	0.0	0
+C_background_e1neg	黄多形菌	D		2	1.0	0.0	0
+C_background_e1neg	黑曲霉	D		2	1.0	0.0	0
+C_background_e1neg	鼻病毒C型	D		2	3.5	0.0	0
+C_background_e1neg	JC多瘤病毒	D		1	1.0	0.0	0
+C_background_e1neg	丁香假单胞菌	D		1	1.0	0.0	0
+C_background_e1neg	不解糖卟啉单胞菌	D		1	1.0	0.0	0
+C_background_e1neg	世纪红螺菌	D		1	1.0	0.0	0
+C_background_e1neg	丛生放线菌*	D		1	1.0	0.0	0
+C_background_e1neg	东洋芽孢杆菌	D		1	1.0	0.0	0
+C_background_e1neg	两形霍尔德曼穆尔菌	D		1	1.0	0.0	0
+C_background_e1neg	中间克吕沃菌	D		1	1.0	0.0	0
+C_background_e1neg	乔格放线菌	D		1	1.0	0.0	0
+C_background_e1neg	乙醇速生杆菌	D		1	1.0	0.0	0
+C_background_e1neg	亚洲带绦虫	D		1	1.0	0.0	0
+C_background_e1neg	亚特兰大莫拉菌	D		1	1.0	0.0	0
+C_background_e1neg	产气荚膜梭菌	D		1	1.0	0.0	0
+C_background_e1neg	产酸克雷伯菌	D		1	1.0	0.0	0
+C_background_e1neg	人乳头瘤病毒2型	D		1	1.0	0.0	0
+C_background_e1neg	人乳头瘤病毒63型	D		1	1.0	0.0	0
+C_background_e1neg	人乳头瘤病毒90型	D		1	3.0	0.0	0
+C_background_e1neg	人呼吸道病毒1型（人副流感病毒1型）	D		1	1.0	0.0	0
+C_background_e1neg	人型微杆菌	D		1	1.0	1.0	0
+C_background_e1neg	人型支原体	D		1	1.0	0.0	0
+C_background_e1neg	人心杆菌	D		1	1.0	0.0	0
+C_background_e1neg	人类冠状病毒229E	D		1	1.0	0.0	0
+C_background_e1neg	人类冠状病毒HKU1	D		1	2.0	0.0	0
+C_background_e1neg	人类疱疹病毒6B型	D		1	1.0	0.0	0
+C_background_e1neg	人类疱疹病毒7型	D		1	1.0	0.0	0
+C_background_e1neg	休斯顿分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	优美颗粒链菌	D		1	1.0	0.0	0
+C_background_e1neg	伯林盐几何菌	D		1	1.0	0.0	0
+C_background_e1neg	伴放线凝聚杆菌	D		1	2.0	1.0	0
+C_background_e1neg	似平滑念珠菌	B	念珠菌属	1	1.0	0.0	0
+C_background_e1neg	佐治亚克吕沃菌	D		1	1.0	0.0	0
+C_background_e1neg	侵肺戴阿李斯特菌	D		1	1.0	0.0	0
+C_background_e1neg	假长双岐杆菌	D		1	1.0	0.0	0
+C_background_e1neg	免疫应答分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	共栖外瓶霉	D		1	1.0	0.0	0
+C_background_e1neg	共生沙雷菌	D		1	1.0	3.0	1
+C_background_e1neg	分散泛菌	D		1	1.0	1.0	0
+C_background_e1neg	刚地弓形虫	D		1	1.0	0.0	0
+C_background_e1neg	刚果锥虫	D		1	1.0	0.0	0
+C_background_e1neg	副球菌*	D		1	1.0	0.0	0
+C_background_e1neg	加拿大棘球绦虫	D		1	1.0	0.0	0
+C_background_e1neg	加的斯分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	动孢菌*	D		1	1.0	0.0	0
+C_background_e1neg	劳特菌*	D		1	1.0	0.0	0
+C_background_e1neg	化妆品分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	化脓性链球菌	D		1	1.0	0.0	0
+C_background_e1neg	千田分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	单形拟杆菌	D		1	1.0	0.0	0
+C_background_e1neg	单核细胞增生李斯特菌	A	never_drop种名单或MTBC	1	1.0	0.0	0
+C_background_e1neg	印第安纳水泡病毒	D		1	1.0	0.0	0
+C_background_e1neg	厌氧球菌*	D		1	1.0	0.0	0
+C_background_e1neg	双岐双岐杆菌	D		1	2.0	0.0	0
+C_background_e1neg	双芽巴贝虫	D		1	1.0	0.0	0
+C_background_e1neg	反硝化生丝微菌	D		1	1.0	0.0	0
+C_background_e1neg	变异白蚁菌	D		1	1.0	0.0	0
+C_background_e1neg	变黑普雷沃菌	D		1	5.0	0.0	0
+C_background_e1neg	口腔卟啉单胞菌	D		1	1.0	0.0	0
+C_background_e1neg	口颊普雷沃菌	D		1	1.0	0.0	0
+C_background_e1neg	吉氏玫瑰单胞菌	D		1	6.0	0.0	0
+C_background_e1neg	哈尔滨不动杆菌	D		1	2.0	0.0	0
+C_background_e1neg	哈蒙哈蒙球虫	D		1	1.0	1.0	0
+C_background_e1neg	哥伦比亚肠球菌	B	肠球菌属	1	1.0	0.0	0
+C_background_e1neg	唐菖蒲伯克霍尔德菌	D		1	1.0	0.0	0
+C_background_e1neg	啮蚀艾肯菌	D		1	1.0	0.0	0
+C_background_e1neg	嗜冷黄杆菌	D		1	1.0	0.0	0
+C_background_e1neg	嗜热好氧杆菌*	D		1	1.0	0.0	0
+C_background_e1neg	嗜肺军团菌	A	never_drop种名单或MTBC	1	3.0	0.0	0
+C_background_e1neg	嗜酸氧化亚铁硫杆菌	D		1	1.0	0.0	0
+C_background_e1neg	嗜酸氧化硫硫杆菌	D		1	1.0	0.0	0
+C_background_e1neg	噬菌蛭弧菌	D		1	2.0	0.0	0
+C_background_e1neg	四孢脉孢菌	D		1	1.0	0.0	0
+C_background_e1neg	固氮弧菌*	D		1	1.0	0.0	0
+C_background_e1neg	固氮葡糖醋杆菌	D		1	1.0	0.0	0
+C_background_e1neg	固氮螺菌*	D		1	1.0	0.0	0
+C_background_e1neg	图斯卡尼亚棒杆菌	D		1	1.0	0.0	0
+C_background_e1neg	圣乔治诺卡菌	A	never_drop种名单或MTBC	1	1.0	0.0	0
+C_background_e1neg	坦纳拟普雷沃菌	D		1	1.0	0.0	0
+C_background_e1neg	埃可病毒E18型	D		1	4.0	0.0	0
+C_background_e1neg	增殖裂头蚴绦虫	D		1	1.0	0.0	0
+C_background_e1neg	壁分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	多形拟杆菌	D		1	1.0	0.0	0
+C_background_e1neg	多枝横梗霉	D		1	1.0	0.0	0
+C_background_e1neg	多耐棒杆菌	D		1	1.0	0.0	0
+C_background_e1neg	多食棘阿米巴	D		1	1.0	0.0	0
+C_background_e1neg	大丽轮枝菌	D		1	1.0	0.0	0
+C_background_e1neg	奇迹束丝放线菌	D		1	1.0	0.0	0
+C_background_e1neg	奈梅享分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	如东屈曲杆菌	D		1	1.0	0.0	0
+C_background_e1neg	婴儿芽孢杆菌	D		1	1.0	0.0	0
+C_background_e1neg	孔氏不动杆菌	D		1	1.0	0.0	0
+C_background_e1neg	安阳分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	富兰克林分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	小斑点普雷沃菌	D		1	1.0	0.0	0
+C_background_e1neg	小月菌*	D		1	2.0	0.0	0
+C_background_e1neg	小细环病毒5型	D		1	1.0	0.0	0
+C_background_e1neg	小细环病毒ALH8	D		1	1.0	0.0	0
+C_background_e1neg	尖孢镰刀菌	D		1	1.0	0.0	0
+C_background_e1neg	巨型艾美耳球虫	D		1	1.0	0.0	0
+C_background_e1neg	布氏旋毛虫	D		1	2.0	0.0	0
+C_background_e1neg	布氏锥虫	D		1	1.0	0.0	0
+C_background_e1neg	异常球菌*	D		1	1.0	1.0	0
+C_background_e1neg	弗格森埃希菌	D		1	1.0	0.0	0
+C_background_e1neg	弗雷尼棒状杆菌	D		1	1.0	2.0	1
+C_background_e1neg	弯曲菌*	D		1	1.0	0.0	0
+C_background_e1neg	弯曲高温单孢菌	D		1	2.0	0.0	0
+C_background_e1neg	彭氏变形杆菌	D		1	1.0	0.0	0
+C_background_e1neg	微小微单胞菌	D		1	1.0	3.0	1
+C_background_e1neg	微枝形杆菌*	D		1	1.0	0.0	0
+C_background_e1neg	微黄棒状杆菌	D		1	1.0	0.0	0
+C_background_e1neg	德式固氮根瘤菌	D		1	1.0	0.0	0
+C_background_e1neg	必需多核杆菌	D		1	1.0	0.0	0
+C_background_e1neg	惠普尔养障体	D		1	3.0	0.0	0
+C_background_e1neg	戈登分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	戊糖乳杆菌	D		1	1.0	0.0	0
+C_background_e1neg	成团泛菌	D		1	1.0	1.0	0
+C_background_e1neg	戴尔凯氏有孢圆酵母	D		1	1.0	0.0	0
+C_background_e1neg	扩展青霉	D		1	1.0	0.0	0
+C_background_e1neg	抗热分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	拉式拟柱孢藻	D		1	1.0	0.0	0
+C_background_e1neg	拉氏西地西菌	D		1	1.0	0.0	0
+C_background_e1neg	拟无枝酸菌*	D		1	1.0	0.0	0
+C_background_e1neg	拮抗木霉	D		1	1.0	0.0	0
+C_background_e1neg	放线菌*	D		1	1.0	0.0	0
+C_background_e1neg	斯洛菲马拉色菌	C	skin_fungi:马拉色菌属	1	1.0	0.0	0
+C_background_e1neg	无膜鞭毛虫*	D		1	1.0	0.0	0
+C_background_e1neg	日本纤维弧菌	D		1	1.0	0.0	0
+C_background_e1neg	日本鞘脂菌	D		1	1.0	0.0	0
+C_background_e1neg	明串珠菌*	D		1	1.0	0.0	0
+C_background_e1neg	星座链球菌	D		1	1.0	0.0	0
+C_background_e1neg	普通生酮古龙酸菌	D		1	2.0	0.0	0
+C_background_e1neg	普雷沃菌*	D		1	1.0	0.0	0
+C_background_e1neg	有害新月形单胞菌	D		1	1.0	0.0	0
+C_background_e1neg	有害片球菌	D		1	1.0	0.0	0
+C_background_e1neg	有效棒状杆菌	D		1	1.0	0.0	0
+C_background_e1neg	机会中慢生根瘤菌	C	reagent_environment:慢生根瘤菌属	1	2.0	1.0	0
+C_background_e1neg	杜杆菌*	D		1	1.0	0.0	0
+C_background_e1neg	杰氏棒状杆菌	D		1	1.0	0.0	0
+C_background_e1neg	极小棒状杆菌	D		1	1.0	0.0	0
+C_background_e1neg	极暗黄链霉菌	D		1	3.0	1.0	0
+C_background_e1neg	柑橘溃疡病菌	D		1	1.0	0.0	0
+C_background_e1neg	柔嫩梭菌	D		1	1.0	0.0	0
+C_background_e1neg	柠檬酸微菌*	D		1	1.0	0.0	0
+C_background_e1neg	柯萨奇病毒A6型	D		1	3.0	0.0	0
+C_background_e1neg	格特隐球菌	A	never_drop种名单或MTBC	1	1.0	0.0	0
+C_background_e1neg	模拟棒杆菌	D		1	1.0	0.0	0
+C_background_e1neg	气微菌*	D		1	1.0	0.0	0
+C_background_e1neg	氧化微杆菌	D		1	1.0	0.0	0
+C_background_e1neg	水生利夫森菌	D		1	1.0	0.0	0
+C_background_e1neg	沙单孢菌*	D		1	1.0	0.0	0
+C_background_e1neg	沙漠异常球菌	D		1	1.0	0.0	0
+C_background_e1neg	沼泽分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	泰国伯克霍尔德菌	D		1	1.0	0.0	0
+C_background_e1neg	流感嗜血杆菌	D		1	1.0	0.0	0
+C_background_e1neg	浅黄短杆菌	D		1	1.0	0.0	0
+C_background_e1neg	海分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	海洋柠檬胞菌	D		1	1.0	0.0	0
+C_background_e1neg	海王生丝单胞菌	D		1	1.0	0.0	0
+C_background_e1neg	液化沙雷菌	D		1	1.0	1.0	0
+C_background_e1neg	深渊藤黄单胞菌	D		1	1.0	0.0	0
+C_background_e1neg	深红沙雷菌	D		1	10.0	0.0	0
+C_background_e1neg	深红红螺菌	D		1	1.0	0.0	0
+C_background_e1neg	湖渊盐红菌	D		1	1.0	0.0	0
+C_background_e1neg	溶芳烃新鞘氨醇杆菌	D		1	1.0	0.0	0
+C_background_e1neg	灰绿曲霉	D		1	1.0	0.0	0
+C_background_e1neg	灰色奈瑟球菌	D		1	1.0	0.0	0
+C_background_e1neg	热反消化地芽孢杆菌	D		1	1.0	0.0	0
+C_background_e1neg	热带根瘤菌	D		1	1.0	0.0	0
+C_background_e1neg	热杆菌*	D		1	1.0	0.0	0
+C_background_e1neg	热葡糖苷酶地芽孢杆菌	D		1	1.0	0.0	0
+C_background_e1neg	熊本分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	牙周梭杆菌	D		1	2.0	0.0	0
+C_background_e1neg	特吕珀菌*	D		1	1.0	0.0	0
+C_background_e1neg	猕猴奈瑟球菌	D		1	2.0	0.0	0
+C_background_e1neg	玫瑰红嗜热菌	D		1	1.0	0.0	0
+C_background_e1neg	珊瑚无形体	D		1	1.0	0.0	0
+C_background_e1neg	球孢白僵菌	D		1	1.0	0.0	0
+C_background_e1neg	生丝单胞菌*	D		1	1.0	1.0	0
+C_background_e1neg	生痰二氧化碳嗜纤维菌	D		1	1.0	0.0	0
+C_background_e1neg	生脂固氮螺菌	D		1	1.0	0.0	0
+C_background_e1neg	甲型流感病毒H1N1	D		1	1.0	0.0	0
+C_background_e1neg	甲基暖菌*	D		1	1.0	0.0	0
+C_background_e1neg	番茄花叶病毒	D		1	1.0	0.0	0
+C_background_e1neg	登革热病毒1型	D		1	1.0	0.0	0
+C_background_e1neg	皮炎外瓶霉	D		1	1.0	0.0	0
+C_background_e1neg	盐盘菌*	D		1	1.0	0.0	0
+C_background_e1neg	短乳杆菌	D		1	1.0	0.0	0
+C_background_e1neg	短波单胞菌*	D		1	1.0	0.0	0
+C_background_e1neg	短稳杆菌	D		1	1.0	0.0	0
+C_background_e1neg	硝化螺旋菌*	D		1	1.0	0.0	0
+C_background_e1neg	硫碱弧菌*	D		1	1.0	0.0	0
+C_background_e1neg	磁螺菌*	D		1	1.0	0.0	0
+C_background_e1neg	福氏志贺菌	D		1	1.0	0.0	0
+C_background_e1neg	福氏新月形单胞菌	D		1	3.0	0.0	0
+C_background_e1neg	福赛斯坦纳菌	D		1	1.0	0.0	0
+C_background_e1neg	秃裸间孢囊菌	D		1	1.0	0.0	0
+C_background_e1neg	科恩芽孢杆菌	D		1	1.0	0.0	0
+C_background_e1neg	积磷小月菌	D		1	2.0	1.0	0
+C_background_e1neg	稳杆菌*	D		1	1.0	0.0	0
+C_background_e1neg	简单异尖线虫	D		1	1.0	0.0	0
+C_background_e1neg	米曲霉	D		1	1.0	0.0	0
+C_background_e1neg	类真菌棒状杆菌	D		1	1.0	0.0	0
+C_background_e1neg	粘膜弯曲菌	D		1	1.0	0.0	0
+C_background_e1neg	粘金黄杆菌	D		1	1.0	0.0	0
+C_background_e1neg	粪便普雷沃菌	D		1	1.0	0.0	0
+C_background_e1neg	糖丝菌*	D		1	1.0	0.0	0
+C_background_e1neg	糖霉菌*	D		1	1.0	0.0	0
+C_background_e1neg	紫色色杆菌	D		1	1.0	0.0	0
+C_background_e1neg	红绶曲霉	D		1	1.0	0.0	0
+C_background_e1neg	红色分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	红酵母*	D		1	1.0	0.0	0
+C_background_e1neg	约氏放线菌	D		1	1.0	0.0	0
+C_background_e1neg	纹膜醋杆菌	D		1	1.0	0.0	0
+C_background_e1neg	纽氏放线菌	D		1	1.0	0.0	0
+C_background_e1neg	细小脲原体	D		1	1.0	0.0	0
+C_background_e1neg	细环病毒10型	D		1	1.0	0.0	0
+C_background_e1neg	细环病毒14型	D		1	1.0	0.0	0
+C_background_e1neg	细环病毒28型	D		1	2.0	0.0	0
+C_background_e1neg	细环病毒8型	D		1	1.0	0.0	0
+C_background_e1neg	结瘤甲基杆菌	C	reagent_environment:甲基杆菌属	1	1.0	0.0	0
+C_background_e1neg	维氏气单胞菌	D		1	1.0	4.0	1
+C_background_e1neg	绿色魏斯菌	D		1	1.0	0.0	0
+C_background_e1neg	绿黄假单胞菌	D		1	1.0	0.0	0
+C_background_e1neg	罕见分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	罗得西亚分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	罗氏血吸虫	D		1	1.0	0.0	0
+C_background_e1neg	羊水普雷沃菌	D		1	1.0	0.0	0
+C_background_e1neg	美洲爱文菌	D		1	1.0	0.0	0
+C_background_e1neg	考克斯嗜胨菌	D		1	1.0	0.0	0
+C_background_e1neg	耐超高温热棒菌	D		1	1.0	0.0	0
+C_background_e1neg	耐酪氨酸束村菌	D		1	1.0	0.0	0
+C_background_e1neg	耳念珠菌	B	念珠菌属	1	1.0	1.0	0
+C_background_e1neg	肠棕气单胞菌	D		1	1.0	0.0	0
+C_background_e1neg	肥胖带绦虫	D		1	1.0	0.0	0
+C_background_e1neg	胶德克斯菌	D		1	1.0	1.0	0
+C_background_e1neg	脆弱疟原虫	D		1	1.0	0.0	0
+C_background_e1neg	脱硫弧菌*	D		1	1.0	0.0	0
+C_background_e1neg	腐败希瓦菌	D		1	1.0	5.0	1
+C_background_e1neg	自养铁氧化菌	D		1	1.0	0.0	0
+C_background_e1neg	艾特利根瘤菌	D		1	1.0	0.0	0
+C_background_e1neg	芳方矣脱氯单胞菌	D		1	3.0	0.0	0
+C_background_e1neg	芽杆菌*	D		1	1.0	0.0	0
+C_background_e1neg	芽枝状支孢	D		1	1.0	2.0	1
+C_background_e1neg	苯黑毛癣菌	D		1	1.0	0.0	0
+C_background_e1neg	英苏布里分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	草甸山岗单胞菌	D		1	1.0	0.0	0
+C_background_e1neg	草酸青霉	D		1	1.0	0.0	0
+C_background_e1neg	荚膜组织胞浆菌	A	never_drop种名单或MTBC	1	1.0	0.0	0
+C_background_e1neg	菠萝泛菌	D		1	10.0	0.0	0
+C_background_e1neg	葡萄土壤杆菌	D		1	3.0	1.0	0
+C_background_e1neg	藤黄色杆菌*	D		1	2.0	0.0	0
+C_background_e1neg	蛛形新月形单胞菌	D		1	2.0	0.0	0
+C_background_e1neg	蛭弧菌*	D		1	1.0	0.0	0
+C_background_e1neg	蜡黄色土壤霉菌	D		1	1.0	0.0	0
+C_background_e1neg	螺状梭菌	D		1	1.0	0.0	0
+C_background_e1neg	西弗射盾子囊霉	D		1	1.0	0.0	0
+C_background_e1neg	解单端孢霉素微杆菌	D		1	1.0	0.0	0
+C_background_e1neg	解卵磷脂螺旋体	D		1	1.0	0.0	0
+C_background_e1neg	解明胶不动杆菌	D		1	1.0	0.0	0
+C_background_e1neg	解糖葡萄球菌	B	凝固酶阴性葡萄球菌	1	1.0	0.0	0
+C_background_e1neg	解酪巨型球菌	D		1	1.0	0.0	0
+C_background_e1neg	解鸟氨酸拉乌尔菌	D		1	1.0	0.0	0
+C_background_e1neg	赤曲霉	D		1	1.0	8.0	1
+C_background_e1neg	赤松丝衣霉	D		1	1.0	0.0	0
+C_background_e1neg	迟缓埃格特菌	D		1	1.0	0.0	0
+C_background_e1neg	迪氏分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	都柏林克洛诺杆菌	D		1	1.0	0.0	0
+C_background_e1neg	酸热脂环酸芽胞杆菌	D		1	1.0	0.0	0
+C_background_e1neg	酿酒酵母	D		1	1.0	0.0	0
+C_background_e1neg	醚键降解假诺卡菌	A	never_drop种名单或MTBC	1	1.0	0.0	0
+C_background_e1neg	金黄弗拉特菌	D		1	1.0	0.0	0
+C_background_e1neg	钝顶节旋藻	D		1	1.0	0.0	0
+C_background_e1neg	钦海特德沃斯菌	D		1	1.0	0.0	0
+C_background_e1neg	铅黄肠球菌	B	肠球菌属	1	1.0	9.0	1
+C_background_e1neg	铜绿微囊藻	D		1	1.0	0.0	0
+C_background_e1neg	链球菌*	D		1	2.0	0.0	0
+C_background_e1neg	闪板硫菌*	D		1	1.0	0.0	0
+C_background_e1neg	阴道厌氧球菌	D		1	1.0	0.0	0
+C_background_e1neg	阿尔巴拟诺卡菌	A	never_drop种名单或MTBC	1	3.0	1.0	0
+C_background_e1neg	阿尔莱特葡萄球菌	D		1	1.0	0.0	0
+C_background_e1neg	阿拉斯加鞘氨醇盒菌	D		1	1.0	1.0	0
+C_background_e1neg	阿氟曼链霉菌	D		1	1.0	0.0	0
+C_background_e1neg	霍姆鲍特菌	D		1	1.0	0.0	0
+C_background_e1neg	霍德勒分枝杆菌	D		1	1.0	0.0	0
+C_background_e1neg	非典型棒杆菌	D		1	1.0	0.0	0
+C_background_e1neg	非液化莫拉菌	D		1	2.0	0.0	0
+C_background_e1neg	鞘脂单胞菌*	D		1	1.0	0.0	0
+C_background_e1neg	颈玫瑰单胞菌	D		1	1.0	0.0	0
+C_background_e1neg	食甲基嗜甲基菌	D		1	2.0	0.0	0
+C_background_e1neg	食蟹猴疟原虫	D		1	1.0	0.0	0
+C_background_e1neg	食醇鞘氨醇杆菌	D		1	1.0	6.0	1
+C_background_e1neg	饲料类芽孢杆菌	D		1	1.0	0.0	0
+C_background_e1neg	马氏普雷沃菌	D		1	1.0	0.0	0
+C_background_e1neg	马氏海洋杆菌	D		1	1.0	0.0	0
+C_background_e1neg	马胎无胆甾原体	D		1	1.0	0.0	0
+C_background_e1neg	高温烷烃地芽孢杆菌	D		1	1.0	0.0	0
+C_background_e1neg	鲤鱼疱疹病毒1型	D		1	1.0	0.0	0
+C_background_e1neg	鲤鱼疱疹病毒2型	D		1	1.0	0.0	0
+C_background_e1neg	鸟分枝杆菌	A	never_drop种名单或MTBC	1	1.0	0.0	0
+C_background_e1neg	鸡双歧杆菌	D		1	2.0	0.0	0
+C_background_e1neg	鸡疟原虫	D		1	1.0	0.0	0
+C_background_e1neg	麦芽香肉杆菌	D		1	1.0	0.0	0
+C_background_e1neg	黄单胞菌*	D		1	1.0	0.0	0
+C_background_e1neg	黄褐二氧化碳嗜纤维菌	D		1	1.0	0.0	0
+C_background_e1neg	黏膜奈瑟球菌	D		1	1.0	0.0	0
+C_background_e1neg	黑色短梗霉	D		1	1.0	1.0	0
+C_background_e1neg	黑葡萄穗霉	D		1	1.0	0.0	0
+C_background_e1neg	鼠李糖乳杆菌	D		1	1.0	0.0	0
+C_background_e1neg	鼻病毒B型	D		1	1.0	0.0	0
+C_background_e1neg	龈裂陌生菌	D		1	1.0	0.0	0
+C_background_e1neg	龋齿放线菌	D		1	1.0	2.0	1

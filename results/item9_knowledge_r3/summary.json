@@ -1,0 +1,104 @@
+{
+  "kb": "config/pathogen_knowledge_item9_r3.json",
+  "kb_sha256": "d590d111dbe54af4eeacce3828433df8f447c4b867b90a60b49501713375bad9",
+  "funnel_groups": [
+    {
+      "group": "A_missed_141",
+      "n": 141,
+      "A": 5,
+      "A_pct": 3.5,
+      "B": 24,
+      "B_pct": 17.0,
+      "C": 100,
+      "C_pct": 70.9,
+      "D": 12,
+      "D_pct": 8.5,
+      "A_or_B": 29,
+      "A_or_B_pct": 20.6
+    },
+    {
+      "group": "B_e1_correct_P2only_257",
+      "n": 257,
+      "A": 10,
+      "A_pct": 3.9,
+      "B": 79,
+      "B_pct": 30.7,
+      "C": 145,
+      "C_pct": 56.4,
+      "D": 23,
+      "D_pct": 8.9,
+      "A_or_B": 89,
+      "A_or_B_pct": 34.6
+    },
+    {
+      "group": "C_background_e1neg",
+      "n": 8180,
+      "A": 114,
+      "A_pct": 1.4,
+      "B": 433,
+      "B_pct": 5.3,
+      "C": 1074,
+      "C_pct": 13.1,
+      "D": 6559,
+      "D_pct": 80.2,
+      "A_or_B": 547,
+      "A_or_B_pct": 6.7
+    }
+  ],
+  "e1_missed_gold": {
+    "gold_P1_not_reported": {
+      "n": 54,
+      "A": 4,
+      "B": 12,
+      "C": 0,
+      "D": 38
+    },
+    "gold_P2_not_reported": {
+      "n": 340,
+      "A": 14,
+      "B": 67,
+      "C": 208,
+      "D": 51
+    }
+  },
+  "malassezia_counts_by_group": {
+    "球形马拉色菌": {
+      "A_missed_141": 2,
+      "B_e1_correct_P2only_257": 4,
+      "C_background_e1neg": 24
+    },
+    "限制性马拉色菌": {
+      "A_missed_141": 13,
+      "B_e1_correct_P2only_257": 15,
+      "C_background_e1neg": 87
+    },
+    "糠枇马拉色菌": {
+      "A_missed_141": 1,
+      "B_e1_correct_P2only_257": 4,
+      "C_background_e1neg": 10
+    },
+    "厚皮马拉色菌": {
+      "A_missed_141": 0,
+      "B_e1_correct_P2only_257": 0,
+      "C_background_e1neg": 0
+    },
+    "合轴马拉色菌": {
+      "A_missed_141": 0,
+      "B_e1_correct_P2only_257": 0,
+      "C_background_e1neg": 0
+    },
+    "马拉色菌属": {
+      "A_missed_141": 0,
+      "B_e1_correct_P2only_257": 0,
+      "C_background_e1neg": 0
+    },
+    "日本马拉色菌": {
+      "A_missed_141": 0,
+      "B_e1_correct_P2only_257": 1,
+      "C_background_e1neg": 5
+    }
+  },
+  "api_calls": 0,
+  "test_split_read": false,
+  "usage": "只作标注和描述，不删除、不补报、不改 P1/P2；不凭模型分或频数升级；不为提高命中扩大 A/B 名单"
+}

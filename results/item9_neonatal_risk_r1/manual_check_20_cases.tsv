@@ -1,0 +1,21 @@
+studyID	TestHours_x	主诉	入院诊断-病程录	study_id	TestHours_y	text_empty	umbilical_catheter	umbilical_catheter_hits	umbilical_catheter_negated	central_line_picc	central_line_picc_hits	central_line_picc_negated	preterm_lbw	preterm_lbw_hits	preterm_lbw_negated	mechanical_ventilation	mechanical_ventilation_hits	mechanical_ventilation_negated	parenteral_nutrition	parenteral_nutrition_hits	parenteral_nutrition_negated	late_onset_age	any_keyword	risk_positive
+FDMS0000131	26.7147222222222	双上肢瘀斑伴肿胀进行性加重1天。	1、上肢肿胀，2、凝血障碍，3、可疑新生儿感染情况的观察，4、新生儿高胆红素血症	FDMS0000131	26.7147222222222	False	False			False			False			False			False			False	False	False
+FDMS0000155	50.8727777777778	胎龄34+2周，生后气促7小时。	1、早产儿(孕期等于或大于32整周,但小于37整周)，2、新生儿呼吸窘迫综合征，3、新生儿呼吸衰竭，4、新生儿败血症(？)，5、动脉导管未闭，6、中央型房间隔缺损(卵圆孔型)，7、新生儿高胆红素血症	FDMS0000155	50.8727777777778	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000302	54.9680555555556	咳嗽3天，气促1天。	1、呼吸道合胞体病毒肺炎，2、新生儿败血症(?)	FDMS0000302	54.9680555555556	False	False			False			False			False			False			False	False	False
+FDMS0000394	80.5486111111111	发现头皮肿物12天，CRP升高4小时。	1、头皮血肿，2、可疑新生儿感染情况的观察，3、小于胎龄	FDMS0000394	80.5486111111111	False	False			False			False			False			False			True	False	True
+FDMS0000462	26.6861111111111	气促半天	1、新生儿吸入性肺炎，2、新生儿败血症，3、新生儿呼吸衰竭	FDMS0000462	26.6861111111111	False	False			False			False			False			False			False	False	False
+FDMS0000780	26.5702777777778	早产27+5周生后呼吸困难1月余	1、新生儿呼吸衰竭，2、起源于围生期的支气管肺发育不良，3、新生儿呼吸窘迫综合征，4、胎儿和新生儿的脑室内(非创伤性)出血，5、动脉导管未闭，6、中央型房间隔缺损(卵圆孔型)，7、新生儿败血症，8、未成熟儿(孕期等于或大于24整周以上,但小于28整周)，9、超低出生体重儿(750-999g)	FDMS0000780	26.5702777777778	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:超低出生体重		False			False			False	True	True
+FDMS0000851	25.0941666666667	31+3早产生后2天，发现消化道出血半天	1、早产儿(孕期等于或大于28整周,但小于32整周)，2、低出生体重儿(1500-2499g)，3、肺出血(？)，4、消化道出血(？)，5、新生儿呼吸衰竭，6、新生儿败血症(临床)，7、新生儿贫血	FDMS0000851	25.0941666666667	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:早产		False			False			False	True	True
+FDMS0000892	14.6352777777778	确诊化脓性脑膜炎17天，发现脑积水1天	1、新生儿化脓性脑膜炎，2、胎儿和新生儿的脑室内(非创伤性)出血，3、脑积水，4、流行性感冒(甲型)	FDMS0000892	14.6352777777778	False	False			False			False			False			False			False	False	False
+FDMS0000942	12.3008333333333	发热4天，声音嘶哑2天，肝功能异常半天	1、脓毒血症，2、支气管肺炎，3、胆汁淤积症，4、肝大	FDMS0000942	12.3008333333333	False	False			False			False			False			False			False	False	False
+FDMS0001040	30.6052777777778	咳嗽6天	1、肺炎，2、肺实变	FDMS0001040	30.6052777777778	False	False			False			False			False			False			False	False	False
+FDMS0001134	20.9258333333333	27+1周早产，生后呼吸困难20天。	1、新生儿败血症，2、肺出血，3、动脉导管未闭，4、血小板减少，5、未成熟儿(孕期等于或大于24整周以上,但小于28整周)，6、新生儿呼吸衰竭，7、新生儿呼吸窘迫综合征，8、严重的出生窒息，9、胎儿和新生儿脑室内(非创伤性)出血，Ⅱ度，10、新生儿甲状腺功能减退症(？)，11、极低出生体重，12、新生儿坏死性小肠结肠炎，13、胆汁淤积症，14、房间隔缺损	FDMS0001134	20.9258333333333	False	False			False			True	主诉:早产;入院诊断-病程录:低出生体重;入院诊断-病程录:极低出生体重		False			False			False	True	True
+FDMS0001155	22.1105555555556	发现感染指标升高半天。	1、可疑新生儿感染情况的观察，2、母体阴道链球菌感染新生儿	FDMS0001155	22.1105555555556	False	False			False			False			False			False			False	False	False
+FDMS0001169	22.2044444444444	发现抽搐4天伴皮肤黄染	1、新生儿惊厥，2、新生儿颅内感染(?)，3、新生儿高胆红素血症	FDMS0001169	22.2044444444444	False	False			False			False			False			False			False	False	False
+FDMS0001225	33.2072222222222	发热5-天，皮疹、腹泻3天，咳嗽2天	1、支气管肺炎，2、黏膜皮肤淋巴结综合征\\川崎病\\(？)	FDMS0001225	33.2072222222222	False	False			False			False			False			False			False	False	False
+FDMS0001331	23.9102777777778	产前发现胎儿水肿，生后呼吸困难2小时	1、胎儿水肿，2、胸腔积液(乳糜胸？)，3、出生窒息，4、新生儿呼吸衰竭，5、新生儿低蛋白血症，6、早产儿(孕期等于或大于32整周,但小于37整周)，7、大于胎龄儿，8、可疑新生儿感染情况的观察，9、动脉导管未闭，10、中央型房间隔缺损(卵圆孔型)，11、肾功能检查的异常结果	FDMS0001331	23.9102777777778	False	False			False			True	入院诊断-病程录:早产		False			False			False	True	True
+FDMS0001371	29.1477777777778	发热6天。	1、脓毒血症，2、腺病毒感染	FDMS0001371	29.1477777777778	False	False			False			False			False			False			False	False	False
+FDMS0001443	167.0675	发热4小时	1、感染性发热，2、母体甲状腺功能减退新生儿	FDMS0001443	167.0675	False	False			False			False			False			False			True	False	True
+FDMS0001579	24.1169444444445	生后皮疹15小时余。	1、紫癜(？)，2、高危儿	FDMS0001579	24.1169444444445	False	False			False			False			False			False			False	False	False
+FDMS0001649	11.1269444444444	发现CRP升高半小时。	1、可疑新生儿感染情况的观察，2、头皮血肿，3、母体甲状腺功能减退新生儿	FDMS0001649	11.1269444444444	False	False			False			False			False			False			False	False	False
+FDMS0001692	163.598333333333	发热半天	1、感染性发热，2、泌尿道感染，3、动脉导管未闭	FDMS0001692	163.598333333333	False	False			False			False			False			False			True	False	True

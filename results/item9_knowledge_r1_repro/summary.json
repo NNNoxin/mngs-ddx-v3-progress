@@ -1,0 +1,80 @@
+{
+  "kb": "config/pathogen_knowledge_item9_r1.json",
+  "kb_sha256": "ecb673ce2baee15a25d1ba368f3e949e17f1c9edcd18c0fcd5f597378b05fde2",
+  "funnel_groups": [
+    {
+      "group": "A_missed_141",
+      "n": 141,
+      "A": 5,
+      "A_pct": 3.5,
+      "B": 24,
+      "B_pct": 17.0,
+      "C": 100,
+      "C_pct": 70.9,
+      "D": 12,
+      "D_pct": 8.5,
+      "A_or_B": 29,
+      "A_or_B_pct": 20.6
+    },
+    {
+      "group": "B_e1_correct_P2only_257",
+      "n": 257,
+      "A": 10,
+      "A_pct": 3.9,
+      "B": 79,
+      "B_pct": 30.7,
+      "C": 145,
+      "C_pct": 56.4,
+      "D": 23,
+      "D_pct": 8.9,
+      "A_or_B": 89,
+      "A_or_B_pct": 34.6
+    },
+    {
+      "group": "C_background_e1neg",
+      "n": 8180,
+      "A": 114,
+      "A_pct": 1.4,
+      "B": 433,
+      "B_pct": 5.3,
+      "C": 1074,
+      "C_pct": 13.1,
+      "D": 6559,
+      "D_pct": 80.2,
+      "A_or_B": 547,
+      "A_or_B_pct": 6.7
+    }
+  ],
+  "e1_missed_gold": {
+    "gold_P1_not_reported": {
+      "n": 54,
+      "A": 4,
+      "B": 12,
+      "C": 0,
+      "D": 38
+    },
+    "gold_P1_not_reported_acne_or_luteus": {
+      "n": 0,
+      "smrn_lt_nc": 0,
+      "species": {}
+    },
+    "gold_P2_not_reported": {
+      "n": 340,
+      "A": 14,
+      "B": 67,
+      "C": 208,
+      "D": 51
+    },
+    "gold_P2_not_reported_acne_or_luteus": {
+      "n": 114,
+      "smrn_lt_nc": 82,
+      "species": {
+        "藤黄微球菌": 15,
+        "痤疮丙酸杆菌": 99
+      }
+    }
+  },
+  "api_calls": 0,
+  "test_split_read": false,
+  "usage": "只作标注和描述，不删除、不补报、不改 P1/P2；不凭模型分或频数升级；不为提高命中扩大 A/B 名单"
+}

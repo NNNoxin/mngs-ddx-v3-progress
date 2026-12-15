@@ -1,0 +1,4 @@
+group	skin_oral_items	distinct_cases	risk_positive	risk_positive_pct	any_keyword	any_keyword_pct	late_onset_age	late_onset_age_pct	umbilical_catheter	umbilical_catheter_pct	central_line_picc	central_line_picc_pct	preterm_lbw	preterm_lbw_pct	mechanical_ventilation	mechanical_ventilation_pct	parenteral_nutrition	parenteral_nutrition_pct
+A_missed_141	115	104	43	37.4	37	32.2	7	6.1	0	0.0	0	0.0	35	30.4	2	1.7	0	0.0
+B_e1_correct_P2only_257	200	151	82	41.0	69	34.5	26	13.0	0	0.0	0	0.0	69	34.5	0	0.0	0	0.0
+C_background_e1neg	669	245	279	41.7	237	35.4	53	7.9	0	0.0	0	0.0	231	34.5	6	0.9	0	0.0

@@ -1,0 +1,395 @@
+study_id	gold_label	species	e1_status	in_e1_scores	smrn	nc	p_any	stratum	e1_case_negative	gold_4class	e1_4class	colonizer_list	never_drop_species	kb_level	kb_match
+FDMS0000003	P2	奥斯陆莫拉菌	not_reported	True	59.0	54.0	0.2515608011831597	bacteria_G-	False	P2_only	P2_only	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000004	P2	限制性马拉色菌	not_reported	True	11.0	11.0	0.12930400488167332	fungi	False	P2_only	P1+P2	True	False	C	skin_fungi:马拉色菌属
+FDMS0000009	P2	限制性马拉色菌	not_reported	True	2.0	2.0	0.07470845853877486	fungi	True	P2_only	negative	True	False	C	skin_fungi:马拉色菌属
+FDMS0000012	P2	粘金黄棒状杆菌	not_reported	True	1.0	1.0	0.043397874412572	bacteria_G+	True	P2_only	negative	False	False	D	
+FDMS0000015	P2	无乳链球菌	not_reported	True	3.0	0.0	0.058526536793956384	bacteria_G+	False	P2_only	P1+P2	False	False	B	无乳链球菌
+FDMS0000027	P2	藤黄微球菌	not_reported	True	1.0	4.0	0.11135486473980667	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:微球菌属
+FDMS0000027	P2	轻型链球菌	not_reported	True	1.0	4.0	0.05009460748512176	bacteria_G+	True	P2_only	negative	True	False	C	oral_commensal:轻型链球菌
+FDMS0000038	P2	痤疮丙酸杆菌	not_reported	True	7.0	8.0	0.188738910857731	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000042	P2	痤疮丙酸杆菌	not_reported	True	22.0	11.0	0.28782201018493536	bacteria_G+	False	P2_only	P1_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000046	P2	痤疮丙酸杆菌	not_reported	True	2.0	33.0	0.005769817599070448	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000060	P2	亚特兰大莫拉菌	not_reported	True	8.0	0.0	0.004420005574785089	bacteria_G-	False	P2_only	P2_only	False	False	D	
+FDMS0000065	P2	痤疮丙酸杆菌	not_reported	True	33.0	23.0	0.11518185468068455	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000065	P2	限制性马拉色菌	not_reported	True	4.0	15.0	0.16182490622148202	fungi	False	P2_only	P2_only	True	False	C	skin_fungi:马拉色菌属
+FDMS0000068	P2	纹带棒状杆菌	not_reported	True	3.0	0.0	0.002338172899935503	bacteria_G+	True	P2_only	negative	False	False	D	
+FDMS0000073	P2	痤疮丙酸杆菌	not_reported	True	4.0	29.0	0.258964722096553	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000074	P2	限制性马拉色菌	not_reported	True	2.0	5.0	0.00565547959045894	fungi	False	P2_only	P1+P2	True	False	C	skin_fungi:马拉色菌属
+FDMS0000075	P2	痤疮丙酸杆菌	not_reported	True	15.0	29.0	0.15673511713345836	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000077	P2	奥斯陆莫拉菌	not_reported	True	13.0	2.0	0.20982871966900693	bacteria_G-	False	P2_only	P1_only	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000081	P2	痤疮丙酸杆菌	not_reported	True	8.0	14.0	0.22310305627553798	bacteria_G+	False	P2_only	P1_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000084	P2	奥斯陆莫拉菌	not_reported	True	2.0	2.0	0.22513718584508294	bacteria_G-	False	P2_only	P2_only	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000086	P2	头葡萄球菌	not_reported	True	1.0	1.0	0.04451504121115721	bacteria_G+	True	P2_only	negative	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000088	P2	痤疮丙酸杆菌	not_reported	True	3.0	5.0	0.18212421908206552	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000090	P2	痤疮丙酸杆菌	not_reported	True	14.0	13.0	0.18796039389802993	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000091	P2	奥斯陆莫拉菌	not_reported	True	2.0	0.0	0.10201630926570213	bacteria_G-	True	P2_only	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000095	P2	轻型链球菌	not_reported	True	3.0	3.0	0.16701941436617437	bacteria_G+	False	P2_only	P2_only	True	False	C	oral_commensal:轻型链球菌
+FDMS0000095	P2	限制性马拉色菌	not_reported	True	3.0	3.0	0.29613175417361	fungi	False	P2_only	P2_only	True	False	C	skin_fungi:马拉色菌属
+FDMS0000096	P2	痤疮丙酸杆菌	not_reported	True	51.0	81.0	0.2459035819715875	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000100	P2	近平滑念珠菌	not_reported	True	2.0	6.0	0.1249145953647386	fungi	False	P2_only	P1_only	False	False	B	念珠菌属
+FDMS0000104	P2	痤疮丙酸杆菌	not_reported	True	2.0	67.0	0.06985521684975511	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000105	P2	表皮葡萄球菌	not_reported	True	3.0	3.0	0.12009541120535491	bacteria_G+	False	P1+P2	P1+P2	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000113	P1	细小脲原体	not_reported	True	3.0	0.0	0.0135046720483853	bacteria_G-	True	P1_only	negative	False	False	D	
+FDMS0000114	P2	奥斯陆莫拉菌	not_reported	True	6.0	1.0	0.209034815018769	bacteria_G-	True	P2_only	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000121	P2	血链球菌	not_reported	True	6.0	0.0	0.06961013165978001	bacteria_G+	False	P2_only	P1+P2	False	False	D	
+FDMS0000128	P2	奥斯陆莫拉菌	not_reported	True	1.0	0.0	0.11521407459530586	bacteria_G-	True	P2_only	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000128	P2	血链球菌	not_reported	True	1.0	0.0	0.007193120494402282	bacteria_G+	True	P2_only	negative	False	False	D	
+FDMS0000139	P2	痤疮丙酸杆菌	not_reported	True	3.0	9.0	0.2763473966633723	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000142	P2	奥斯陆莫拉菌	not_reported	True	1.0	1.0	0.038629296007568134	bacteria_G-	True	P2_only	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000145	P2	痤疮丙酸杆菌	not_reported	True	24.0	9.0	0.2160291527793157	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000148	P2	屎肠球菌	not_reported	True	6.0	0.0	0.2620214514417107	bacteria_G+	False	P1+P2	P1+P2	False	False	B	肠球菌属
+FDMS0000148	P2	戈登链球菌	not_reported	True	10.0	0.0	0.03935793238331002	bacteria_G+	False	P1+P2	P1+P2	False	False	D	
+FDMS0000148	P2	毗邻颗粒链菌	not_reported	True	11.0	0.0	0.008365915539821404	bacteria_G+	False	P1+P2	P1+P2	False	False	D	
+FDMS0000148	P2	黏液罗氏菌	not_reported	True	46.0	0.0	0.01416901272500714	bacteria_G+	False	P1+P2	P1+P2	True	False	C	oral_commensal:罗氏菌属
+FDMS0000149	P2	头葡萄球菌	not_reported	True	4.0	0.0	0.28663872063119084	bacteria_G+	False	P2_only	P2_only	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000151	P2	糠枇马拉色菌	not_reported	True	1.0	0.0	0.02629547869538962	fungi	True	P2_only	negative	True	False	B	糠枇马拉色菌
+FDMS0000154	P2	奥斯陆莫拉菌	not_reported	True	4.0	5.0	0.1979506335789889	bacteria_G-	False	P2_only	P2_only	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000155	P2	痤疮丙酸杆菌	not_reported	True	4.0	35.0	0.22231638144385338	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000156	P2	奥斯陆莫拉菌	not_reported	True	6.0	5.0	0.21754549638914344	bacteria_G-	False	P1+P2	P1+P2	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000156	P2	藤黄微球菌	not_reported	True	3.0	0.0	0.2531333315498075	bacteria_G+	False	P1+P2	P1+P2	True	False	C	skin_other:微球菌属
+FDMS0000159	P2	痤疮丙酸杆菌	not_reported	True	6.0	7.0	0.12446275362750178	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000162	P2	痤疮丙酸杆菌	not_reported	True	15.0	6.0	0.20726654068588868	bacteria_G+	False	P1+P2	P1_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000168	P2	头葡萄球菌	not_reported	True	1.0	0.0	0.0029635908461649475	bacteria_G+	True	P2_only	negative	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000169	P2	无枝菌酸棒状杆菌	not_reported	True	1.0	1.0	0.0016054280186065086	bacteria_G+	False	P2_only	P1_only	False	False	D	
+FDMS0000170	P2	痤疮丙酸杆菌	not_reported	True	11.0	7.0	0.16059659377793645	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000174	P2	痤疮丙酸杆菌	not_reported	True	1.0	7.0	0.05045700618087193	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000177	P2	限制性马拉色菌	not_reported	True	3.0	3.0	0.1795556069724005	fungi	False	P2_only	P1+P2	True	False	C	skin_fungi:马拉色菌属
+FDMS0000178	P2	痤疮丙酸杆菌	not_reported	True	2.0	7.0	0.1926920372620609	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000181	P2	奥斯陆莫拉菌	not_reported	True	2.0	2.0	0.16511181838889216	bacteria_G-	True	P2_only	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000182	P2	副血链球菌	not_reported	True	5.0	0.0	0.004619981451549194	bacteria_G+	True	P2_only	negative	True	False	C	oral_commensal:副血链球菌
+FDMS0000189	P2	嗜肺军团菌	not_reported	True	21.0	0.0	0.08916985386866583	bacteria_G-	False	P1+P2	P1+P2	False	True	A	never_drop种名单或MTBC
+FDMS0000192	P2	痤疮丙酸杆菌	not_reported	True	21.0	20.0	0.09720313844834123	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000192	P2	限制性马拉色菌	not_reported	True	3.0	5.0	0.25445358190099393	fungi	False	P2_only	P2_only	True	False	C	skin_fungi:马拉色菌属
+FDMS0000194	P2	限制性马拉色菌	not_reported	True	6.0	5.0	0.04589714514065583	fungi	False	P2_only	P2_only	True	False	C	skin_fungi:马拉色菌属
+FDMS0000196	P2	球形马拉色菌	not_reported	True	1.0	0.0	0.08478357717204991	fungi	True	P2_only	negative	True	False	C	skin_fungi:马拉色菌属
+FDMS0000196	P2	痤疮丙酸杆菌	not_reported	True	1.0	4.0	0.1890695610338696	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000197	P2	科氏葡萄球菌	not_reported	True	68.0	1.0	0.02452951153289431	bacteria_G+	False	P2_only	P2_only	False	False	D	
+FDMS0000203	P1	人多瘤病毒1型(BK多瘤病毒）	not_reported	True	5.0	0.0	0.06185918020970069	virus	False	P1+P2	P2_only	False	False	D	
+FDMS0000207	P2	溶血葡萄球菌	not_reported	True	4.0	0.0	0.2968785449072836	bacteria_G+	False	P2_only	P1+P2	False	False	D	
+FDMS0000209	P2	限制性马拉色菌	not_reported	True	4.0	4.0	0.23366494447115604	fungi	False	P1+P2	P1_only	True	False	C	skin_fungi:马拉色菌属
+FDMS0000216	P2	痤疮丙酸杆菌	not_reported	True	6.0	3.0	0.22665217643628394	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000221	P2	限制性马拉色菌	not_reported	True	2.0	2.0	0.15501913620263022	fungi	True	P2_only	negative	True	False	C	skin_fungi:马拉色菌属
+FDMS0000223	P2	奥斯陆莫拉菌	not_reported	True	1.0	5.0	0.07616015765080246	bacteria_G-	True	P2_only	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000231	P2	限制性马拉色菌	not_reported	True	1.0	0.0	0.04176096102468324	fungi	True	P2_only	negative	True	False	C	skin_fungi:马拉色菌属
+FDMS0000232	P2	限制性马拉色菌	not_reported	True	1.0	2.0	0.2390775426080343	fungi	True	P2_only	negative	True	False	C	skin_fungi:马拉色菌属
+FDMS0000243	P2	痤疮丙酸杆菌	not_reported	True	4.0	5.0	0.2338816441121154	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000245	P2	奥斯陆莫拉菌	not_reported	True	1.0	0.0	0.12698372834930366	bacteria_G-	True	P2_only	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000248	P2	限制性马拉色菌	not_reported	True	4.0	0.0	0.1910121584771519	fungi	False	P2_only	P2_only	True	False	C	skin_fungi:马拉色菌属
+FDMS0000249	P2	痤疮丙酸杆菌	not_reported	True	5.0	5.0	0.22431198931758708	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000251	P2	痤疮丙酸杆菌	not_reported	True	2.0	11.0	0.072406560839349	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000251	P2	表皮葡萄球菌	not_reported	True	1.0	0.0	0.08252245271905505	bacteria_G+	False	P2_only	P2_only	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000254	P2	痤疮丙酸杆菌	not_reported	True	31.0	11.0	0.21907028892030644	bacteria_G+	False	P1+P2	P1_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000261	P2	痤疮丙酸杆菌	not_reported	True	3.0	4.0	0.2547017519079877	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000268	P2	限制性马拉色菌	not_reported	True	4.0	0.0	0.14318135621705474	fungi	False	P2_only	P1_only	True	False	C	skin_fungi:马拉色菌属
+FDMS0000274	P2	人葡萄球菌	not_reported	True	2.0	0.0	0.19624560135368138	bacteria_G+	True	P2_only	negative	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000274	P2	奥斯陆莫拉菌	not_reported	True	2.0	0.0	0.11470195837935653	bacteria_G-	True	P2_only	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000291	P2	表皮葡萄球菌	not_reported	True	1.0	0.0	0.0839094387841349	bacteria_G+	True	P2_only	negative	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000295	P2	颗粒丙酸杆菌	not_reported	True	1.0	0.0	0.01053440914580316	bacteria_G+	False	P2_only	P1_only	True	False	C	skin_other:颗粒丙酸杆菌
+FDMS0000296	P2	人葡萄球菌	not_reported	True	1.0	0.0	0.10778403831070389	bacteria_G+	True	P2_only	negative	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000297	P2	沃氏葡萄球菌	not_reported	True	10.0	0.0	0.004111366926853462	bacteria_G+	False	P2_only	P2_only	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000309	P2	科氏葡萄球菌	not_reported	True	16.0	0.0	0.06228154309517731	bacteria_G+	False	P1+P2	P1+P2	False	False	D	
+FDMS0000313	P2	痤疮丙酸杆菌	not_reported	True	1.0	5.0	0.03211510744367582	bacteria_G+	False	P2_only	P1_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000318	P2	痤疮丙酸杆菌	not_reported	True	8.0	22.0	0.16435165155992065	bacteria_G+	False	P2_only	P1_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000319	P2	表皮葡萄球菌	not_reported	True	1.0	0.0	0.2596786364822759	bacteria_G+	True	P2_only	negative	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000322	P2	痤疮丙酸杆菌	not_reported	True	3.0	12.0	0.22814428452122074	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000330	P2	痤疮丙酸杆菌	not_reported	True	7.0	5.0	0.20821973759416412	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000332	P2	溶血葡萄球菌	not_reported	True	1.0	0.0	0.04603161017555133	bacteria_G+	True	P2_only	negative	False	False	D	
+FDMS0000332	P2	表皮葡萄球菌	not_reported	True	1.0	0.0	0.04903081575347901	bacteria_G+	True	P2_only	negative	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000334	P2	奥斯陆莫拉菌	not_reported	True	2.0	0.0	0.24076481851641193	bacteria_G-	True	P2_only	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000335	P1	细环病毒	not_reported	True	7.0	0.0	0.11118618046200962	virus	False	P1_only	P1+P2	False	False	D	
+FDMS0000337	P2	痤疮丙酸杆菌	not_reported	True	37.0	244.0	0.03490440914370378	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000337	P2	限制性马拉色菌	not_reported	True	5.0	43.0	0.11533304515329533	fungi	True	P2_only	negative	True	False	C	skin_fungi:马拉色菌属
+FDMS0000343	P2	表皮葡萄球菌	not_reported	True	2.0	0.0	0.008302247414595352	bacteria_G+	True	P2_only	negative	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000344	P2	痤疮丙酸杆菌	not_reported	True	6.0	15.0	0.2339490556076939	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000351	P2	奥斯陆莫拉菌	not_reported	True	21.0	4.0	0.2944337290382194	bacteria_G-	True	P2_only	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000351	P2	痤疮丙酸杆菌	not_reported	True	12.0	21.0	0.11204324145477987	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000354	P2	奥斯陆莫拉菌	not_reported	True	6.0	4.0	0.22700720286077672	bacteria_G-	False	P2_only	P2_only	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000362	P2	痤疮丙酸杆菌	not_reported	True	1.0	16.0	0.08430683839829362	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000365	P2	铜绿假单胞菌	not_reported	True	1845.0	1828.0	0.0017747220193036059	bacteria_G-	False	P1+P2	P1_only	False	False	D	
+FDMS0000370	P2	糠枇马拉色菌	not_reported	True	1.0	0.0	0.025251062740333445	fungi	False	P1+P2	P1_only	True	False	B	糠枇马拉色菌
+FDMS0000371	P2	奥斯陆莫拉菌	not_reported	True	5.0	3.0	0.30188817639491783	bacteria_G-	True	P2_only	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000372	P2	痤疮丙酸杆菌	not_reported	True	2.0	2.0	0.12501817928398765	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000373	P2	梭菌*	not_reported	True	1.0	0.0	0.00047988488867489374	bacteria_G+	False	P1+P2	P1+P2	False	False	D	
+FDMS0000373	P2	肺炎克雷伯菌	not_reported	True	14.0	1.0	0.07446174364394653	bacteria_G-	False	P1+P2	P1+P2	False	False	B	肺炎克雷伯菌
+FDMS0000373	P2	近平滑念珠菌	not_reported	True	8.0	3.0	0.11461594366560206	fungi	False	P1+P2	P1+P2	False	False	B	念珠菌属
+FDMS0000374	P2	梭菌*	not_reported	True	7.0	0.0	0.030060539171202088	bacteria_G+	False	P1+P2	P1+P2	False	False	D	
+FDMS0000375	P2	痤疮丙酸杆菌	not_reported	True	6.0	5.0	0.20692618300423715	bacteria_G+	False	P1+P2	P1+P2	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000378	P2	痤疮丙酸杆菌	not_reported	True	6.0	5.0	0.22189706259313258	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000382	P2	痤疮丙酸杆菌	not_reported	True	3.0	14.0	0.1952344297518529	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000385	P2	头葡萄球菌	not_reported	True	1.0	0.0	0.02049018512335811	bacteria_G+	True	P2_only	negative	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000385	P2	轻型链球菌	not_reported	True	2.0	0.0	0.04653248606209721	bacteria_G+	True	P2_only	negative	True	False	C	oral_commensal:轻型链球菌
+FDMS0000387	P2	痤疮丙酸杆菌	not_reported	True	5.0	16.0	0.28924936441692845	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000390	P2	限制性马拉色菌	not_reported	True	3.0	3.0	0.18698753705801033	fungi	True	P2_only	negative	True	False	C	skin_fungi:马拉色菌属
+FDMS0000391	P1	肺炎克雷伯菌	not_reported	True	10.0	0.0	0.019132453264722717	bacteria_G-	False	P1_only	P1_only	False	False	B	肺炎克雷伯菌
+FDMS0000395	P2	痤疮丙酸杆菌	not_reported	True	3.0	9.0	0.3245829423110175	bacteria_G+	False	P1+P2	P1_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000405	P2	表皮葡萄球菌	not_reported	True	2.0	0.0	0.11489483477399891	bacteria_G+	False	P2_only	P2_only	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000407	P2	痤疮丙酸杆菌	not_reported	True	4.0	18.0	0.2581087075623831	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000410	P2	痤疮丙酸杆菌	not_reported	True	5.0	6.0	0.16264244914479314	bacteria_G+	False	P2_only	P1_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000421	P2	奥斯陆莫拉菌	not_reported	True	10.0	8.0	0.2728765307571816	bacteria_G-	False	P2_only	P2_only	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000422	P2	久坐皮肤球菌	not_reported	True	4.0	0.0	0.09739141515746885	bacteria_G+	False	P2_only	P2_only	False	False	D	
+FDMS0000422	P2	奥斯陆莫拉菌	not_reported	True	3.0	8.0	0.09142037760353709	bacteria_G-	False	P2_only	P2_only	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000425	P2	近平滑念珠菌	not_reported	True	5.0	3.0	0.28868736614071006	fungi	False	P2_only	P2_only	False	False	B	念珠菌属
+FDMS0000425	P2	金黄色葡萄球菌	not_reported	True	147.0	5.0	0.06731284672675081	bacteria_G+	False	P2_only	P2_only	False	False	B	金黄色葡萄球菌
+FDMS0000430	P2	藤黄微球菌	not_reported	True	2.0	1.0	0.18036418970849155	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:微球菌属
+FDMS0000431	P2	限制性马拉色菌	not_reported	True	3.0	2.0	0.13575647335027513	fungi	False	P1+P2	P1+P2	True	False	C	skin_fungi:马拉色菌属
+FDMS0000439	P2	轻型链球菌	not_reported	True	1.0	0.0	0.2797666544537271	bacteria_G+	True	P2_only	negative	True	False	C	oral_commensal:轻型链球菌
+FDMS0000440	P2	痤疮丙酸杆菌	not_reported	True	3.0	7.0	0.2866337445587793	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000441	P2	痤疮丙酸杆菌	not_reported	True	3.0	2.0	0.23261241549392256	bacteria_G+	False	P2_only	P1+P2	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000442	P2	藤黄微球菌	not_reported	True	1.0	0.0	0.06524593463221295	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:微球菌属
+FDMS0000443	P2	糠枇马拉色菌	not_reported	True	2.0	0.0	0.0045923986549578555	fungi	False	P2_only	P1_only	True	False	B	糠枇马拉色菌
+FDMS0000445	P2	粘金黄棒状杆菌	not_reported	True	4.0	1.0	0.08237709841146534	bacteria_G+	False	P2_only	P1+P2	False	False	D	
+FDMS0000451	P2	痤疮丙酸杆菌	not_reported	True	17.0	5.0	0.2076761514882247	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000452	P2	颗粒丙酸杆菌	not_reported	True	3.0	0.0	0.06735625787691853	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:颗粒丙酸杆菌
+FDMS0000454	P2	痤疮丙酸杆菌	not_reported	True	11.0	5.0	0.20007975028616376	bacteria_G+	False	P1+P2	P1_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000461	P2	痤疮丙酸杆菌	not_reported	True	11.0	71.0	0.17235014720303252	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000463	P2	痤疮丙酸杆菌	not_reported	True	46.0	71.0	0.09430658159366	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000463	P2	限制性马拉色菌	not_reported	True	4.0	27.0	0.2998881876377384	fungi	True	P2_only	negative	True	False	C	skin_fungi:马拉色菌属
+FDMS0000467	P2	轻型链球菌	not_reported	True	1.0	0.0	0.008589492060178379	bacteria_G+	True	P2_only	negative	True	False	C	oral_commensal:轻型链球菌
+FDMS0000469	P2	痤疮丙酸杆菌	not_reported	True	12.0	376.0	0.10467366927118649	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000474	P2	血链球菌	not_reported	True	6.0	0.0	0.1087278940984794	bacteria_G+	False	P2_only	P2_only	False	False	D	
+FDMS0000476	P2	痤疮丙酸杆菌	not_reported	True	4.0	8.0	0.18515881323584793	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000477	P2	近平滑念珠菌	not_reported	True	1.0	0.0	0.10733387226828527	fungi	False	P2_only	P1_only	False	False	B	念珠菌属
+FDMS0000478	P2	痤疮丙酸杆菌	not_reported	True	4.0	8.0	0.301331730209797	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000479	P2	结核分枝杆菌复合群	not_reported	True	4.0	0.0	0.28543671883701277	mtbc	False	P2_only	P1+P2	False	True	A	never_drop种名单或MTBC
+FDMS0000480	P2	藤黄微球菌	not_reported	True	4.0	11.0	0.1853330252339396	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:微球菌属
+FDMS0000480	P2	限制性马拉色菌	not_reported	True	3.0	23.0	0.2344575889587399	fungi	True	P2_only	negative	True	False	C	skin_fungi:马拉色菌属
+FDMS0000481	P2	痤疮丙酸杆菌	not_reported	True	58.0	71.0	0.17680432475836236	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000482	P2	痤疮丙酸杆菌	not_reported	True	13.0	71.0	0.1276555885129693	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000484	P2	人葡萄球菌	not_reported	True	5.0	2.0	0.12083210177198722	bacteria_G+	False	P1+P2	P1_only	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000484	P2	头葡萄球菌	not_reported	True	4.0	0.0	0.25335631713598195	bacteria_G+	False	P1+P2	P1_only	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000485	P2	痤疮丙酸杆菌	not_reported	True	15.0	71.0	0.11516423739145844	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000485	P2	限制性马拉色菌	not_reported	True	4.0	23.0	0.17380091286686444	fungi	True	P2_only	negative	True	False	C	skin_fungi:马拉色菌属
+FDMS0000488	P2	人葡萄球菌	not_reported	True	1.0	1.0	0.2987080565013203	bacteria_G+	True	P2_only	negative	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000492	P2	人葡萄球菌	not_reported	True	3.0	3.0	0.23875691787922246	bacteria_G+	False	P2_only	P2_only	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000492	P2	日本马拉色菌	not_reported	True	6.0	0.0	0.224363364568476	fungi	False	P2_only	P2_only	True	False	C	skin_fungi:马拉色菌属
+FDMS0000494	P2	近平滑念珠菌	not_reported	True	4.0	1.0	0.291801174169951	fungi	True	P2_only	negative	False	False	B	念珠菌属
+FDMS0000494	P2	颗粒丙酸杆菌	not_reported	True	3.0	2.0	0.03567663769168318	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:颗粒丙酸杆菌
+FDMS0000495	P2	痤疮丙酸杆菌	not_reported	True	30.0	82.0	0.1598127992504707	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000499	P2	球形马拉色菌	not_reported	True	1.0	5.0	0.017306154559141557	fungi	True	P2_only	negative	True	False	C	skin_fungi:马拉色菌属
+FDMS0000500	P2	痤疮丙酸杆菌	not_reported	True	4.0	157.0	0.1481781290686067	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000501	P2	痤疮丙酸杆菌	not_reported	True	6.0	157.0	0.014207408813875463	bacteria_G+	False	P1+P2	P1_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000502	P2	限制性马拉色菌	not_reported	True	9.0	64.0	0.024926023829545358	fungi	True	P2_only	negative	True	False	C	skin_fungi:马拉色菌属
+FDMS0000504	P2	痤疮丙酸杆菌	not_reported	True	1.0	11.0	0.06763088377687743	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000509	P2	痤疮丙酸杆菌	not_reported	True	3.0	11.0	0.2902819345530704	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000512	P2	痤疮丙酸杆菌	not_reported	True	7.0	25.0	0.13599326834326764	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000514	P2	痤疮丙酸杆菌	not_reported	True	3.0	25.0	0.14894311626362375	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000515	P2	痤疮丙酸杆菌	not_reported	True	3.0	25.0	0.2558301603407167	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000517	P2	痤疮丙酸杆菌	not_reported	True	21.0	60.0	0.10756986674917833	bacteria_G+	False	P1+P2	P1_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000517	P2	限制性马拉色菌	not_reported	True	11.0	6.0	0.06432351035974625	fungi	False	P1+P2	P1_only	True	False	C	skin_fungi:马拉色菌属
+FDMS0000518	P2	限制性马拉色菌	not_reported	True	4.0	6.0	0.09596740998959738	fungi	False	P2_only	P1_only	True	False	C	skin_fungi:马拉色菌属
+FDMS0000519	P1	人类疱疹病毒5型(CMV)	not_reported	False				not_in_candidates	False	P1+P2	P2_only	False	False	D	
+FDMS0000519	P2	球形马拉色菌	not_reported	False				not_in_candidates	False	P1+P2	P2_only	True	False	C	skin_fungi:马拉色菌属
+FDMS0000522	P2	限制性马拉色菌	not_reported	True	4.0	49.0	0.14348864597204328	fungi	True	P2_only	negative	True	False	C	skin_fungi:马拉色菌属
+FDMS0000523	P2	痤疮丙酸杆菌	not_reported	True	6.0	173.0	0.051683256785698496	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000524	P1	大肠埃希菌	not_reported	True	10.0	11.0	0.015853307576265584	bacteria_G-	True	P1_only	negative	False	False	B	大肠埃希菌
+FDMS0000527	P2	近平滑念珠菌	not_reported	True	4.0	0.0	0.1638597845752791	fungi	False	P2_only	P2_only	False	False	B	念珠菌属
+FDMS0000530	P2	近平滑念珠菌	not_reported	True	1.0	0.0	0.047237559166556704	fungi	True	P2_only	negative	False	False	B	念珠菌属
+FDMS0000531	P2	粘金黄棒状杆菌	not_reported	True	3.0	0.0	0.033781449144754325	bacteria_G+	False	P2_only	P1_only	False	False	D	
+FDMS0000531	P2	结核硬脂酸棒状杆菌	not_reported	True	3.0	0.0	0.002653826581801644	bacteria_G+	False	P2_only	P1_only	True	False	C	skin_other:结核硬脂酸棒状杆菌
+FDMS0000536	P2	糠枇马拉色菌	not_reported	True	3.0	0.0	0.12426393675457281	fungi	False	P2_only	P1+P2	True	False	B	糠枇马拉色菌
+FDMS0000537	P2	佩腾科夫葡萄球菌	not_reported	True	8.0	0.0	0.009706177523837753	bacteria_G+	False	P1+P2	P1+P2	False	False	D	
+FDMS0000542	P1	金黄色葡萄球菌	not_reported	True	91.0	4.0	0.24434758657335692	bacteria_G+	False	P1_only	P1_only	False	False	B	金黄色葡萄球菌
+FDMS0000553	P2	结核分枝杆菌复合群	not_reported	True	1.0	0.0	0.10188048599230794	mtbc	True	P2_only	negative	False	True	A	never_drop种名单或MTBC
+FDMS0000556	P2	近平滑念珠菌	not_reported	True	1.0	0.0	0.10504032817650212	fungi	True	P2_only	negative	False	False	B	念珠菌属
+FDMS0000560	P2	奥斯陆莫拉菌	not_reported	True	4.0	45.0	0.046286372604466205	bacteria_G-	False	P2_only	P1+P2	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000563	P1	人类疱疹病毒1型(HSV1)	not_reported	True	3.0	0.0	0.06448951166116755	virus	False	P1+P2	P1+P2	False	False	D	
+FDMS0000565	P2	奥斯陆莫拉菌	not_reported	True	4.0	45.0	0.28435300591772306	bacteria_G-	True	P2_only	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000565	P2	痤疮丙酸杆菌	not_reported	True	5.0	4.0	0.10312440399372715	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000567	P2	人葡萄球菌	not_reported	True	1.0	0.0	0.24466041568733954	bacteria_G+	False	P2_only	P2_only	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000567	P2	藤黄微球菌	not_reported	True	1.0	0.0	0.24002254326726627	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:微球菌属
+FDMS0000569	P2	人葡萄球菌	not_reported	True	1.0	0.0	0.17216595154449224	bacteria_G+	False	P2_only	P2_only	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000570	P2	痤疮丙酸杆菌	not_reported	True	11.0	48.0	0.09406228105645033	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000572	P1	人类腺病毒B	not_reported	False				not_in_candidates	True	P1+P2	negative	False	False	D	
+FDMS0000572	P2	奥斯陆莫拉菌	not_reported	True	6.0	36.0	0.2289818724488421	bacteria_G-	True	P1+P2	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000572	P2	痤疮丙酸杆菌	not_reported	True	17.0	48.0	0.2797180137241755	bacteria_G+	True	P1+P2	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000573	P2	奥斯陆莫拉菌	not_reported	True	25.0	36.0	0.2681785118372494	bacteria_G-	False	P1+P2	P1+P2	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000573	P2	痤疮丙酸杆菌	not_reported	True	32.0	48.0	0.15955111904131827	bacteria_G+	False	P1+P2	P1+P2	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000574	P2	糠枇马拉色菌	not_reported	True	1.0	0.0	0.023699103873166653	fungi	False	P2_only	P2_only	True	False	B	糠枇马拉色菌
+FDMS0000575	P2	表皮葡萄球菌	not_reported	True	1.0	2.0	0.05834866259519718	bacteria_G+	True	P2_only	negative	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000580	P2	路邓葡萄球菌	not_reported	True	3.0	0.0	0.012125833569211689	bacteria_G+	True	P2_only	negative	False	False	D	
+FDMS0000590	P2	痤疮丙酸杆菌	not_reported	True	1.0	32.0	0.09903413609738282	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000591	P2	奥斯陆莫拉菌	not_reported	True	7.0	2.0	0.30490934713839	bacteria_G-	False	P2_only	P1_only	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000593	P2	痤疮丙酸杆菌	not_reported	True	7.0	32.0	0.17923967348275993	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000613	P2	痤疮丙酸杆菌	not_reported	True	1.0	50.0	0.025127862162375555	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000615	P2	非发酵棒状杆菌	not_reported	True	4.0	0.0	0.22766149663540053	bacteria_G+	False	P2_only	P2_only	False	False	D	
+FDMS0000616	P2	奥斯陆莫拉菌	not_reported	True	8.0	50.0	0.23046056894327532	bacteria_G-	False	P2_only	P2_only	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000620	P1	大肠埃希菌	not_reported	True	5.0	4.0	0.12286563795734662	bacteria_G-	True	P1_only	negative	False	False	B	大肠埃希菌
+FDMS0000622	P2	痤疮丙酸杆菌	not_reported	True	12.0	80.0	0.12386055540310532	bacteria_G+	False	P1+P2	P1_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000622	P2	限制性马拉色菌	not_reported	True	3.0	19.0	0.22257125225067143	fungi	False	P1+P2	P1_only	True	False	C	skin_fungi:马拉色菌属
+FDMS0000624	P1	粘质沙雷菌	not_reported	True	210.0	6.0	0.0065894053353884275	bacteria_G-	True	P1_only	negative	False	False	D	
+FDMS0000635	P2	藤黄微球菌	not_reported	True	5.0	462.0	0.0961302754801745	bacteria_G+	False	P1+P2	P1_only	True	False	C	skin_other:微球菌属
+FDMS0000639	P2	痤疮丙酸杆菌	not_reported	True	4.0	40.0	0.1082980152936388	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000642	P2	溶血葡萄球菌	not_reported	True	1.0	10.0	0.14689575210609215	bacteria_G+	True	P2_only	negative	False	False	D	
+FDMS0000648	P1	德氏根霉	not_reported	True	4.0	0.0	0.009429698730015928	fungi	False	P1_only	P1+P2	False	False	D	
+FDMS0000649	P2	鲍曼不动杆菌	not_reported	True	33.0	8.0	0.05940660921041697	bacteria_G-	True	P2_only	negative	False	False	D	
+FDMS0000657	P2	白色念珠菌	not_reported	True	1.0	0.0	0.0008611198124316875	fungi	True	P2_only	negative	False	False	B	念珠菌属
+FDMS0000669	P2	轻型链球菌	not_reported	True	1.0	0.0	0.03344938812790657	bacteria_G+	True	P2_only	negative	True	False	C	oral_commensal:轻型链球菌
+FDMS0000673	P2	奥斯陆莫拉菌	not_reported	True	5.0	2.0	0.2596870601431467	bacteria_G-	False	P2_only	P2_only	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000673	P2	痤疮丙酸杆菌	not_reported	True	8.0	11.0	0.15221225846539754	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000687	P1	人副肠孤病毒2型	not_reported	True	1.0	0.0	0.04440600949105108	virus	True	P1_only	negative	False	False	D	
+FDMS0000687	P1	人副肠孤病毒3型	not_reported	True	2.0	0.0	0.004209070852927683	virus	True	P1_only	negative	False	False	D	
+FDMS0000688	P2	铜绿假单胞菌	not_reported	True	1065.0	176.0	0.014534608789049108	bacteria_G-	False	P1+P2	P2_only	False	False	D	
+FDMS0000692	P1	人副肠孤病毒3型	not_reported	True	1.0	0.0	0.015130980579598252	virus	False	P1+P2	P1_only	False	False	D	
+FDMS0000696	P2	痤疮丙酸杆菌	not_reported	True	4.0	24.0	0.1502839400223173	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000697	P2	近平滑念珠菌	not_reported	True	1.0	0.0	0.016890099208522722	fungi	False	P2_only	P2_only	False	False	B	念珠菌属
+FDMS0000698	P2	藤黄微球菌	not_reported	True	1.0	3.0	0.05585256196457442	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:微球菌属
+FDMS0000700	P2	头葡萄球菌	not_reported	True	1.0	0.0	0.0416324119325509	bacteria_G+	False	P2_only	P2_only	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000714	P2	限制性马拉色菌	not_reported	True	4.0	5.0	0.151264009717172	fungi	False	P2_only	P1+P2	True	False	C	skin_fungi:马拉色菌属
+FDMS0000715	P2	头葡萄球菌	not_reported	True	2.0	0.0	0.06419302598282375	bacteria_G+	False	P2_only	P2_only	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000716	P2	限制性马拉色菌	not_reported	True	11.0	5.0	0.14063222819961288	fungi	False	P1+P2	P1+P2	True	False	C	skin_fungi:马拉色菌属
+FDMS0000729	P2	新生隐球菌	not_reported	True	1.0	0.0	0.0006319336424337457	fungi	False	P2_only	P2_only	False	True	A	never_drop种名单或MTBC
+FDMS0000732	P1	人类腺病毒5型	not_reported	True	1.0	0.0	0.00254725412929142	virus	True	P1_only	negative	False	False	D	
+FDMS0000736	P1	细环病毒16型	not_reported	True	8.0	0.0	0.014249885364261342	virus	True	P1+P2	negative	False	False	D	
+FDMS0000736	P2	奥斯陆莫拉菌	not_reported	True	8.0	23.0	0.23411261499302533	bacteria_G-	True	P1+P2	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000764	P2	光滑念珠菌	not_reported	True	3.0	0.0	0.012818219384016772	fungi	False	P1+P2	P1+P2	False	False	B	念珠菌属
+FDMS0000764	P2	马尔尼菲篮状菌	not_reported	True	1.0	0.0	0.0012919331238642434	fungi	False	P1+P2	P1+P2	False	True	A	never_drop种名单或MTBC
+FDMS0000772	P2	产气克雷伯菌	not_reported	True	40.0	0.0	0.11836617371641833	bacteria_G-	False	P2_only	P1+P2	False	False	D	
+FDMS0000780	P2	近平滑念珠菌	not_reported	True	32.0	8.0	0.1683689458536314	fungi	False	P2_only	P2_only	False	False	B	念珠菌属
+FDMS0000781	P2	粘金黄棒状杆菌	not_reported	True	2.0	0.0	0.005627204930629689	bacteria_G+	True	P2_only	negative	False	False	D	
+FDMS0000785	P2	结核分枝杆菌复合群	not_reported	True	2.0	0.0	0.14910530061552296	mtbc	True	P2_only	negative	False	True	A	never_drop种名单或MTBC
+FDMS0000787	P2	异栖克雷伯菌	not_reported	True	12.0	0.0	0.14862351694195106	bacteria_G-	False	P1+P2	P1+P2	False	False	D	
+FDMS0000787	P2	脓肿分枝杆菌	not_reported	True	12.0	1.0	0.0028750535688288484	ntm	False	P1+P2	P1+P2	False	True	A	never_drop种名单或MTBC
+FDMS0000807	P1	铜绿假单胞菌	not_reported	True	3007.0	50.0	0.09277651657108421	bacteria_G-	False	P1_only	P1_only	False	False	D	
+FDMS0000810	P2	人葡萄球菌	not_reported	True	3.0	1.0	0.11033762206053226	bacteria_G+	False	P1+P2	P1_only	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000828	P2	奇异变形杆菌	not_reported	True	17.0	0.0	0.021264225259911437	bacteria_G-	True	P2_only	negative	False	False	D	
+FDMS0000828	P2	痤疮丙酸杆菌	not_reported	True	5.0	4.0	0.23894476298614328	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000835	P2	痤疮丙酸杆菌	not_reported	True	14.0	5.0	0.2515411037913851	bacteria_G+	False	P1+P2	P1_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000842	P2	结核分枝杆菌复合群	not_reported	True	1.0	0.0	0.22998520146640086	mtbc	False	P1+P2	P1_only	False	True	A	never_drop种名单或MTBC
+FDMS0000847	P2	结核分枝杆菌复合群	not_reported	True	1.0	0.0	0.29748870982080866	mtbc	False	P1+P2	P1_only	False	True	A	never_drop种名单或MTBC
+FDMS0000850	P2	斯洛菲马拉色菌	not_reported	True	3.0	0.0	0.015589142231385534	fungi	False	P1+P2	P1+P2	True	False	C	skin_fungi:马拉色菌属
+FDMS0000851	P2	痤疮丙酸杆菌	not_reported	True	4.0	16.0	0.19501091090411302	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000862	P2	嗜麦芽窄食单胞菌	not_reported	True	150.0	24.0	0.0951849674946139	bacteria_G-	True	P2_only	negative	False	False	D	
+FDMS0000869	P2	痤疮丙酸杆菌	not_reported	True	8.0	79.0	0.06942140305169782	bacteria_G+	False	P2_only	P1_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000884	P2	痤疮丙酸杆菌	not_reported	True	4.0	19.0	0.16031586031511022	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000889	P2	轻型链球菌	not_reported	True	1.0	0.0	0.21532568809104605	bacteria_G+	True	P2_only	negative	True	False	C	oral_commensal:轻型链球菌
+FDMS0000892	P2	结核分枝杆菌复合群	not_reported	True	1.0	0.0	0.10074685923888219	mtbc	True	P2_only	negative	False	True	A	never_drop种名单或MTBC
+FDMS0000892	P2	肺炎克雷伯菌	not_reported	True	9.0	0.0	0.20071953357064132	bacteria_G-	True	P2_only	negative	False	False	B	肺炎克雷伯菌
+FDMS0000893	P2	屎肠球菌	not_reported	True	9.0	0.0	0.09324687454927405	bacteria_G+	False	P1+P2	P1_only	False	False	B	肠球菌属
+FDMS0000904	P2	痤疮丙酸杆菌	not_reported	True	1.0	8.0	0.0325262239653175	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000915	P2	藤黄微球菌	not_reported	True	99.0	6.0	0.16199498292575296	bacteria_G+	False	P2_only	P1+P2	True	False	C	skin_other:微球菌属
+FDMS0000918	P2	奥斯陆莫拉菌	not_reported	True	6.0	21.0	0.18988664452822324	bacteria_G-	True	P2_only	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000918	P2	痤疮丙酸杆菌	not_reported	True	14.0	45.0	0.24076911381816574	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000919	P2	痤疮丙酸杆菌	not_reported	True	3.0	45.0	0.10215881799846203	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000921	P2	表皮葡萄球菌	not_reported	True	1.0	1.0	0.19487485052935127	bacteria_G+	True	P2_only	negative	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000923	P2	近平滑念珠菌	not_reported	True	1.0	0.0	0.07983144406322175	fungi	True	P2_only	negative	False	False	B	念珠菌属
+FDMS0000925	P2	奥斯陆莫拉菌	not_reported	True	1.0	1.0	0.1835169065199111	bacteria_G-	True	P2_only	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0000926	P2	表皮葡萄球菌	not_reported	True	6.0	0.0	0.11513644188713451	bacteria_G+	False	P2_only	P2_only	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000928	P2	类肺炎克雷伯菌	not_reported	True	75.0	0.0	0.10706890114952596	bacteria_G-	False	P1+P2	P1_only	False	False	D	
+FDMS0000931	P2	痤疮丙酸杆菌	not_reported	True	13.0	6.0	0.13281924548223134	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000936	P2	表皮葡萄球菌	not_reported	True	3.0	4.0	0.1846478384344524	bacteria_G+	True	P2_only	negative	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000936	P2	近平滑念珠菌	not_reported	True	4.0	1.0	0.26713058778323234	fungi	True	P2_only	negative	False	False	B	念珠菌属
+FDMS0000937	P2	痤疮丙酸杆菌	not_reported	True	3.0	11.0	0.19958487353593057	bacteria_G+	False	P2_only	P1_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000941	P2	痤疮丙酸杆菌	not_reported	True	3.0	4.0	0.15382117379764823	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0000954	P2	限制性马拉色菌	not_reported	True	2.0	11.0	0.11412244221584304	fungi	True	P2_only	negative	True	False	C	skin_fungi:马拉色菌属
+FDMS0000956	P2	人葡萄球菌	not_reported	True	1.0	0.0	0.13445756766395411	bacteria_G+	False	P2_only	P1_only	True	False	B	凝固酶阴性葡萄球菌
+FDMS0000956	P2	轻型链球菌	not_reported	True	1.0	0.0	0.02487870974651886	bacteria_G+	False	P2_only	P1_only	True	False	C	oral_commensal:轻型链球菌
+FDMS0000958	P2	藤黄微球菌	not_reported	True	6.0	0.0	0.12683914014397518	bacteria_G+	False	P1+P2	P1+P2	True	False	C	skin_other:微球菌属
+FDMS0000958	P2	限制性马拉色菌	not_reported	True	3.0	0.0	0.14210510139238317	fungi	False	P1+P2	P1+P2	True	False	C	skin_fungi:马拉色菌属
+FDMS0000960	P2	藤黄微球菌	not_reported	True	72.0	1.0	0.2430049758497444	bacteria_G+	False	P2_only	P1+P2	True	False	C	skin_other:微球菌属
+FDMS0000960	P2	限制性马拉色菌	not_reported	True	26.0	22.0	0.03580844138742514	fungi	False	P2_only	P1+P2	True	False	C	skin_fungi:马拉色菌属
+FDMS0000965	P2	盐单胞菌*	not_reported	True	11.0	0.0	0.014582813416772332	bacteria_G+	False	P2_only	P1_only	False	False	D	
+FDMS0000969	P2	表皮葡萄球菌	not_reported	True	1.0	3.0	0.014162190994127504	bacteria_G+	False	P2_only	P1_only	True	False	B	凝固酶阴性葡萄球菌
+FDMS0001043	P2	医院不动杆菌	not_reported	True	103.0	5.0	0.07590645111136828	bacteria_G-	False	P2_only	P2_only	False	False	D	
+FDMS0001049	P2	嗜麦芽窄食单胞菌	not_reported	True	98.0	3.0	0.1874920198450153	bacteria_G-	False	P2_only	P1+P2	False	False	D	
+FDMS0001049	P2	奥斯陆莫拉菌	not_reported	True	7.0	0.0	0.14231150777566962	bacteria_G-	False	P2_only	P1+P2	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0001062	P2	肺炎克雷伯菌	not_reported	True	4.0	0.0	0.023770262481660313	bacteria_G-	True	P2_only	negative	False	False	B	肺炎克雷伯菌
+FDMS0001064	P2	结核分枝杆菌复合群	not_reported	True	2.0	0.0	0.16381508727129046	mtbc	True	P2_only	negative	False	True	A	never_drop种名单或MTBC
+FDMS0001066	P1	阴沟肠杆菌复合群	not_reported	True	34.0	0.0	0.028817543060239068	bacteria_G-	False	P1+P2	P1+P2	False	False	D	
+FDMS0001072	P2	痤疮丙酸杆菌	not_reported	True	1.0	14.0	0.014645180681326569	bacteria_G+	False	P2_only	P1_only	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0001074	P2	痤疮丙酸杆菌	not_reported	True	1.0	20.0	0.013408910883024318	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0001079	P2	头葡萄球菌	not_reported	True	1.0	0.0	0.03700623361565358	bacteria_G+	False	P2_only	P2_only	True	False	B	凝固酶阴性葡萄球菌
+FDMS0001085	P2	表皮葡萄球菌	not_reported	True	3.0	0.0	0.016863520440756747	bacteria_G+	False	P2_only	P1+P2	True	False	B	凝固酶阴性葡萄球菌
+FDMS0001086	P2	藤黄微球菌	not_reported	True	2.0	8.0	0.15503691147217338	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:微球菌属
+FDMS0001087	P2	痤疮丙酸杆菌	not_reported	True	2.0	34.0	0.19752786996683117	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0001088	P2	痤疮丙酸杆菌	not_reported	True	1.0	34.0	0.003977994681419072	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0001091	P2	痤疮丙酸杆菌	not_reported	True	6.0	34.0	0.21404519282598106	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0001102	P2	大肠埃希菌	not_reported	True	6.0	2.0	0.019057089920590204	bacteria_G-	False	P1+P2	P1_only	False	False	B	大肠埃希菌
+FDMS0001113	P2	藤黄微球菌	not_reported	True	2.0	1.0	0.10604001233169232	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:微球菌属
+FDMS0001117	P2	痤疮丙酸杆菌	not_reported	True	5.0	168.0	0.04627575819227656	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0001118	P2	糠枇马拉色菌	not_reported	True	1.0	0.0	0.044176169813504876	fungi	False	P2_only	P2_only	True	False	B	糠枇马拉色菌
+FDMS0001120	P2	痤疮丙酸杆菌	not_reported	True	1.0	2118.0	0.10028704284737974	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0001121	P2	头葡萄球菌	not_reported	True	1.0	10.0	0.216725896676824	bacteria_G+	True	P2_only	negative	True	False	B	凝固酶阴性葡萄球菌
+FDMS0001122	P2	嗜麦芽窄食单胞菌	not_reported	True	216.0	7.0	0.09682117738003715	bacteria_G-	False	P1+P2	P1_only	False	False	D	
+FDMS0001125	P2	金黄色葡萄球菌	not_reported	True	7.0	0.0	0.12589017284147383	bacteria_G+	False	P1+P2	P1_only	False	False	B	金黄色葡萄球菌
+FDMS0001128	P2	奥斯陆莫拉菌	not_reported	True	14.0	5.0	0.253777820902477	bacteria_G-	False	P1+P2	P1+P2	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0001132	P2	奥斯陆莫拉菌	not_reported	True	3.0	40.0	0.1901032775930749	bacteria_G-	True	P2_only	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0001140	P2	副流感嗜血杆菌	not_reported	True	42.0	0.0	0.010709728015006277	bacteria_G-	False	P2_only	P2_only	False	False	D	
+FDMS0001144	P2	鲍曼不动杆菌	not_reported	True	52.0	0.0	0.22095840857044985	bacteria_G-	False	P2_only	P2_only	False	False	D	
+FDMS0001145	P1	流感嗜血杆菌	not_reported	True	7.0	0.0	0.07662749452855992	bacteria_G-	True	P1_only	negative	False	False	D	
+FDMS0001157	P2	痤疮丙酸杆菌	not_reported	True	13.0	80.0	0.09138887825894919	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0001176	P2	痤疮丙酸杆菌	not_reported	True	3.0	1450.0	0.1905419893267666	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0001184	P2	口腔链球菌	not_reported	True	3.0	0.0	0.25378499589154924	bacteria_G+	False	P1+P2	P1_only	True	False	C	oral_commensal:口腔链球菌
+FDMS0001187	P2	奥斯陆莫拉菌	not_reported	True	18.0	9.0	0.13396910482915303	bacteria_G-	True	P2_only	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0001193	P2	科氏葡萄球菌	not_reported	True	3.0	0.0	0.004179726092773946	bacteria_G+	True	P2_only	negative	False	False	D	
+FDMS0001197	P2	痤疮丙酸杆菌	not_reported	True	5.0	28.0	0.19754557699828432	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0001201	P1	异栖克雷伯菌	not_reported	True	5.0	0.0	0.21716600320636284	bacteria_G-	True	P1_only	negative	False	False	D	
+FDMS0001209	P1	鲍曼不动杆菌	not_reported	True	235.0	0.0	0.10664585423846112	bacteria_G-	False	P1_only	P1_only	False	False	D	
+FDMS0001215	P2	鲍曼不动杆菌	not_reported	True	24.0	0.0	0.24882030683345463	bacteria_G-	False	P2_only	P2_only	False	False	D	
+FDMS0001216	P1	肺炎链球菌	not_reported	True	10.0	0.0	0.1351870262268701	bacteria_G+	False	P1+P2	P2_only	False	False	D	
+FDMS0001216	P2	奥斯陆莫拉菌	not_reported	True	4.0	0.0	0.29158367974644556	bacteria_G-	False	P1+P2	P2_only	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0001232	P2	科氏葡萄球菌	not_reported	True	4.0	0.0	0.0016238275947867951	bacteria_G+	False	P2_only	P2_only	False	False	D	
+FDMS0001241	P2	奥斯陆莫拉菌	not_reported	True	1.0	1.0	0.16508831390763667	bacteria_G-	True	P2_only	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0001249	P2	表皮葡萄球菌	not_reported	True	4.0	0.0	0.24026165502123967	bacteria_G+	False	P1+P2	P1+P2	True	False	B	凝固酶阴性葡萄球菌
+FDMS0001259	P1	产气克雷伯菌	not_reported	True	17.0	0.0	0.03705931407870751	bacteria_G-	False	P1+P2	P1_only	False	False	D	
+FDMS0001259	P2	副流感嗜血杆菌	not_reported	True	7.0	0.0	0.004409337592850159	bacteria_G-	False	P1+P2	P1_only	False	False	D	
+FDMS0001271	P2	快速解脲棒杆菌	not_reported	True	15.0	0.0	0.026125213486119802	bacteria_G+	False	P2_only	P2_only	False	False	D	
+FDMS0001272	P2	奥斯陆莫拉菌	not_reported	True	1.0	7.0	0.189863245442174	bacteria_G-	True	P2_only	negative	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0001290	P2	奥斯陆莫拉菌	not_reported	True	1.0	21.0	0.10753643548929445	bacteria_G-	False	P2_only	P2_only	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0001292	P1	人多瘤病毒1型(BK多瘤病毒）	not_reported	True	27.0	0.0	0.17124989255059578	virus	False	P1+P2	P1+P2	False	False	D	
+FDMS0001292	P2	溶血葡萄球菌	not_reported	True	3.0	2.0	0.1958582350159199	bacteria_G+	False	P1+P2	P1+P2	False	False	D	
+FDMS0001294	P2	藤黄微球菌	not_reported	True	8.0	14.0	0.27806610930686043	bacteria_G+	False	P2_only	P1+P2	True	False	C	skin_other:微球菌属
+FDMS0001296	P2	限制性马拉色菌	not_reported	True	1.0	3.0	0.05958956001067565	fungi	True	P2_only	negative	True	False	C	skin_fungi:马拉色菌属
+FDMS0001307	P2	嗜麦芽窄食单胞菌	not_reported	True	505.0	6.0	0.24678012419342982	bacteria_G-	False	P1+P2	P1_only	False	False	D	
+FDMS0001309	P2	嗜麦芽窄食单胞菌	not_reported	True	2381.0	21.0	0.09548150291416739	bacteria_G-	False	P2_only	P2_only	False	False	D	
+FDMS0001327	P2	鲍曼不动杆菌	not_reported	True	58.0	1.0	0.22814181811363243	bacteria_G-	False	P2_only	P2_only	False	False	D	
+FDMS0001378	P1	白色念珠菌	not_reported	True	117.0	0.0	0.3176779210844279	fungi	False	P1_only	P1_only	False	False	B	念珠菌属
+FDMS0001379	P2	唾液乳杆菌	not_reported	True	7.0	0.0	0.08989381740491677	bacteria_G+	True	P2_only	negative	False	False	D	
+FDMS0001392	P1	阴沟肠杆菌复合群	not_reported	True	178.0	0.0	0.11497928566619646	bacteria_G-	False	P1_only	P2_only	False	False	D	
+FDMS0001430	P1	白色念珠菌	not_reported	True	24.0	0.0	0.012845826561724767	fungi	False	P1+P2	P1+P2	False	False	B	念珠菌属
+FDMS0001430	P2	木糖葡萄球菌	not_reported	True	2.0	0.0	0.0015981880006837857	bacteria_G+	False	P1+P2	P1+P2	False	False	D	
+FDMS0001467	P2	痤疮丙酸杆菌	not_reported	True	6.0	2.0	0.2755457242766084	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0001485	P1	人副肠孤病毒1型	not_reported	True	1.0	0.0	0.005464919361043826	virus	False	P1_only	P1_only	False	False	D	
+FDMS0001498	P2	颗粒丙酸杆菌	not_reported	True	4.0	2.0	0.0320469638298429	bacteria_G+	False	P2_only	P1_only	True	False	C	skin_other:颗粒丙酸杆菌
+FDMS0001505	P2	结核分枝杆菌复合群	not_reported	True	1.0	0.0	0.05034940122905777	mtbc	False	P2_only	P1+P2	False	True	A	never_drop种名单或MTBC
+FDMS0001527	P2	阴沟肠杆菌	not_reported	True	4.0	0.0	0.014997047849499094	bacteria_G-	False	P1+P2	P1_only	False	False	D	
+FDMS0001527	P2	霍氏肠杆菌	not_reported	True	4.0	0.0	0.010832682068394871	bacteria_G-	False	P1+P2	P1_only	False	False	D	
+FDMS0001529	P1	人型支原体	not_reported	True	3.0	0.0	0.014436631426237459	bacteria_G-	False	P1+P2	P1+P2	False	False	D	
+FDMS0001555	P1	人副肠孤病毒3型	not_reported	True	1.0	0.0	0.010779828050670832	virus	False	P1+P2	P1+P2	False	False	D	
+FDMS0001555	P2	纹带棒状杆菌	not_reported	True	5.0	0.0	0.004633683604093755	bacteria_G+	False	P1+P2	P1+P2	False	False	D	
+FDMS0001588	P1	阴沟肠杆菌复合群	not_reported	False				not_in_candidates	False	P1_only	P2_only	False	False	D	
+FDMS0001589	P1	结核分枝杆菌复合群	not_reported	False				not_in_candidates	False	P1_only	P1_only	False	True	A	never_drop种名单或MTBC
+FDMS0001590	P1	密歇根克雷伯菌	not_reported	True	140.0	2.0	0.2738659400919947	bacteria_G-	False	P1_only	P1+P2	False	False	D	
+FDMS0001590	P1	粘质沙雷菌	not_reported	True	46.0	0.0	0.0009188774397558921	bacteria_G-	False	P1_only	P1+P2	False	False	D	
+FDMS0001591	P1	结核分枝杆菌复合群	not_reported	False				not_in_candidates	True	P1_only	negative	False	True	A	never_drop种名单或MTBC
+FDMS0001598	P1	新生儿梭菌	not_reported	True	4.0	0.0	0.010109195900373657	bacteria_G+	False	P1_only	P1_only	False	False	D	
+FDMS0001603	P1	结核分枝杆菌复合群	not_reported	True	1.0	0.0	0.214326050927065	mtbc	False	P1_only	P2_only	False	True	A	never_drop种名单或MTBC
+FDMS0001612	P1	密歇根克雷伯菌	not_reported	True	7.0	1.0	0.0699282616401625	bacteria_G-	False	P1_only	P1_only	False	False	D	
+FDMS0001636	P1	人类疱疹病毒2型(HSV2)	not_reported	True	1.0	0.0	0.0029013019650588113	virus	False	P1+P2	P2_only	False	False	D	
+FDMS0001636	P2	限制性马拉色菌	not_reported	True	10.0	0.0	0.250380066446656	fungi	False	P1+P2	P2_only	True	False	C	skin_fungi:马拉色菌属
+FDMS0001640	P1	粪肠球菌	not_reported	True	6.0	1.0	0.30907168501032783	bacteria_G+	True	P1_only	negative	False	False	B	肠球菌属
+FDMS0001644	P2	限制性马拉色菌	not_reported	True	3.0	0.0	0.261942428097112	fungi	False	P2_only	P1+P2	True	False	C	skin_fungi:马拉色菌属
+FDMS0001645	P1	大肠埃希菌	not_reported	True	4.0	0.0	0.027125907526633672	bacteria_G-	False	P1+P2	P1+P2	False	False	B	大肠埃希菌
+FDMS0001663	P1	人副肠孤病毒1型	not_reported	True	3.0	0.0	0.04185737783933216	virus	False	P1+P2	P1+P2	False	False	D	
+FDMS0001671	P2	痤疮丙酸杆菌	not_reported	True	20.0	7.0	0.19642857585290835	bacteria_G+	True	P2_only	negative	True	False	C	skin_other:痤疮丙酸杆菌
+FDMS0001672	P2	表皮葡萄球菌	not_reported	True	7.0	1.0	0.33848150140786437	bacteria_G+	False	P2_only	P2_only	True	False	B	凝固酶阴性葡萄球菌
+FDMS0001672	P2	限制性马拉色菌	not_reported	True	16.0	4.0	0.03615036149221321	fungi	False	P2_only	P2_only	True	False	C	skin_fungi:马拉色菌属
+FDMS0001676	P2	克柔念珠菌	not_reported	True	12.0	0.0	0.013757138699253883	fungi	False	P2_only	P1+P2	False	False	B	念珠菌属
+FDMS0001689	P1	肺炎克雷伯菌	not_reported	True	3.0	1.0	0.009785404435976365	bacteria_G-	True	P1_only	negative	False	False	B	肺炎克雷伯菌
+FDMS0001692	P2	近平滑念珠菌	not_reported	True	3.0	0.0	0.32194059297075495	fungi	False	P1+P2	P1+P2	False	False	B	念珠菌属
+FDMS0001696	P2	结核分枝杆菌复合群	not_reported	False				not_in_candidates	True	P2_only	negative	False	True	A	never_drop种名单或MTBC
+FDMS0001699	P2	口腔链球菌	not_reported	True	4.0	0.0	0.29495243558224604	bacteria_G+	False	P2_only	P2_only	True	False	C	oral_commensal:口腔链球菌
+FDMS0001704	P1	密歇根克雷伯菌	not_reported	True	7.0	0.0	0.21822099419686622	bacteria_G-	False	P1+P2	P2_only	False	False	D	
+FDMS0001707	P1	唐菖蒲伯克霍尔德菌	not_reported	True	16.0	0.0	0.026668492561949093	bacteria_G-	True	P1_only	negative	False	False	D	
+FDMS0001723	P1	鲍曼不动杆菌	not_reported	True	113.0	18.0	0.02866188721508357	bacteria_G-	False	P1_only	P1+P2	False	False	D	
+FDMS0001743	P2	屎肠球菌	not_reported	True	5.0	0.0	0.05095074191742907	bacteria_G+	False	P1+P2	P1_only	False	False	B	肠球菌属
+FDMS0001752	P2	马尔尼菲篮状菌	not_reported	True	1.0	0.0	0.003200617000255797	fungi	False	P1+P2	P1+P2	False	True	A	never_drop种名单或MTBC
+FDMS0001777	P1	结核分枝杆菌复合群	not_reported	False				not_in_candidates	False	P1+P2	P2_only	False	True	A	never_drop种名单或MTBC
+FDMS0001791	P1	肺炎链球菌	not_reported	True	4.0	0.0	0.04063963579186359	bacteria_G+	False	P1+P2	P2_only	False	False	D	
+FDMS0001811	P2	奥斯陆莫拉菌	not_reported	True	6.0	78.0	0.15547190600209335	bacteria_G-	False	P1+P2	P1_only	True	False	C	skin_other:奥斯陆莫拉菌
+FDMS0001812	P1	热带念珠菌	not_reported	True	25.0	1.0	0.021164430233219792	fungi	False	P1+P2	P1+P2	False	False	B	念珠菌属
+FDMS0001815	P1	大肠埃希菌	not_reported	False				not_in_candidates	True	P1_only	negative	False	False	B	大肠埃希菌
+FDMS0001819	P1	大肠埃希菌	not_reported	True	3.0	0.0	0.05562568725988523	bacteria_G-	True	P1_only	negative	False	False	B	大肠埃希菌
+FDMS0001826	P1	肺炎链球菌	not_reported	True	4.0	0.0	0.04562737673902154	bacteria_G+	False	P1+P2	P1+P2	False	False	D	
+FDMS0001828	P1	新生儿梭菌	not_reported	True	11.0	0.0	0.04255076355982076	bacteria_G+	False	P1_only	P1_only	False	False	D	
+FDMS0001830	P2	近平滑念珠菌	not_reported	True	3.0	3.0	0.26484308856418576	fungi	True	P2_only	negative	False	False	B	念珠菌属
+FDMS0001832	P2	藤黄微球菌	not_reported	True	7.0	2.0	0.2880364532645251	bacteria_G+	False	P2_only	P2_only	True	False	C	skin_other:微球菌属
