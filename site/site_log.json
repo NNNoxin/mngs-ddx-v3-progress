@@ -499,6 +499,26 @@
    "api_calls": 0,
    "reflection": "按折拟合修正了 r14 全量拟合的切点问题，但笔记多数仍未被执行，所以这次对照不能说明笔记本身有没有用。",
    "next": "第5条改为逐条笔记在大模型推理层做给与不给的消融；先报调用数，孙米子批准前不调用。"
+  },
+  {
+   "time": "2026-12-16 03:2x",
+   "version": "规则出处定稿 med_r3d 草案",
+   "kind": "交付",
+   "title": "医学审核出处定稿写入 med_r3d 草案（未冻结）",
+   "summary": "新建 config/medical_rules_med_r3d.json（以 r3c 为基础）：12 项 never_drop 回到生效名单并逐条写入定稿 §5 出处；类鼻疽伯克霍尔德菌 exact_only；立克次体属写明属级为工程约定；NTM 主口径限定常见致病种，整类保留作备选；mtbc 炎症理由更正；炎症只作描述。med_r3 与已有草案未改。",
+   "code": [
+    "code/build_med_r3d.py"
+   ],
+   "outputs": [
+    "config/medical_rules_med_r3d.json",
+    "results/med_r3d_sources_audit/",
+    "交付_规则出处定稿_med_r3d.md",
+    "交付_优化4_骨架r14_去CRP_理由更正.md"
+   ],
+   "results": "删除规则核查：r3 系列 drop_rule E2（graded_p2_v3_3.py 55–56 行）把炎症 not_support 作为删除必要条件；r2c 97 条删除中 11 条、r2d 57 条删除中 4 条由「炎症不高」条款触发。IL-6：本院 ↑ 下限 10.14 pg/mL，与 Elecsys 7 不一致，平台名称未核到。NTM：E1 已报 NTM 整类 3 条、限定种 0 条；候选条目 947 对 134。api_calls=0，未读测试集。",
+   "api_calls": 0,
+   "reflection": "r3d 只标注了 E2 与医学定稿的冲突，没有改判定条件；NTM 口径、E2、IL-6 切点待医学审核确认后才能冻结。",
+   "next": "交监督员核查；按排期继续第 5 条大模型层消融的调用数核算。"
   }
  ]
 }
