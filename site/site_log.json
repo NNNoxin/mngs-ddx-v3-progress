@@ -374,6 +374,29 @@
    "api_calls": 0,
    "reflection": "没有出处的规则不能当外部医学知识。",
    "next": "用 med_r3b2 跑 r3 训练集折外一次，跑完不改规则。"
+  },
+  {
+   "time": "2026-12-16 03:13",
+   "version": "条目级 P2 分级 r3 冻结前审计",
+   "kind": "新结果",
+   "title": "第 6、7、8 条：36 误删 / 124 判阴归因 + 补报漏斗；r3b2 冻结前试跑不达标",
+   "summary": "新增 code/rescue_funnel_r3.py，门槛取已冻结 med_r3（e7115b14…）。漏报 141 条金标 P2 过 ratio>=2、SMRN>=5、NC<SMRN、非定植、炎症支持后剩 0；已报对 257 条剩 7；E1 判阴病例背景 8180 条剩 200。综合征通道读数门（SMRN>NC、SMRN>=3、细菌、非定植）漏报剩 9、背景剩 869，误补远大于可补。r3b2 冻结前试跑（med_r3b2 9d388419…）：4 类 606/1000、exact 428/1000、P2 F1 0.4772，两折均低于 E1，不作方案。config/medical_rules_med_r3c.json 为草案，未冻结。新增 config/definitions_v3_r3.json（multi_P1 补「且无 P2」）。",
+   "code": [
+    "code/rescue_funnel_r3.py",
+    "code/graded_p2_v3_3.py",
+    "config/medical_rules_med_r3c.json（草案）",
+    "config/definitions_v3_r3.json"
+   ],
+   "outputs": [
+    "results/graded_p2_r3/funnel/",
+    "results/graded_p2_r3/run/（冻结前试跑）",
+    "交付_优化678_归因表_36误删_124判阴.md",
+    "交付_优化678_条目级P2分级_r2c_医学不通过.md"
+   ],
+   "results": "测序信号上 141 条漏报不可追回（med_r3 门槛下 0 条）。r3b2 试跑：4 类 612→606，exact 436→428，P2 F1 0.4811→0.4772，CI [-0.0103,0.0023]。",
+   "api_calls": 0,
+   "reflection": "漏报的金标 P2 大多是医生判为 P2 的常驻菌，读数与阴性对照分不开；医学上禁止补报这些菌，因此第 6/7/8 条在测序信号上没有正向空间。",
+   "next": "建议第 6/7/8 条按负结果结项，转第 2/5/9/10/11 条；综合征通道需先有文献词表并经医学审核冻结。"
   }
  ]
 }
