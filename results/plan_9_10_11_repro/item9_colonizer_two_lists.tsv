@@ -1,0 +1,4 @@
+group	n	colonizer_funnel_med_r3	colonizer_r3f	strong_pathogen_precheck	neither_strong_nor_colonizer_med_r3	neither_strong_nor_colonizer_r3f
+A_missed_141	141	115	115	5	21	21
+B_e1_correct_P2only_257	257	200	200	10	47	47
+C_background_e1neg	8180	1055	1162	114	7011	6904

@@ -1,0 +1,49 @@
+group	species	n	stratum	smrn_median	nc_median	study_ids
+A_missed_141	近平滑念珠菌	6	fungi	2.0	0.5	FDMS0000494,FDMS0000530,FDMS0000556,FDMS0000923,FDMS0000936,FDMS0001830
+A_missed_141	粘金黄棒状杆菌	2	bacteria_G+	1.5	0.5	FDMS0000012,FDMS0000781
+A_missed_141	溶血葡萄球菌	2	bacteria_G+	1.0	5.0	FDMS0000332,FDMS0000642
+A_missed_141	肺炎克雷伯菌	2	bacteria_G-	6.5	0.0	FDMS0000892,FDMS0001062
+A_missed_141	纹带棒状杆菌	1	bacteria_G+	3.0	0.0	FDMS0000068
+A_missed_141	血链球菌	1	bacteria_G+	1.0	0.0	FDMS0000128
+A_missed_141	路邓葡萄球菌	1	bacteria_G+	3.0	0.0	FDMS0000580
+A_missed_141	鲍曼不动杆菌	1	bacteria_G-	33.0	8.0	FDMS0000649
+A_missed_141	白色念珠菌	1	fungi	1.0	0.0	FDMS0000657
+A_missed_141	奇异变形杆菌	1	bacteria_G-	17.0	0.0	FDMS0000828
+A_missed_141	嗜麦芽窄食单胞菌	1	bacteria_G-	150.0	24.0	FDMS0000862
+A_missed_141	科氏葡萄球菌	1	bacteria_G+	3.0	0.0	FDMS0001193
+A_missed_141	唾液乳杆菌	1	bacteria_G+	7.0	0.0	FDMS0001379
+B_e1_correct_P2only_257	近平滑念珠菌	22	fungi	5.5	0.0	FDMS0000002,FDMS0000123,FDMS0000149,FDMS0000197,FDMS0000280,FDMS0000421,FDMS0000425,FDMS0000527,FDMS0000585,FDMS0000593,FDMS0000697,FDMS0000729,FDMS0000780,FDMS0000959,FDMS0000962,FDMS0001212,FDMS0001309,FDMS0001406,FDMS0001431,FDMS0001642,FDMS0001699,FDMS0001833
+B_e1_correct_P2only_257	溶血葡萄球菌	4	bacteria_G+	7.0	0.0	FDMS0000176,FDMS0000281,FDMS0001232,FDMS0001592
+B_e1_correct_P2only_257	非发酵棒状杆菌	4	bacteria_G+	4.0	0.0	FDMS0000239,FDMS0000496,FDMS0000615,FDMS0001373
+B_e1_correct_P2only_257	久坐皮肤球菌	3	bacteria_G+	4.0	0.0	FDMS0000422,FDMS0000496,FDMS0000641
+B_e1_correct_P2only_257	鲍曼不动杆菌	3	bacteria_G-	52.0	0.0	FDMS0001144,FDMS0001215,FDMS0001327
+B_e1_correct_P2only_257	科氏葡萄球菌	2	bacteria_G+	36.0	0.5	FDMS0000197,FDMS0001232
+B_e1_correct_P2only_257	亚特兰大莫拉菌	1	bacteria_G-	8.0	0.0	FDMS0000060
+B_e1_correct_P2only_257	金黄色葡萄球菌	1	bacteria_G+	147.0	5.0	FDMS0000425
+B_e1_correct_P2only_257	血链球菌	1	bacteria_G+	6.0	0.0	FDMS0000474
+B_e1_correct_P2only_257	单形拟杆菌	1	bacteria_G-	37.0	0.0	FDMS0000693
+B_e1_correct_P2only_257	医院不动杆菌	1	bacteria_G-	103.0	5.0	FDMS0001043
+B_e1_correct_P2only_257	副流感嗜血杆菌	1	bacteria_G-	42.0	0.0	FDMS0001140
+B_e1_correct_P2only_257	屎肠球菌	1	bacteria_G+	6.0	0.0	FDMS0001229
+B_e1_correct_P2only_257	快速解脲棒杆菌	1	bacteria_G+	15.0	0.0	FDMS0001271
+B_e1_correct_P2only_257	嗜麦芽窄食单胞菌	1	bacteria_G-	2381.0	21.0	FDMS0001309
+C_background_e1neg	铜绿假单胞菌	307	bacteria_G-	9.0	57.0	
+C_background_e1neg	强壮芽孢杆菌	289	bacteria_G+	4.0	3.0	
+C_background_e1neg	-	266	bacteria_other	3.0	0.0	
+C_background_e1neg	嗜麦芽窄食单胞菌	232	bacteria_G-	3.0	17.5	
+C_background_e1neg	柔嫩艾美耳球虫	227	parasite	2.0	1.0	
+C_background_e1neg	粘质沙雷菌	226	bacteria_G-	3.0	6.0	
+C_background_e1neg	停乳链球菌	179	bacteria_G+	3.0	0.0	
+C_background_e1neg	鲍曼不动杆菌	137	bacteria_G-	3.0	4.0	
+C_background_e1neg	宫崎氏并殖吸虫	127	parasite	1.0	0.0	
+C_background_e1neg	噬油假单胞菌	114	bacteria_G-	1.0	3.0	
+C_background_e1neg	琼氏不动杆菌	105	bacteria_G-	2.0	4.0	
+C_background_e1neg	神仙鱼分枝杆菌	94	ntm	1.0	0.0	
+C_background_e1neg	大肠埃希菌	88	bacteria_G-	1.0	0.0	
+C_background_e1neg	金黄色葡萄球菌	84	bacteria_G+	2.0	4.0	
+C_background_e1neg	多主棒孢霉菌	82	fungi	1.0	0.0	
+C_background_e1neg	野油菜黄单胞菌	82	bacteria_G-	1.0	5.5	
+C_background_e1neg	阿萨西毛孢子菌	70	fungi	1.0	0.0	
+C_background_e1neg	约氏不动杆菌	66	bacteria_G-	1.0	2.0	
+C_background_e1neg	吉洛不动杆菌	63	bacteria_G-	2.0	3.0	
+C_background_e1neg	粪产碱杆菌	59	bacteria_G-	1.0	2.0	

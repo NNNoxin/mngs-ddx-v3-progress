@@ -1,0 +1,4 @@
+group	n	strong_pathogen_precheck(never_drop种名单或MTBC)	never_drop_species	mtbc	parasite_type(never_drop类型,非强致病判定)	colonizer_or_reagent_list	unnamed_dash	neither_strong_nor_colonizer	strong_pathogen_precheck(never_drop种名单或MTBC)_pct	never_drop_species_pct	mtbc_pct	parasite_type(never_drop类型,非强致病判定)_pct	colonizer_or_reagent_list_pct	unnamed_dash_pct	neither_strong_nor_colonizer_pct
+A_missed_141	141	5	5	4	0	115	0	21	3.5	3.5	2.8	0.0	81.6	0.0	14.9
+B_e1_correct_P2only_257	257	10	10	9	0	200	0	47	3.9	3.9	3.5	0.0	77.8	0.0	18.3
+C_background_e1neg	8180	114	114	3	709	1162	266	6904	1.4	1.4	0.0	8.7	14.2	3.3	84.4
