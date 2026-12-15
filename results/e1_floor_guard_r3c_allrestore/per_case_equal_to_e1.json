@@ -1,0 +1,3324 @@
+{
+ "assertion": "主口径（关闭补报 + A 层全恢复）下，规则候选与 E1 逐例标签（species->P1/P2）相等；不一致即抛错",
+ "label_definition": "labels_of：annotations 中 label 为 P1/P2 的 species->标签，P1 优先",
+ "rule_candidates_all_equal": true,
+ "by_candidate": {
+  "E1": {
+   "med_r3": {
+    "n_cases": 1000,
+    "per_case_equal_to_e1": true,
+    "n_cases_label_diff": 0,
+    "label_diff_cases": [],
+    "json_byte_equal_to_e1": true,
+    "n_cases_json_diff": 0,
+    "json_diff_cases": [],
+    "json_diff_annotation_order_only": [],
+    "json_diff_other_fields": [],
+    "final_output_compare": {
+     "per_case_equal_to_e1": true,
+     "n_cases_label_diff": 0,
+     "json_byte_equal_to_e1": true,
+     "n_cases_json_diff": 0
+    }
+   },
+   "med_r3f": {
+    "n_cases": 1000,
+    "per_case_equal_to_e1": true,
+    "n_cases_label_diff": 0,
+    "label_diff_cases": [],
+    "json_byte_equal_to_e1": true,
+    "n_cases_json_diff": 0,
+    "json_diff_cases": [],
+    "json_diff_annotation_order_only": [],
+    "json_diff_other_fields": [],
+    "final_output_compare": {
+     "per_case_equal_to_e1": true,
+     "n_cases_label_diff": 0,
+     "json_byte_equal_to_e1": true,
+     "n_cases_json_diff": 0
+    }
+   }
+  },
+  "r2c": {
+   "med_r3": {
+    "n_cases": 1000,
+    "per_case_equal_to_e1": true,
+    "n_cases_label_diff": 0,
+    "label_diff_cases": [],
+    "json_byte_equal_to_e1": false,
+    "n_cases_json_diff": 6,
+    "json_diff_cases": [
+     "FDMS0000076",
+     "FDMS0000097",
+     "FDMS0000366",
+     "FDMS0000448",
+     "FDMS0000666",
+     "FDMS0000824"
+    ],
+    "json_diff_annotation_order_only": [
+     {
+      "study_id": "FDMS0000076",
+      "e1_order": [
+       "藤黄微球菌:P2",
+       "痤疮丙酸杆菌:P2"
+      ],
+      "guarded_order": [
+       "痤疮丙酸杆菌:P2",
+       "藤黄微球菌:P2"
+      ]
+     },
+     {
+      "study_id": "FDMS0000097",
+      "e1_order": [
+       "奥斯陆莫拉菌:P2",
+       "球形马拉色菌:P2"
+      ],
+      "guarded_order": [
+       "球形马拉色菌:P2",
+       "奥斯陆莫拉菌:P2"
+      ]
+     },
+     {
+      "study_id": "FDMS0000366",
+      "e1_order": [
+       "藤黄微球菌:P2",
+       "球形马拉色菌:P2",
+       "痤疮丙酸杆菌:P2",
+       "奥斯陆莫拉菌:P2"
+      ],
+      "guarded_order": [
+       "藤黄微球菌:P2",
+       "球形马拉色菌:P2",
+       "奥斯陆莫拉菌:P2",
+       "痤疮丙酸杆菌:P2"
+      ]
+     },
+     {
+      "study_id": "FDMS0000448",
+      "e1_order": [
+       "人类疱疹病毒5型(CMV):P1",
+       "细环病毒:P1",
+       "肺炎克雷伯菌:P1",
+       "奥斯陆莫拉菌:P2",
+       "表皮葡萄球菌:P2"
+      ],
+      "guarded_order": [
+       "人类疱疹病毒5型(CMV):P1",
+       "细环病毒:P1",
+       "肺炎克雷伯菌:P1",
+       "表皮葡萄球菌:P2",
+       "奥斯陆莫拉菌:P2"
+      ]
+     },
+     {
+      "study_id": "FDMS0000666",
+      "e1_order": [
+       "溶血葡萄球菌:P2",
+       "奥斯陆莫拉菌:P2",
+       "痤疮丙酸杆菌:P2"
+      ],
+      "guarded_order": [
+       "溶血葡萄球菌:P2",
+       "痤疮丙酸杆菌:P2",
+       "奥斯陆莫拉菌:P2"
+      ]
+     },
+     {
+      "study_id": "FDMS0000824",
+      "e1_order": [
+       "人类免疫缺陷病毒1型:P1",
+       "奥斯陆莫拉菌:P2",
+       "藤黄微球菌:P2"
+      ],
+      "guarded_order": [
+       "人类免疫缺陷病毒1型:P1",
+       "藤黄微球菌:P2",
+       "奥斯陆莫拉菌:P2"
+      ]
+     }
+    ],
+    "json_diff_other_fields": [],
+    "final_output_compare": {
+     "per_case_equal_to_e1": true,
+     "n_cases_label_diff": 0,
+     "json_byte_equal_to_e1": false,
+     "n_cases_json_diff": 6
+    }
+   },
+   "med_r3f": {
+    "n_cases": 1000,
+    "per_case_equal_to_e1": true,
+    "n_cases_label_diff": 0,
+    "label_diff_cases": [],
+    "json_byte_equal_to_e1": false,
+    "n_cases_json_diff": 6,
+    "json_diff_cases": [
+     "FDMS0000076",
+     "FDMS0000097",
+     "FDMS0000366",
+     "FDMS0000448",
+     "FDMS0000666",
+     "FDMS0000824"
+    ],
+    "json_diff_annotation_order_only": [
+     {
+      "study_id": "FDMS0000076",
+      "e1_order": [
+       "藤黄微球菌:P2",
+       "痤疮丙酸杆菌:P2"
+      ],
+      "guarded_order": [
+       "痤疮丙酸杆菌:P2",
+       "藤黄微球菌:P2"
+      ]
+     },
+     {
+      "study_id": "FDMS0000097",
+      "e1_order": [
+       "奥斯陆莫拉菌:P2",
+       "球形马拉色菌:P2"
+      ],
+      "guarded_order": [
+       "球形马拉色菌:P2",
+       "奥斯陆莫拉菌:P2"
+      ]
+     },
+     {
+      "study_id": "FDMS0000366",
+      "e1_order": [
+       "藤黄微球菌:P2",
+       "球形马拉色菌:P2",
+       "痤疮丙酸杆菌:P2",
+       "奥斯陆莫拉菌:P2"
+      ],
+      "guarded_order": [
+       "藤黄微球菌:P2",
+       "球形马拉色菌:P2",
+       "奥斯陆莫拉菌:P2",
+       "痤疮丙酸杆菌:P2"
+      ]
+     },
+     {
+      "study_id": "FDMS0000448",
+      "e1_order": [
+       "人类疱疹病毒5型(CMV):P1",
+       "细环病毒:P1",
+       "肺炎克雷伯菌:P1",
+       "奥斯陆莫拉菌:P2",
+       "表皮葡萄球菌:P2"
+      ],
+      "guarded_order": [
+       "人类疱疹病毒5型(CMV):P1",
+       "细环病毒:P1",
+       "肺炎克雷伯菌:P1",
+       "表皮葡萄球菌:P2",
+       "奥斯陆莫拉菌:P2"
+      ]
+     },
+     {
+      "study_id": "FDMS0000666",
+      "e1_order": [
+       "溶血葡萄球菌:P2",
+       "奥斯陆莫拉菌:P2",
+       "痤疮丙酸杆菌:P2"
+      ],
+      "guarded_order": [
+       "溶血葡萄球菌:P2",
+       "痤疮丙酸杆菌:P2",
+       "奥斯陆莫拉菌:P2"
+      ]
+     },
+     {
+      "study_id": "FDMS0000824",
+      "e1_order": [
+       "人类免疫缺陷病毒1型:P1",
+       "奥斯陆莫拉菌:P2",
+       "藤黄微球菌:P2"
+      ],
+      "guarded_order": [
+       "人类免疫缺陷病毒1型:P1",
+       "藤黄微球菌:P2",
+       "奥斯陆莫拉菌:P2"
+      ]
+     }
+    ],
+    "json_diff_other_fields": [],
+    "final_output_compare": {
+     "per_case_equal_to_e1": true,
+     "n_cases_label_diff": 0,
+     "json_byte_equal_to_e1": false,
+     "n_cases_json_diff": 6
+    }
+   }
+  },
+  "r3b2_prefreeze": {
+   "med_r3": {
+    "n_cases": 1000,
+    "per_case_equal_to_e1": true,
+    "n_cases_label_diff": 0,
+    "label_diff_cases": [],
+    "json_byte_equal_to_e1": true,
+    "n_cases_json_diff": 0,
+    "json_diff_cases": [],
+    "json_diff_annotation_order_only": [],
+    "json_diff_other_fields": [],
+    "final_output_compare": {
+     "per_case_equal_to_e1": true,
+     "n_cases_label_diff": 0,
+     "json_byte_equal_to_e1": true,
+     "n_cases_json_diff": 0
+    }
+   },
+   "med_r3f": {
+    "n_cases": 1000,
+    "per_case_equal_to_e1": true,
+    "n_cases_label_diff": 0,
+    "label_diff_cases": [],
+    "json_byte_equal_to_e1": true,
+    "n_cases_json_diff": 0,
+    "json_diff_cases": [],
+    "json_diff_annotation_order_only": [],
+    "json_diff_other_fields": [],
+    "final_output_compare": {
+     "per_case_equal_to_e1": true,
+     "n_cases_label_diff": 0,
+     "json_byte_equal_to_e1": true,
+     "n_cases_json_diff": 0
+    }
+   }
+  },
+  "llm_replay_v2_sub160": {
+   "med_r3": {
+    "n_cases": 160,
+    "per_case_equal_to_e1": false,
+    "n_cases_label_diff": 11,
+    "label_diff_cases": [
+     {
+      "study_id": "FDMS0000687",
+      "e1": {
+       "人副肠孤病毒2型": "P1"
+      },
+      "guarded": {},
+      "diff_items": [
+       "人副肠孤病毒2型"
+      ]
+     },
+     {
+      "study_id": "FDMS0000692",
+      "e1": {
+       "大肠埃希菌": "P1",
+       "人副肠孤病毒3型": "P1"
+      },
+      "guarded": {
+       "大肠埃希菌": "P1",
+       "人副肠孤病毒3型": "P2"
+      },
+      "diff_items": [
+       "人副肠孤病毒3型"
+      ]
+     },
+     {
+      "study_id": "FDMS0000817",
+      "e1": {
+       "人类免疫缺陷病毒1型": "P1"
+      },
+      "guarded": {},
+      "diff_items": [
+       "人类免疫缺陷病毒1型"
+      ]
+     },
+     {
+      "study_id": "FDMS0000015",
+      "e1": {
+       "结核分枝杆菌复合群": "P1"
+      },
+      "guarded": {
+       "结核分枝杆菌复合群": "P2"
+      },
+      "diff_items": [
+       "结核分枝杆菌复合群"
+      ]
+     },
+     {
+      "study_id": "FDMS0000018",
+      "e1": {
+       "鲍曼不动杆菌": "P1",
+       "人类疱疹病毒1型(HSV1)": "P1"
+      },
+      "guarded": {
+       "人类疱疹病毒1型(HSV1)": "P1"
+      },
+      "diff_items": [
+       "鲍曼不动杆菌"
+      ]
+     },
+     {
+      "study_id": "FDMS0000025",
+      "e1": {
+       "鼻病毒B型": "P1",
+       "痤疮丙酸杆菌": "P2"
+      },
+      "guarded": {
+       "痤疮丙酸杆菌": "P2"
+      },
+      "diff_items": [
+       "鼻病毒B型"
+      ]
+     },
+     {
+      "study_id": "FDMS0000032",
+      "e1": {
+       "奥斯陆莫拉菌": "P2",
+       "白色念珠菌": "P1",
+       "大肠埃希菌": "P1"
+      },
+      "guarded": {
+       "奥斯陆莫拉菌": "P2",
+       "大肠埃希菌": "P1"
+      },
+      "diff_items": [
+       "白色念珠菌"
+      ]
+     },
+     {
+      "study_id": "FDMS0000054",
+      "e1": {
+       "阴沟肠杆菌复合群": "P1",
+       "霍氏肠杆菌": "P1",
+       "香坊肠杆菌": "P1"
+      },
+      "guarded": {
+       "阴沟肠杆菌复合群": "P1",
+       "霍氏肠杆菌": "P1"
+      },
+      "diff_items": [
+       "香坊肠杆菌"
+      ]
+     },
+     {
+      "study_id": "FDMS0000747",
+      "e1": {
+       "肺炎克雷伯菌": "P1",
+       "人葡萄球菌": "P2"
+      },
+      "guarded": {
+       "人葡萄球菌": "P2"
+      },
+      "diff_items": [
+       "肺炎克雷伯菌"
+      ]
+     },
+     {
+      "study_id": "FDMS0000042",
+      "e1": {
+       "人多瘤病毒1型(BK多瘤病毒）": "P1",
+       "痤疮丙酸杆菌": "P2"
+      },
+      "guarded": {
+       "人多瘤病毒1型(BK多瘤病毒）": "P2",
+       "痤疮丙酸杆菌": "P2"
+      },
+      "diff_items": [
+       "人多瘤病毒1型(BK多瘤病毒）"
+      ]
+     },
+     {
+      "study_id": "FDMS0000121",
+      "e1": {
+       "金黄色葡萄球菌": "P1",
+       "粪肠球菌": "P1",
+       "表皮葡萄球菌": "P2",
+       "头葡萄球菌": "P2",
+       "血链球菌": "P2"
+      },
+      "guarded": {
+       "粪肠球菌": "P1",
+       "表皮葡萄球菌": "P2",
+       "头葡萄球菌": "P2",
+       "血链球菌": "P2"
+      },
+      "diff_items": [
+       "金黄色葡萄球菌"
+      ]
+     }
+    ],
+    "json_byte_equal_to_e1": false,
+    "n_cases_json_diff": 160,
+    "json_diff_cases": [
+     "FDMS0000687",
+     "FDMS0001216",
+     "FDMS0001670",
+     "FDMS0000203",
+     "FDMS0000519",
+     "FDMS0000524",
+     "FDMS0000692",
+     "FDMS0001201",
+     "FDMS0001292",
+     "FDMS0001588",
+     "FDMS0001591",
+     "FDMS0001603",
+     "FDMS0001645",
+     "FDMS0001777",
+     "FDMS0001819",
+     "FDMS0000035",
+     "FDMS0000399",
+     "FDMS0000688",
+     "FDMS0001312",
+     "FDMS0001673",
+     "FDMS0001740",
+     "FDMS0001818",
+     "FDMS0000166",
+     "FDMS0000605",
+     "FDMS0000702",
+     "FDMS0000779",
+     "FDMS0000792",
+     "FDMS0000794",
+     "FDMS0000817",
+     "FDMS0000841",
+     "FDMS0001288",
+     "FDMS0001298",
+     "FDMS0001306",
+     "FDMS0001329",
+     "FDMS0001349",
+     "FDMS0001357",
+     "FDMS0001366",
+     "FDMS0001370",
+     "FDMS0001375",
+     "FDMS0001381",
+     "FDMS0001384",
+     "FDMS0001387",
+     "FDMS0001391",
+     "FDMS0001400",
+     "FDMS0001435",
+     "FDMS0001461",
+     "FDMS0001463",
+     "FDMS0001471",
+     "FDMS0001513",
+     "FDMS0001587",
+     "FDMS0001628",
+     "FDMS0001680",
+     "FDMS0001725",
+     "FDMS0001732",
+     "FDMS0001746",
+     "FDMS0001790",
+     "FDMS0001792",
+     "FDMS0001802",
+     "FDMS0000002",
+     "FDMS0000005",
+     "FDMS0000012",
+     "FDMS0000015",
+     "FDMS0000018",
+     "FDMS0000019",
+     "FDMS0000025",
+     "FDMS0000032",
+     "FDMS0000046",
+     "FDMS0000060",
+     "FDMS0000073",
+     "FDMS0000075",
+     "FDMS0000076",
+     "FDMS0000077",
+     "FDMS0000088",
+     "FDMS0000091",
+     "FDMS0000092",
+     "FDMS0000095",
+     "FDMS0000096",
+     "FDMS0000099",
+     "FDMS0000100",
+     "FDMS0000104",
+     "FDMS0001278",
+     "FDMS0000113",
+     "FDMS0000563",
+     "FDMS0000572",
+     "FDMS0000620",
+     "FDMS0000624",
+     "FDMS0000732",
+     "FDMS0000736",
+     "FDMS0001145",
+     "FDMS0001392",
+     "FDMS0001636",
+     "FDMS0001640",
+     "FDMS0001689",
+     "FDMS0001704",
+     "FDMS0001707",
+     "FDMS0001791",
+     "FDMS0001815",
+     "FDMS0001826",
+     "FDMS0000054",
+     "FDMS0000963",
+     "FDMS0001219",
+     "FDMS0001688",
+     "FDMS0000465",
+     "FDMS0000601",
+     "FDMS0000661",
+     "FDMS0000666",
+     "FDMS0000705",
+     "FDMS0000720",
+     "FDMS0000747",
+     "FDMS0000765",
+     "FDMS0000771",
+     "FDMS0000775",
+     "FDMS0000778",
+     "FDMS0000824",
+     "FDMS0000897",
+     "FDMS0001041",
+     "FDMS0001044",
+     "FDMS0001099",
+     "FDMS0001178",
+     "FDMS0001214",
+     "FDMS0001261",
+     "FDMS0001355",
+     "FDMS0001519",
+     "FDMS0001550",
+     "FDMS0001583",
+     "FDMS0001602",
+     "FDMS0001668",
+     "FDMS0001706",
+     "FDMS0001745",
+     "FDMS0001838",
+     "FDMS0000003",
+     "FDMS0000004",
+     "FDMS0000009",
+     "FDMS0000027",
+     "FDMS0000038",
+     "FDMS0000042",
+     "FDMS0000065",
+     "FDMS0000068",
+     "FDMS0000074",
+     "FDMS0000081",
+     "FDMS0000084",
+     "FDMS0000086",
+     "FDMS0000090",
+     "FDMS0000101",
+     "FDMS0000121",
+     "FDMS0000142",
+     "FDMS0000151",
+     "FDMS0000159",
+     "FDMS0000168",
+     "FDMS0000170",
+     "FDMS0000174",
+     "FDMS0000177",
+     "FDMS0000178",
+     "FDMS0000182",
+     "FDMS0000192",
+     "FDMS0000194",
+     "FDMS0000196",
+     "FDMS0000197",
+     "FDMS0000216",
+     "FDMS0000217"
+    ],
+    "json_diff_annotation_order_only": [],
+    "json_diff_other_fields": [
+     {
+      "study_id": "FDMS0000687",
+      "fields": [
+       "gate",
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001216",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001670",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000203",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000519",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000524",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000692",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001201",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001292",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001588",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001591",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001603",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001645",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001777",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001819",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000035",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000399",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000688",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001312",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001673",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001740",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001818",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000166",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000605",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000702",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000779",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000792",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000794",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000817",
+      "fields": [
+       "gate",
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000841",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001288",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001298",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001306",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001329",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001349",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001357",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001366",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001370",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001375",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001381",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001384",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001387",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001391",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001400",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001435",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001461",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001463",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001471",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001513",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001587",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001628",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001680",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001725",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001732",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001746",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001790",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001792",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001802",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000002",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000005",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000012",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000015",
+      "fields": [
+       "gate",
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000018",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000019",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000025",
+      "fields": [
+       "gate",
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000032",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000046",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000060",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000073",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000075",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000076",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000077",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000088",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000091",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000092",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000095",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000096",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000099",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000100",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000104",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001278",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000113",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000563",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000572",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000620",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000624",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000732",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000736",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001145",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001392",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001636",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001640",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001689",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001704",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001707",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001791",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001815",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001826",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000054",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000963",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001219",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001688",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000465",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000601",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000661",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000666",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000705",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000720",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000747",
+      "fields": [
+       "gate",
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000765",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000771",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000775",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000778",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000824",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000897",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001041",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001044",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001099",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001178",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001214",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001261",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001355",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001519",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001550",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001583",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001602",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001668",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001706",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001745",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001838",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000003",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000004",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000009",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000027",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000038",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000042",
+      "fields": [
+       "gate",
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000065",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000068",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000074",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000081",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000084",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000086",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000090",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000101",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000121",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000142",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000151",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000159",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000168",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000170",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000174",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000177",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000178",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000182",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000192",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000194",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000196",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000197",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000216",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000217",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     }
+    ],
+    "final_output_compare": {
+     "per_case_equal_to_e1": false,
+     "n_cases_label_diff": 11,
+     "json_byte_equal_to_e1": false,
+     "n_cases_json_diff": 160
+    }
+   },
+   "med_r3f": {
+    "n_cases": 160,
+    "per_case_equal_to_e1": false,
+    "n_cases_label_diff": 11,
+    "label_diff_cases": [
+     {
+      "study_id": "FDMS0000687",
+      "e1": {
+       "人副肠孤病毒2型": "P1"
+      },
+      "guarded": {},
+      "diff_items": [
+       "人副肠孤病毒2型"
+      ]
+     },
+     {
+      "study_id": "FDMS0000692",
+      "e1": {
+       "大肠埃希菌": "P1",
+       "人副肠孤病毒3型": "P1"
+      },
+      "guarded": {
+       "大肠埃希菌": "P1",
+       "人副肠孤病毒3型": "P2"
+      },
+      "diff_items": [
+       "人副肠孤病毒3型"
+      ]
+     },
+     {
+      "study_id": "FDMS0000817",
+      "e1": {
+       "人类免疫缺陷病毒1型": "P1"
+      },
+      "guarded": {},
+      "diff_items": [
+       "人类免疫缺陷病毒1型"
+      ]
+     },
+     {
+      "study_id": "FDMS0000015",
+      "e1": {
+       "结核分枝杆菌复合群": "P1"
+      },
+      "guarded": {
+       "结核分枝杆菌复合群": "P2"
+      },
+      "diff_items": [
+       "结核分枝杆菌复合群"
+      ]
+     },
+     {
+      "study_id": "FDMS0000018",
+      "e1": {
+       "鲍曼不动杆菌": "P1",
+       "人类疱疹病毒1型(HSV1)": "P1"
+      },
+      "guarded": {
+       "人类疱疹病毒1型(HSV1)": "P1"
+      },
+      "diff_items": [
+       "鲍曼不动杆菌"
+      ]
+     },
+     {
+      "study_id": "FDMS0000025",
+      "e1": {
+       "鼻病毒B型": "P1",
+       "痤疮丙酸杆菌": "P2"
+      },
+      "guarded": {
+       "痤疮丙酸杆菌": "P2"
+      },
+      "diff_items": [
+       "鼻病毒B型"
+      ]
+     },
+     {
+      "study_id": "FDMS0000032",
+      "e1": {
+       "奥斯陆莫拉菌": "P2",
+       "白色念珠菌": "P1",
+       "大肠埃希菌": "P1"
+      },
+      "guarded": {
+       "奥斯陆莫拉菌": "P2",
+       "大肠埃希菌": "P1"
+      },
+      "diff_items": [
+       "白色念珠菌"
+      ]
+     },
+     {
+      "study_id": "FDMS0000054",
+      "e1": {
+       "阴沟肠杆菌复合群": "P1",
+       "霍氏肠杆菌": "P1",
+       "香坊肠杆菌": "P1"
+      },
+      "guarded": {
+       "阴沟肠杆菌复合群": "P1",
+       "霍氏肠杆菌": "P1"
+      },
+      "diff_items": [
+       "香坊肠杆菌"
+      ]
+     },
+     {
+      "study_id": "FDMS0000747",
+      "e1": {
+       "肺炎克雷伯菌": "P1",
+       "人葡萄球菌": "P2"
+      },
+      "guarded": {
+       "人葡萄球菌": "P2"
+      },
+      "diff_items": [
+       "肺炎克雷伯菌"
+      ]
+     },
+     {
+      "study_id": "FDMS0000042",
+      "e1": {
+       "人多瘤病毒1型(BK多瘤病毒）": "P1",
+       "痤疮丙酸杆菌": "P2"
+      },
+      "guarded": {
+       "人多瘤病毒1型(BK多瘤病毒）": "P2",
+       "痤疮丙酸杆菌": "P2"
+      },
+      "diff_items": [
+       "人多瘤病毒1型(BK多瘤病毒）"
+      ]
+     },
+     {
+      "study_id": "FDMS0000121",
+      "e1": {
+       "金黄色葡萄球菌": "P1",
+       "粪肠球菌": "P1",
+       "表皮葡萄球菌": "P2",
+       "头葡萄球菌": "P2",
+       "血链球菌": "P2"
+      },
+      "guarded": {
+       "粪肠球菌": "P1",
+       "表皮葡萄球菌": "P2",
+       "头葡萄球菌": "P2",
+       "血链球菌": "P2"
+      },
+      "diff_items": [
+       "金黄色葡萄球菌"
+      ]
+     }
+    ],
+    "json_byte_equal_to_e1": false,
+    "n_cases_json_diff": 160,
+    "json_diff_cases": [
+     "FDMS0000687",
+     "FDMS0001216",
+     "FDMS0001670",
+     "FDMS0000203",
+     "FDMS0000519",
+     "FDMS0000524",
+     "FDMS0000692",
+     "FDMS0001201",
+     "FDMS0001292",
+     "FDMS0001588",
+     "FDMS0001591",
+     "FDMS0001603",
+     "FDMS0001645",
+     "FDMS0001777",
+     "FDMS0001819",
+     "FDMS0000035",
+     "FDMS0000399",
+     "FDMS0000688",
+     "FDMS0001312",
+     "FDMS0001673",
+     "FDMS0001740",
+     "FDMS0001818",
+     "FDMS0000166",
+     "FDMS0000605",
+     "FDMS0000702",
+     "FDMS0000779",
+     "FDMS0000792",
+     "FDMS0000794",
+     "FDMS0000817",
+     "FDMS0000841",
+     "FDMS0001288",
+     "FDMS0001298",
+     "FDMS0001306",
+     "FDMS0001329",
+     "FDMS0001349",
+     "FDMS0001357",
+     "FDMS0001366",
+     "FDMS0001370",
+     "FDMS0001375",
+     "FDMS0001381",
+     "FDMS0001384",
+     "FDMS0001387",
+     "FDMS0001391",
+     "FDMS0001400",
+     "FDMS0001435",
+     "FDMS0001461",
+     "FDMS0001463",
+     "FDMS0001471",
+     "FDMS0001513",
+     "FDMS0001587",
+     "FDMS0001628",
+     "FDMS0001680",
+     "FDMS0001725",
+     "FDMS0001732",
+     "FDMS0001746",
+     "FDMS0001790",
+     "FDMS0001792",
+     "FDMS0001802",
+     "FDMS0000002",
+     "FDMS0000005",
+     "FDMS0000012",
+     "FDMS0000015",
+     "FDMS0000018",
+     "FDMS0000019",
+     "FDMS0000025",
+     "FDMS0000032",
+     "FDMS0000046",
+     "FDMS0000060",
+     "FDMS0000073",
+     "FDMS0000075",
+     "FDMS0000076",
+     "FDMS0000077",
+     "FDMS0000088",
+     "FDMS0000091",
+     "FDMS0000092",
+     "FDMS0000095",
+     "FDMS0000096",
+     "FDMS0000099",
+     "FDMS0000100",
+     "FDMS0000104",
+     "FDMS0001278",
+     "FDMS0000113",
+     "FDMS0000563",
+     "FDMS0000572",
+     "FDMS0000620",
+     "FDMS0000624",
+     "FDMS0000732",
+     "FDMS0000736",
+     "FDMS0001145",
+     "FDMS0001392",
+     "FDMS0001636",
+     "FDMS0001640",
+     "FDMS0001689",
+     "FDMS0001704",
+     "FDMS0001707",
+     "FDMS0001791",
+     "FDMS0001815",
+     "FDMS0001826",
+     "FDMS0000054",
+     "FDMS0000963",
+     "FDMS0001219",
+     "FDMS0001688",
+     "FDMS0000465",
+     "FDMS0000601",
+     "FDMS0000661",
+     "FDMS0000666",
+     "FDMS0000705",
+     "FDMS0000720",
+     "FDMS0000747",
+     "FDMS0000765",
+     "FDMS0000771",
+     "FDMS0000775",
+     "FDMS0000778",
+     "FDMS0000824",
+     "FDMS0000897",
+     "FDMS0001041",
+     "FDMS0001044",
+     "FDMS0001099",
+     "FDMS0001178",
+     "FDMS0001214",
+     "FDMS0001261",
+     "FDMS0001355",
+     "FDMS0001519",
+     "FDMS0001550",
+     "FDMS0001583",
+     "FDMS0001602",
+     "FDMS0001668",
+     "FDMS0001706",
+     "FDMS0001745",
+     "FDMS0001838",
+     "FDMS0000003",
+     "FDMS0000004",
+     "FDMS0000009",
+     "FDMS0000027",
+     "FDMS0000038",
+     "FDMS0000042",
+     "FDMS0000065",
+     "FDMS0000068",
+     "FDMS0000074",
+     "FDMS0000081",
+     "FDMS0000084",
+     "FDMS0000086",
+     "FDMS0000090",
+     "FDMS0000101",
+     "FDMS0000121",
+     "FDMS0000142",
+     "FDMS0000151",
+     "FDMS0000159",
+     "FDMS0000168",
+     "FDMS0000170",
+     "FDMS0000174",
+     "FDMS0000177",
+     "FDMS0000178",
+     "FDMS0000182",
+     "FDMS0000192",
+     "FDMS0000194",
+     "FDMS0000196",
+     "FDMS0000197",
+     "FDMS0000216",
+     "FDMS0000217"
+    ],
+    "json_diff_annotation_order_only": [],
+    "json_diff_other_fields": [
+     {
+      "study_id": "FDMS0000687",
+      "fields": [
+       "gate",
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001216",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001670",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000203",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000519",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000524",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000692",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001201",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001292",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001588",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001591",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001603",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001645",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001777",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001819",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000035",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000399",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000688",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001312",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001673",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001740",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001818",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000166",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000605",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000702",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000779",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000792",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000794",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000817",
+      "fields": [
+       "gate",
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000841",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001288",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001298",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001306",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001329",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001349",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001357",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001366",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001370",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001375",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001381",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001384",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001387",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001391",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001400",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001435",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001461",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001463",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001471",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001513",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001587",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001628",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001680",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001725",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001732",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001746",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001790",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001792",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001802",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000002",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000005",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000012",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000015",
+      "fields": [
+       "gate",
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000018",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000019",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000025",
+      "fields": [
+       "gate",
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000032",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000046",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000060",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000073",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000075",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000076",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000077",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000088",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000091",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000092",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000095",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000096",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000099",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000100",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000104",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001278",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000113",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000563",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000572",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000620",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000624",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000732",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000736",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001145",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001392",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001636",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001640",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001689",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001704",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001707",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001791",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001815",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001826",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000054",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000963",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001219",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001688",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000465",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000601",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000661",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000666",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000705",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000720",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000747",
+      "fields": [
+       "gate",
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000765",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000771",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000775",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000778",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000824",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000897",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001041",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001044",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001099",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001178",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001214",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001261",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001355",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001519",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001550",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001583",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001602",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001668",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001706",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0001745",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0001838",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000003",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000004",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000009",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000027",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000038",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000042",
+      "fields": [
+       "gate",
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000065",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000068",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000074",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000081",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000084",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000086",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000090",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000101",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000121",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000142",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000151",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000159",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000168",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000170",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000174",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000177",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000178",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000182",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000192",
+      "fields": [
+       "summary",
+       "trace"
+      ]
+     },
+     {
+      "study_id": "FDMS0000194",
+      "fields": [
+       "summary",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000196",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000197",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000216",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     },
+     {
+      "study_id": "FDMS0000217",
+      "fields": [
+       "summary",
+       "trace",
+       "annotations(内容)"
+      ]
+     }
+    ],
+    "final_output_compare": {
+     "per_case_equal_to_e1": false,
+     "n_cases_label_diff": 11,
+     "json_byte_equal_to_e1": false,
+     "n_cases_json_diff": 160
+    }
+   }
+  }
+ },
+ "llm_replay_note": "大模型回放不要求与 E1 相等：E1 P1 的改动不在第 2 条原文范围；差别拆分见 guard_report.json llm_diff_breakdown（非严格折外，仅作参考）"
+}

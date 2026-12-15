@@ -1,0 +1,8 @@
+{
+ "fixture": "合成假 ID，不读取真实测试集文件",
+ "results": {
+  "synthetic_ids": "按预期报错：B层禁止：2 个 study_id 不在 cases.parquet split=train 中，例如 SYNTHETIC_TEST_CASE_0001",
+  "split_arg_test": "按预期报错：B层禁止在 split=test 上运行：B 层使用金标准，只能用于训练集冻结前筛选；评测试集时只跑 A 层"
+ },
+ "all_raised": true
+}
