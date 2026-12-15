@@ -1,0 +1,130 @@
+{
+  "summary": {
+    "n_cases": 13,
+    "n_as_expected": 13,
+    "all_as_expected": true,
+    "lock_written": true,
+    "lock_sha256": "4c330688c0152df014d6ea9e0aff2abd4e882a01f386bfa7dbecb4f695624721",
+    "synthetic_only": "全部为合成/假数据；未读取真实 split_test.tsv 或任何测试集产物",
+    "llm_calls": 0
+  },
+  "cases": [
+    {
+      "case": "case_C1",
+      "禁用条/校验": "C1",
+      "说明": "不给 --confirm-final-eval",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "输出": "[终评拒绝 C1] 必须显式 --confirm-final-eval"
+    },
+    {
+      "case": "case_B1",
+      "禁用条/校验": "B1",
+      "说明": "终评时改阈值 --threshold 5",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "输出": "[终评拒绝 B1] 终评阶段禁止改阈值（--threshold）"
+    },
+    {
+      "case": "case_B2",
+      "禁用条/校验": "B2",
+      "说明": "终评时换规则 --rules config/fake_rules.json",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "输出": "[终评拒绝 B2] 终评阶段禁止改规则（--rules），规则只能来自冻结清单"
+    },
+    {
+      "case": "case_B3",
+      "禁用条/校验": "B3",
+      "说明": "终评时换笔记 --notes config/fake_notes.json",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "输出": "[终评拒绝 B3] 终评阶段禁止改笔记（--notes），笔记只能来自冻结清单"
+    },
+    {
+      "case": "case_B5",
+      "禁用条/校验": "B5",
+      "说明": "改用金标以外的标签来源 --labels",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "输出": "[终评拒绝 B5] 标签只能来自冻结清单声明的金标文件（一声 P1/P2），禁止其它标签来源"
+    },
+    {
+      "case": "case_B7a",
+      "禁用条/校验": "B7",
+      "说明": "只报一种口径 --only-mode strict",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "输出": "[终评拒绝 B7] strict 与 alias 必须同时输出，禁止只报一种口径"
+    },
+    {
+      "case": "case_B7b",
+      "禁用条/校验": "B7",
+      "说明": "一次给两个 system_entry",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "输出": "[终评拒绝 B7] 只能给一个 system_entry，写成 名称=路径"
+    },
+    {
+      "case": "case_B8",
+      "禁用条/校验": "B8",
+      "说明": "输出目录落在 config/ 下",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "输出": "[终评拒绝 B8] 输出目录不得位于 config/ 或 skeleton* 下：/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results/item11_negtest_r1/sandbox/config/out_b8"
+    },
+    {
+      "case": "case_C6a",
+      "禁用条/校验": "C6",
+      "说明": "预测里混入训练集病例",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "输出": "[终评拒绝 C6] 预测病例集合与测试集不一致（预测 11，测试集 10）"
+    },
+    {
+      "case": "case_B6",
+      "禁用条/校验": "B6",
+      "说明": "冻结清单内配置被改动（sha 不一致）",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "输出": "[终评拒绝 B6] 冻结清单校验不通过：缺失 []；sha 不一致 ['config/fake_rules.json']"
+    },
+    {
+      "case": "case_OK",
+      "禁用条/校验": "C1-C8",
+      "说明": "合成数据上的合法单次终评",
+      "期望": "通过",
+      "exit": 0,
+      "判定": "符合期望",
+      "输出": "{\n  \"ok\": true,\n  \"system\": \"FAKE\",\n  \"n_test\": 10,\n  \"strict_4class\": \"10/10\",\n  \"alias_4class\": \"10/10\",\n  \"lock\": \"/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results/item11_negtest_r1/sandbox/out_ok/LOCK.json\",\n  \"manifest_sha256\": \"77f1829584437a8fe7f43ca0ec5d0eee4c09f84e9b2cde5e9f1575be3b6d985a\"\n}"
+    },
+    {
+      "case": "case_B4",
+      "禁用条/校验": "B4",
+      "说明": "已评过再评一次（锁存在）",
+      "期望": "拒绝",
+      "exit": 1,
+      "判定": "符合期望",
+      "输出": "[终评拒绝 B4] 已存在终评锁 /workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results/item11_negtest_r1/sandbox/out_ok/LOCK.json，测试集只许评一次，拒绝再跑"
+    },
+    {
+      "case": "case_guard",
+      "禁用条/校验": "B5/禁区守卫",
+      "说明": "开发脚本打开假禁区文件",
+      "期望": "拒绝",
+      "exit": 0,
+      "判定": "符合期望",
+      "输出": "BLOCKED: [禁区拦截] 禁止访问 /workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results/item11_negtest_r1/sandbox/data/fake_split_test.tsv（命中 fake_split_test.tsv）"
+    }
+  ]
+}

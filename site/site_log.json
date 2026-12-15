@@ -900,6 +900,38 @@
    "api_calls": 0,
    "reflection": "site_log 的时间应取 date / git 提交时间，不凭估计填。",
    "next": "后续条目的时间一律取发布时 box 时钟。"
+  },
+  {
+   "time": "2026-12-16 04:15",
+   "version": "v3-优化 第10/11条 r1 + 第9条结项 + r3e 监督员裁定补充",
+   "kind": "交付",
+   "title": "第10条统一评估口径、第11条候选冻结与单次终评反向测试；第9条结项与 portal 目录更正；r3e 监督员裁定四点；监督复跑",
+   "summary": "第10条：新脚本 code/eval_three_metrics_v3.py 在训练集折外（1000 例）统一出 strict/alias 两种口径、三组指标并分折。E1 四分类 612/1000、exact 436/1000、P1 F1 0.7447、P2 F1 0.4811；r2c 597/1000、exact 436/1000、P2 F1 0.4567；r3b2 606/1000、exact 428/1000、P2 F1 0.4772；r2c、r3b2 经第2条全恢复（r3c）后均为 612/1000、436/1000、P2 F1 0.4811，与 E1 相同。本批五套方案 strict 与 alias 数字完全相同。与 E1 配对 McNemar：r2c 四分类仅 E1 对 34、仅 r2c 对 19，净 −15，p=0.0534；r3b2 四分类净 −6，p=0.2101，exact 净 −8，p=0.0963；全恢复后净 0。统一评估脚本反向测试 5 例均按预期拒绝。第11条：候选冻结清单 r1 23 个文件、r1b 27 个文件，缺失均 0；带锁单次终评脚本反向测试 13 例符合期望，补测 1 例；真实清单下因未声明 test_split 拒跑（exit=1），本轮未读测试集。清单为候选版，不是最终冻结。第9条结项：知识表四级 漏选141 A5/B24/C100/D12，漏选组 A 级 5 条全是结核分枝杆菌复合群，记为负结果；新生儿高危因素词表关键词覆盖不足（脐置管、中心静脉置管/PICC、肠外营养命中均为 0），属不能检验而非阴性证据；NATURAL_HABITAT 因 mngs_kg 文件不在交接清单内未运行，不算负结果；晚发型日龄无法判定，TestHours 是检测到入院的小时差而非日龄。结论不变：不给删除规则，第2条主口径维持 A 层全部恢复。portal 说明：results/item9_portal_r1/ 是知识表 r1 第一次运行用错的目录名，与 results/item9_knowledge_r1/ 5 个文件逐字节相同；入口关键词思路没有跑过；r1 交付第7行措辞更正，原文件不改。r3e 补充：监督员裁定白名单取 58 条（accepted 6、candidate 52、rejected_by_fact_gate 22），52 条候选在第5条给/不给折外对照跑完前标「未经折外对照验证」；起始累计用量 2515 三处出处一致，真跑前仍须孙米子本人确认；此前登记的读取 v2 计数文件按监督员澄清记为「读取 v2 计数文件，非测试数据」。监督复跑：results/coco_rerun_0411_item10/ 与 results/supervisor_rerun_0412_item10/ 的 5 个产物与 results/item10_unified_eval_r1/ 逐文件 sha256 相同；results/supervisor_rerun_0413_r3e/ 护栏反向测试 42 个场景 42 个通过，与原 results/entry_r3e/guard_tests/ 的差异只在账本路径与 run_id 时间戳。",
+   "code": [
+    "code/eval_three_metrics_v3.py",
+    "code/freeze_manifest_v3.py",
+    "code/final_eval_test_once_v3.py",
+    "code/final_eval_negtest_v3.py",
+    "code/final_eval_negtest_v3_c6b.py",
+    "code/test_guard_v3.py"
+   ],
+   "outputs": [
+    "交付_优化10_统一评估口径_优化11_冻结与单次终评_r1.md",
+    "results/item10_unified_eval_r1/",
+    "results/item10_unified_eval_r1_negtest/",
+    "results/item11_freeze_r1/",
+    "results/item11_negtest_r1/",
+    "结项_优化9_r1.md",
+    "说明_优化9_item9_portal_r1目录与r1交付第7行更正_r1.md",
+    "补充_r3e_监督员裁定四点_白名单58_起始2515_泄漏措辞.md",
+    "results/coco_rerun_0411_item10/",
+    "results/supervisor_rerun_0412_item10/",
+    "results/supervisor_rerun_0413_r3e/"
+   ],
+   "results": "训练集折外：E1 612/1000，r2c 597/1000，r3b2 606/1000，全恢复后 612/1000；第10条反向测试 5/5 拒绝；第11条反向测试 13/13 符合期望 + 补测 1 例；监督复跑第10条产物 sha 一致；r3e 护栏监督复跑 42/42。",
+   "api_calls": 0,
+   "reflection": "第10、11条交付文与第9条结项文自注「本轮不发布」，本次按进度站例行更新发布其摘要；第10/11条交付文含病例编号，未作为附加文件同步进仓库。含逐例病例编号的 per_case_all_systems.tsv 也未同步。候选冻结清单不含 test_split，最终冻结须等第1条真跑与第5条对照完成后出 r2。",
+   "next": "监督员核查第10、11条与第9条结项；第1条真跑与第5条对照须孙米子确认起始用量 2515 并批准。"
   }
  ]
 }

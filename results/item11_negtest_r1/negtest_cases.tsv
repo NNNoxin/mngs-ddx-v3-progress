@@ -1,0 +1,14 @@
+case	禁用条/校验	说明	期望	exit	判定
+case_C1	C1	不给 --confirm-final-eval	拒绝	1	符合期望
+case_B1	B1	终评时改阈值 --threshold 5	拒绝	1	符合期望
+case_B2	B2	终评时换规则 --rules config/fake_rules.json	拒绝	1	符合期望
+case_B3	B3	终评时换笔记 --notes config/fake_notes.json	拒绝	1	符合期望
+case_B5	B5	改用金标以外的标签来源 --labels	拒绝	1	符合期望
+case_B7a	B7	只报一种口径 --only-mode strict	拒绝	1	符合期望
+case_B7b	B7	一次给两个 system_entry	拒绝	1	符合期望
+case_B8	B8	输出目录落在 config/ 下	拒绝	1	符合期望
+case_C6a	C6	预测里混入训练集病例	拒绝	1	符合期望
+case_B6	B6	冻结清单内配置被改动（sha 不一致）	拒绝	1	符合期望
+case_OK	C1-C8	合成数据上的合法单次终评	通过	0	符合期望
+case_B4	B4	已评过再评一次（锁存在）	拒绝	1	符合期望
+case_guard	B5/禁区守卫	开发脚本打开假禁区文件	拒绝	0	符合期望

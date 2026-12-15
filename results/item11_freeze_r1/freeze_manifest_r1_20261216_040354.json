@@ -1,0 +1,243 @@
+{
+  "manifest": "item11_freeze_manifest_r1",
+  "generated_at_asia_shanghai": "2026-12-16 04:03:54",
+  "scope_file": "config/freeze_scope_item11_r1.json",
+  "scope_file_sha256": "a2d4d633f4a21784b178d055461ad02cc491c2a676ce9557f8471fb64eadae8b",
+  "status": "候选冻结清单（r1）：第 1 条真跑与第 5 条给/不给对照尚未完成，方案未最终冻结；本清单先把已定稿部分逐个记 sha，待两条完成后出 r2 正式冻结版",
+  "gold_label_source": {
+    "role": "金标准标签（唯一标签来源，一声 P1/P2）",
+    "path": "/workspace/mngs-takeover/mac_inputs2/mngs1200/sample_results_de_20250720.tsv",
+    "abspath": "/workspace/mngs-takeover/mac_inputs2/mngs1200/sample_results_de_20250720.tsv",
+    "sha256": "dcccb35741aa7a777fc00053c2dab9ee374b99b2844dd7d2633d70ba4de56f2a",
+    "lines": 1656,
+    "bytes": 59906,
+    "mtime_asia_shanghai": "2026-12-16 02:35:26"
+  },
+  "n_files": 23,
+  "files": [
+    {
+      "role": "评测脚本(第10条统一口径)",
+      "path": "code/eval_three_metrics_v3.py",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/eval_three_metrics_v3.py",
+      "sha256": "2a0cadf5127a391fcc152935e925f85d54b0b3922222d10b8c43636084d06c91",
+      "lines": 233,
+      "bytes": 10327,
+      "mtime_asia_shanghai": "2026-12-16 04:02:04"
+    },
+    {
+      "role": "评测底座",
+      "path": "code/eval_oof.py",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/eval_oof.py",
+      "sha256": "f5f786c0dfbf05dfbd99a3fd506c8c58a6ea549def19f26b6b80bf91c4a87021",
+      "lines": 334,
+      "bytes": 11184,
+      "mtime_asia_shanghai": "2026-12-16 02:36:15"
+    },
+    {
+      "role": "路径定义",
+      "path": "code/paths_v3.py",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/paths_v3.py",
+      "sha256": "c25c5388aaa9a347b54aa9128b70ec5107127a2a1800719837054a670115ee64",
+      "lines": 48,
+      "bytes": 2001,
+      "mtime_asia_shanghai": "2026-12-16 02:36:09"
+    },
+    {
+      "role": "推理-条目级P2分级(r3b2)",
+      "path": "code/graded_p2_v3_3c.py",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/graded_p2_v3_3c.py",
+      "sha256": "d81f1177b8202d4c1e7aefd236ff2d0ad00fd2f2a1c67e0dd5151b37a2ac099d",
+      "lines": 263,
+      "bytes": 15649,
+      "mtime_asia_shanghai": "2026-12-16 03:23:31"
+    },
+    {
+      "role": "推理-不比E1差保护(r3c全恢复)",
+      "path": "code/e1_floor_guard_v3_r3c_allrestore.py",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/e1_floor_guard_v3_r3c_allrestore.py",
+      "sha256": "7c52ea0e62b45e4bfd5e5937498408101d65fef58b351dedc389a5e75ebca82c",
+      "lines": 307,
+      "bytes": 19853,
+      "mtime_asia_shanghai": "2026-12-16 03:37:56"
+    },
+    {
+      "role": "推理-保护核心逻辑",
+      "path": "code/e1_guard_r3_allrestore_core.py",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/e1_guard_r3_allrestore_core.py",
+      "sha256": "236e40b2562941be58b2c5860f5f6cb19cdeb9d09ff23c55a3ceb76bb8b0910e",
+      "lines": 340,
+      "bytes": 16812,
+      "mtime_asia_shanghai": "2026-12-16 03:34:10"
+    },
+    {
+      "role": "推理-笔记门禁唯一入口(真跑)",
+      "path": "code/cda_infer_v3_notesgate.py",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/cda_infer_v3_notesgate.py",
+      "sha256": "02355fd62fe174f2a3b71f675270ab4c9f7e5600a0e287bede10b072dd10e27f",
+      "lines": 562,
+      "bytes": 29142,
+      "mtime_asia_shanghai": "2026-12-16 03:44:30"
+    },
+    {
+      "role": "真跑入口(带停止线)",
+      "path": "code/run_cda_v3_notesgate_entry_r3d_v2.py",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/run_cda_v3_notesgate_entry_r3d_v2.py",
+      "sha256": "9b3cfb3d35353e3e5eece047872a66fc5add775c15772feca1f8288281a52269",
+      "lines": 295,
+      "bytes": 15302,
+      "mtime_asia_shanghai": "2026-12-16 03:52:57"
+    },
+    {
+      "role": "预算/停止线",
+      "path": "code/budget_v3.py",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/code/budget_v3.py",
+      "sha256": "149ec766a86ec4d9d3a94281cce4ed0bd888e3597c0bc80b79e29d1265bc019c",
+      "lines": 38,
+      "bytes": 1484,
+      "mtime_asia_shanghai": "2026-12-16 03:45:20"
+    },
+    {
+      "role": "医学规则(冻结 r3f)",
+      "path": "config/medical_rules_med_r3f.json",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/config/medical_rules_med_r3f.json",
+      "sha256": "95387992d9c41a125339edf5b5f2509345b3e2e33a74e4461f43fc2fa3bb518f",
+      "lines": 563,
+      "bytes": 42698,
+      "mtime_asia_shanghai": "2026-12-16 03:28:10"
+    },
+    {
+      "role": "医学规则冻结记录(r3b2)",
+      "path": "config/freeze_med_r3b2_20261216.json",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/config/freeze_med_r3b2_20261216.json",
+      "sha256": "c432c137b5c21ea490038ba8f4f2d6a0a20f4e5e909f80414306a1e2e9e45971",
+      "lines": 11,
+      "bytes": 652,
+      "mtime_asia_shanghai": "2026-12-16 03:04:36"
+    },
+    {
+      "role": "知识表(第9条 r3)",
+      "path": "config/pathogen_knowledge_item9_r3.json",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/config/pathogen_knowledge_item9_r3.json",
+      "sha256": "d590d111dbe54af4eeacce3828433df8f447c4b867b90a60b49501713375bad9",
+      "lines": 247,
+      "bytes": 12911,
+      "mtime_asia_shanghai": "2026-12-16 03:53:35"
+    },
+    {
+      "role": "新生儿危险因素词表(第9条 冻结)",
+      "path": "config/neonatal_risk_keywords_item9_r1.json",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/config/neonatal_risk_keywords_item9_r1.json",
+      "sha256": "97a0010de147d83cef9dca12b0ca5e2096ecef770f2e80ea51c55d6357ad8627",
+      "lines": 53,
+      "bytes": 4569,
+      "mtime_asia_shanghai": "2026-12-16 03:51:37"
+    },
+    {
+      "role": "NATURAL_HABITAT 判据(第9条 冻结)",
+      "path": "config/natural_habitat_criterion_item9_r1.json",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/config/natural_habitat_criterion_item9_r1.json",
+      "sha256": "a34f66985f6ca82427de2174c73b8908fa60b85da20e7f21ec1ab50c910d19bf",
+      "lines": 18,
+      "bytes": 1938,
+      "mtime_asia_shanghai": "2026-12-16 03:53:42"
+    },
+    {
+      "role": "术语表(事实门禁)",
+      "path": "config/terminology_v2.json",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/config/terminology_v2.json",
+      "sha256": "be8213e539fc22d6c04965ee0fb3c5f959cd10226a92ef4009bb5229a852a27f",
+      "lines": 39,
+      "bytes": 1494,
+      "mtime_asia_shanghai": "2026-12-16 02:35:28"
+    },
+    {
+      "role": "定义表(事实门禁)",
+      "path": "config/definitions_v3_r3.json",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/config/definitions_v3_r3.json",
+      "sha256": "0b9bafd003ddc9baea7d8ef8e087e8b193262170dd1f2251b22e302777f3f2fd",
+      "lines": 51,
+      "bytes": 1767,
+      "mtime_asia_shanghai": "2026-12-16 03:10:55"
+    },
+    {
+      "role": "笔记池事实门禁结果(80条)",
+      "path": "results/fact_gate_v2_final3/gate_v2_pool80.json",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results/fact_gate_v2_final3/gate_v2_pool80.json",
+      "sha256": "62c341371fb7b0f429609dc233052ae9e87ecbd463e85235d42325593414d0e4",
+      "lines": 7003,
+      "bytes": 189964,
+      "mtime_asia_shanghai": "2026-12-16 02:35:28"
+    },
+    {
+      "role": "统计骨架 fills fold0(r15)",
+      "path": "results/skeleton_v3_r15_perfold/fold0/fills_v3.json",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results/skeleton_v3_r15_perfold/fold0/fills_v3.json",
+      "sha256": "e535c12d6bbfb062f9a38bc96fff188f6e67539b433bee5960b27d1cbaff564f",
+      "lines": 3968,
+      "bytes": 113494,
+      "mtime_asia_shanghai": "2026-12-16 03:15:18"
+    },
+    {
+      "role": "统计骨架 fills fold0(r15)",
+      "path": "results/skeleton_v3_r15_perfold/fold0/meta.json",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results/skeleton_v3_r15_perfold/fold0/meta.json",
+      "sha256": "7c1bf53320fe448402f2d0a8bbbb50b3da60972cdb8e9b655f6fb1ef5abb7587",
+      "lines": 432,
+      "bytes": 12578,
+      "mtime_asia_shanghai": "2026-12-16 03:15:18"
+    },
+    {
+      "role": "统计骨架 fills fold0(r15)",
+      "path": "results/skeleton_v3_r15_perfold/fold0/notes_pool80_skeleton_v3.json",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results/skeleton_v3_r15_perfold/fold0/notes_pool80_skeleton_v3.json",
+      "sha256": "941dda18e89d18f384ea839a240dcad76bd3967a8079d4b42f1224c10e4d8807",
+      "lines": 6661,
+      "bytes": 498090,
+      "mtime_asia_shanghai": "2026-12-16 03:15:18"
+    },
+    {
+      "role": "统计骨架 fills fold1(r15)",
+      "path": "results/skeleton_v3_r15_perfold/fold1/fills_v3.json",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results/skeleton_v3_r15_perfold/fold1/fills_v3.json",
+      "sha256": "a9810ef5494d2dc9e62a4e37201fadf120e279fb111f18f080e095c76de0fd1f",
+      "lines": 3978,
+      "bytes": 113832,
+      "mtime_asia_shanghai": "2026-12-16 03:15:18"
+    },
+    {
+      "role": "统计骨架 fills fold1(r15)",
+      "path": "results/skeleton_v3_r15_perfold/fold1/meta.json",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results/skeleton_v3_r15_perfold/fold1/meta.json",
+      "sha256": "27c4c2b97a9b6cf244a537bcc794878a2c72fd7bc9f2d85f5eab8296124f03fd",
+      "lines": 432,
+      "bytes": 12577,
+      "mtime_asia_shanghai": "2026-12-16 03:15:18"
+    },
+    {
+      "role": "统计骨架 fills fold1(r15)",
+      "path": "results/skeleton_v3_r15_perfold/fold1/notes_pool80_skeleton_v3.json",
+      "abspath": "/workspace/mngs-takeover/new-chat/outputs/coco接管_20261210/DDx_v3_优化/results/skeleton_v3_r15_perfold/fold1/notes_pool80_skeleton_v3.json",
+      "sha256": "11a1fa16220523bac190b16fcc45da85df2beca90cafa6692e9f2eeff503b345",
+      "lines": 6670,
+      "bytes": 498739,
+      "mtime_asia_shanghai": "2026-12-16 03:15:18"
+    }
+  ],
+  "missing": [],
+  "pending_not_frozen": [
+    {
+      "item": "第1条 真跑（解析失败修复）",
+      "why": "待孙米子本人批准预算后真跑，产物未生成"
+    },
+    {
+      "item": "第5条 给/不给笔记折外对照",
+      "why": "同上；58 条白名单在对照跑完前一律算未经折外对照验证，不算采纳"
+    }
+  ],
+  "forbidden_substrings_enforced": [
+    "DDx_v2_实验/results",
+    "DDx_v2_实验/raw_llm",
+    "split_test.tsv"
+  ],
+  "llm_calls": 0
+}
