@@ -561,6 +561,21 @@
    "api_calls": 0,
    "reflection": "graded_p2_v3_3c.py 仍会执行 rescue 段，接入 r3f 的第 2 条保护代码需读取 enabled_main=false 并另出新文件。R. argasii 对人致病性未确立，待医学审核确认。",
    "next": "交医学复核与监督员核查。"
+  },
+  {
+   "time": "2026-12-16 03:3x",
+   "version": "med_r3f 已知局限补充",
+   "kind": "补充说明",
+   "title": "med_r3f 已知局限补充：中文名缺失或带 * 的 never_drop 种匹配不到",
+   "summary": "医学审核复核 med_r3f 通过、可冻结，监督员定为冻结版。新增 交付_规则定稿_med_r3f_已知局限补充.md：猫蚤立克次体能匹配；立克次体*（R. argasii）匹配不到，医学审核确认只记录；R. raoultii 中文名为「-」匹配不到，是已知人类致病种，训练集 E1 未报出，对训练结果无影响。r3f 不改，以后新版本按拉丁名预先写定补匹配，不看测试集。补记 diff 生成命令。",
+   "code": [],
+   "outputs": [
+    "交付_规则定稿_med_r3f_已知局限补充.md"
+   ],
+   "results": "补充文件 sha256 5ee543012f5a2e174c3b0943e4b23b5459e5926ce5e9aa1e8d1e7dbbf7222b00。r3f 规则文件与原交付文 sha 未变。api_calls=0，未读测试集。",
+   "api_calls": 0,
+   "reflection": "diff 文件为手工生成，已把实际命令写入补充说明。",
+   "next": "按冻结版 r3f 继续第 2 条保护的接入核查。"
   }
  ]
 }
